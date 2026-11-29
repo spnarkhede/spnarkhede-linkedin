@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>spnarkhede-LinkedIn · 16 Claude skills for your LinkedIn profile</title>
+<meta name="description" content="Free Claude plugin by Shubham Narkhede: 16 skills to audit and rewrite every LinkedIn section, find recruiter keywords and answer recruiters.">
+<link rel="icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root { --navy:#0B1F3A; --navy2:#13294A; --paper:#F5F7FA; --ink:#14213D; --body:#4A5568; --blue:#3BA7FF; --blueInk:#1C64B8; --orange:#F28C28; --line:#D9E0EA; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:Inter, Arial, sans-serif; color:var(--ink); background:var(--paper); line-height:1.55; }
+  a { color:var(--blueInk); }
+  .wrap { max-width:1120px; margin:0 auto; padding:0 24px; }
+  header { background:var(--navy); color:var(--paper); }
+  nav { display:flex; align-items:center; justify-content:space-between; padding:20px 0; }
+  .brand { display:flex; align-items:center; gap:12px; font-family:'Space Grotesk', Arial, sans-serif; font-weight:700; font-size:20px; color:var(--paper); text-decoration:none; }
+  .brand img { width:36px; height:36px; border-radius:8px; }
+  nav .links a { color:#C3D3E8; text-decoration:none; margin-left:24px; font-size:15px; }
+  nav .links a:hover { color:var(--paper); }
+  .hero { padding:64px 0 88px; display:grid; grid-template-columns:1.3fr 1fr; gap:48px; align-items:center; }
+  .eyebrow { font-family:'Space Grotesk', Arial, sans-serif; letter-spacing:3px; text-transform:uppercase; font-size:13px; color:var(--blue); font-weight:700; }
+  h1 { font-family:'Space Grotesk', Arial, sans-serif; font-size:52px; line-height:1.05; margin:12px 0 20px; }
+  .hero p { color:#C3D3E8; font-size:19px; max-width:560px; }
+  .cta { display:flex; flex-wrap:wrap; gap:12px; margin-top:28px; }
+  .btn { display:inline-flex; align-items:center; gap:8px; padding:14px 22px; border-radius:10px; font-weight:600; text-decoration:none; font-size:16px; border:2px solid transparent; cursor:pointer; }
+  .btn.primary { background:var(--orange); color:var(--ink); }
+  .btn.ghost { border-color:#2E4D78; color:var(--paper); background:transparent; }
+  .meta { margin-top:16px; font-size:14px; color:#8FA7C6; }
+  .panel { background:var(--navy2); border:1px solid #24406A; border-radius:16px; padding:24px; font-size:14px; }
+  .panel .row { display:flex; justify-content:space-between; padding:10px 0; border-bottom:1px solid #24406A; color:#C3D3E8; }
+  .panel .row:last-child { border:0; }
+  .panel b { color:var(--paper); }
+  section { padding:72px 0; }
+  h2 { font-family:'Space Grotesk', Arial, sans-serif; font-size:36px; margin:8px 0 12px; }
+  .sub { color:var(--body); font-size:17px; max-width:720px; }
+  .steps { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; margin-top:32px; }
+  .steps > * { min-width:0; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:14px; padding:24px; }
+  .card h3 { margin:0 0 6px; font-size:19px; font-family:'Space Grotesk', Arial, sans-serif; }
+  .tag { display:inline-block; font-size:12px; font-weight:700; letter-spacing:1px; text-transform:uppercase; color:var(--orange); margin-bottom:8px; }
+  .card ol { padding-left:20px; margin:12px 0 0; color:var(--body); }
+  .card li { margin-bottom:6px; }
+  code, pre { font-family:'JetBrains Mono', Consolas, monospace; font-size:13px; }
+  pre { background:var(--navy); color:#E6EEF8; padding:14px; border-radius:10px; overflow-x:auto; margin:12px 0 0; }
+  .grid { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; margin-top:32px; }
+  .skill { background:#fff; border:1px solid var(--line); border-radius:14px; padding:18px; display:flex; flex-direction:column; gap:8px; }
+  .skill h3 { margin:0; font-size:17px; font-family:'Space Grotesk', Arial, sans-serif; }
+  .skill p { margin:0; font-size:14px; color:var(--body); flex:1; }
+  .skill .try { font-size:13px; color:var(--blueInk); font-style:italic; }
+  .copy { align-self:flex-start; font-size:12px; font-weight:600; border:1px solid var(--line); background:var(--paper); color:var(--ink); border-radius:8px; padding:6px 10px; cursor:pointer; }
+  .copy:hover { border-color:var(--blueInk); }
+  .alt { background:#fff; border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+  details { background:var(--paper); border:1px solid var(--line); border-radius:12px; padding:16px 20px; margin-top:12px; }
+  summary { font-weight:600; cursor:pointer; }
+  details p { color:var(--body); margin:10px 0 0; }
+  footer { background:var(--navy); color:#8FA7C6; padding:32px 0; font-size:14px; }
+  footer a { color:var(--paper); }
+  .toast { position:fixed; bottom:24px; left:50%; transform:translateX(-50%); background:var(--ink); color:#fff; padding:10px 16px; border-radius:8px; font-size:14px; opacity:0; transition:opacity .2s; pointer-events:none; }
+  .toast.show { opacity:1; }
+  @media (max-width:900px) { .hero { grid-template-columns:1fr; } .steps { grid-template-columns:1fr; } .grid { grid-template-columns:repeat(2,1fr); } h1 { font-size:40px; } }
+  @media (max-width:560px) { .grid { grid-template-columns:1fr; } nav .links { display:none; } }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="#"><img src="icon.png" alt="">spnarkhede-LinkedIn</a>
+      <div class="links"><a href="#install">Install</a><a href="#skills">Skills</a><a href="#faq">FAQ</a><a href="https://github.com/spnarkhede/spnarkhede-linkedin">GitHub</a></div>
+    </nav>
+    <div class="hero">
+      <div>
+        <div class="eyebrow">Free Claude plugin</div>
+        <h1>Get found by recruiters on LinkedIn</h1>
+        <p>16 Claude skills that audit your profile, rewrite every section in the words recruiters search for, and help you answer when they write.</p>
+        <div class="cta">
+          <a class="btn primary" href="downloads/spnarkhede-linkedin.plugin" download>Download the plugin</a>
+          <a class="btn ghost" href="#install">How to install</a>
+        </div>
+        <div class="meta">Version 1.0.0 · MIT license · No GitHub account needed</div>
+      </div>
+      <div class="panel" aria-label="Plugin facts">
+        <div class="row"><span>Skills</span><b>16</b></div>
+        <div class="row"><span>Works in</span><b>Chat, Cowork, Claude Code</b></div>
+        <div class="row"><span>Plans</span><b>Pro, Max, Team, Enterprise</b></div>
+        <div class="row"><span>Author</span><b>Shubham Narkhede</b></div>
+        <div class="row"><span>Price</span><b>Free</b></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="install">
+  <div class="wrap">
+    <div class="eyebrow" style="color:var(--blueInk)">Install</div>
+    <h2>Three ways to add it, pick one</h2>
+    <p class="sub">Option 1 needs nothing but this website. Options 2 and 3 give you automatic updates.</p>
+    <div class="steps">
+      <div class="card">
+        <span class="tag">Easiest · no GitHub</span>
+        <h3>Upload the file</h3>
+        <ol>
+          <li><a href="downloads/spnarkhede-linkedin.plugin" download>Download spnarkhede-linkedin.plugin</a></li>
+          <li>Open claude.ai or the Claude desktop app</li>
+          <li>Go to <b>Customize › Plugins › Add › Upload plugin</b></li>
+          <li>Select the file. Done.</li>
+        </ol>
+      </div>
+      <div class="card">
+        <span class="tag">Gets updates</span>
+        <h3>Add the marketplace</h3>
+        <ol>
+          <li>Go to <b>Customize › Plugins</b></li>
+          <li>Click <b>+</b>, then <b>Add marketplace</b></li>
+          <li>Enter <code>spnarkhede/spnarkhede-linkedin</code></li>
+          <li>Install <b>spnarkhede-linkedin</b></li>
+        </ol>
+      </div>
+      <div class="card">
+        <span class="tag">For developers</span>
+        <h3>Claude Code</h3>
+        <pre>/plugin marketplace add spnarkhede/spnarkhede-linkedin
+/plugin install spnarkhede-linkedin@spnarkhede</pre>
+        <button class="copy" data-copy="/plugin marketplace add spnarkhede/spnarkhede-linkedin&#10;/plugin install spnarkhede-linkedin@spnarkhede">Copy commands</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills" class="alt">
+  <div class="wrap">
+    <div class="eyebrow" style="color:var(--blueInk)">The 16 skills</div>
+    <h2>One skill per job, use only what you need</h2>
+    <p class="sub">Type <code>/</code> in Claude to pick a skill, or describe the task and Claude chooses. Copy a command to start.</p>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="eyebrow" style="color:var(--blueInk)">FAQ</div>
+    <h2>Questions</h2>
+    <details><summary>Do I need Claude Pro?</summary><p>You need a paid Claude plan: Pro, Max, Team or Enterprise. On a company Enterprise account, your admin may need to allow uploaded plugins.</p></details>
+    <details><summary>Do I need a GitHub account?</summary><p>No. Download the file from this page and upload it in Claude. GitHub is only needed if you want the marketplace route with updates.</p></details>
+    <details><summary>Will it invent things on my profile?</summary><p>No. Every skill is told never to invent employers, titles, numbers or quotes. Missing facts show as [X] for you to fill in.</p></details>
+    <details><summary>How do I update?</summary><p>Marketplace users get new versions automatically. If you uploaded the file, download the new version here and upload it again.</p></details>
+    <details><summary>Is my profile data shared with you?</summary><p>No. The plugin is a set of instructions that run inside your own Claude account. Nothing is sent to this website.</p></details>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">Made by <a href="https://www.shubhamnarkhede.com">Shubham Narkhede</a> · <a href="https://www.github.com/spnarkhede">GitHub</a> · <a href="https://www.linkedin.com/in/spnarkhede">LinkedIn</a> · MIT license. Not affiliated with LinkedIn or Anthropic.</div>
+</footer>
+<div class="toast" id="toast">Copied</div>
+
+<script>
+  const skills = [
+    ["Audit", "linkedin-profile-audit", "Scores your whole profile on 14 sections and ranks the top 5 fixes.", "Audit my LinkedIn profile"],
+    ["Keywords", "linkedin-keyword-research", "Finds the titles and skills recruiters search for in 3 to 5 job postings.", "Which keywords is my profile missing?"],
+    ["Banner", "linkedin-banner", "Banner text, layout and a ready to upload 1584 x 396 image.", "Design my LinkedIn banner"],
+    ["Headline", "linkedin-headline", "Three headline options under 220 characters, title first.", "Write my headline for DevOps roles"],
+    ["About", "linkedin-about", "About section with a hook in the first 300 characters.", "Rewrite my About section"],
+    ["Experience", "linkedin-experience", "Job entries with a context line and result bullets.", "Improve my Experience entries"],
+    ["Featured", "linkedin-featured", "Picks and titles 3 to 5 Featured items that prove your claims.", "What should I pin in Featured?"],
+    ["Education", "linkedin-education", "Complete, searchable education entries.", "Fix my Education section"],
+    ["Projects", "linkedin-projects", "Project entries: what it does, your role, stack, result.", "Add my side projects"],
+    ["Skills", "linkedin-skills-section", "Top 3 pinned skills plus a grouped list of 30 to 50.", "Which skills should I pin?"],
+    ["Recommendations", "linkedin-recommendations", "Who to ask, request messages and sample drafts.", "Help me ask for recommendations"],
+    ["Extras", "linkedin-additional-sections", "Languages, certifications, Open to Work and settings.", "Complete my profile to All-Star"],
+    ["Second language", "linkedin-second-language-profile", "Picks your primary language and adapts a second profile.", "Create my German profile"],
+    ["Recruiter reply", "linkedin-recruiter-reply", "Replies to recruiter messages without oversharing.", "Help me reply to this recruiter"],
+    ["Review loop", "linkedin-profile-review-loop", "A writer, two critics and a judge improve each section to 85/100.", "Run the review loop on my headline"],
+    ["Workshop", "linkedin-recruiter-workshop", "A 60 minute session on being found by recruiters.", "Build my LinkedIn workshop deck"]
+  ];
+  const grid = document.getElementById("grid");
+  skills.forEach(([title, slug, text, tryIt]) => {
+    const cmd = "/spnarkhede-linkedin:" + slug;
+    const el = document.createElement("div");
+    el.className = "skill";
+    el.innerHTML = `<h3></h3><p></p><span class="try"></span><button class="copy">Copy command</button>`;
+    el.querySelector("h3").textContent = title;
+    el.querySelector("p").textContent = text;
+    el.querySelector(".try").textContent = "Try: “" + tryIt + "”";
+    el.querySelector("button").dataset.copy = cmd;
+    grid.appendChild(el);
+  });
+  const toast = document.getElementById("toast");
+  document.addEventListener("click", async (e) => {
+    const b = e.target.closest("[data-copy]");
+    if (!b) return;
+    try { await navigator.clipboard.writeText(b.dataset.copy); toast.textContent = "Copied"; }
+    catch (err) { toast.textContent = "Copy failed, select the text instead"; }
+    toast.classList.add("show");
+    setTimeout(() => toast.classList.remove("show"), 1400);
+  });
+</script>
+</body>
+</html>
