@@ -1,0 +1,77 @@
+spnarkhede-LinkedIn Proprietary License
+Version 1.0, 30 November 2026
+
+Copyright (c) 2026 Shubham Narkhede. All rights reserved.
+Website: https://www.shubhamnarkhede.com
+GitHub:  https://www.github.com/spnarkhede
+
+1. OWNERSHIP
+All content in this repository and in the spnarkhede-LinkedIn plugin, including
+skill instructions, prompts, texts, structure, selection and arrangement,
+documentation, website, graphics and icons (together, the "Work"), is the
+intellectual property of Shubham Narkhede (the "Author") and is protected by
+copyright law, including the German Copyright Act (UrhG) and international
+treaties. No ownership right is transferred by this License.
+
+2. LIMITED PERSONAL USE LICENSE
+Subject to full compliance with this License, the Author grants you a
+personal, non-exclusive, non-transferable, non-sublicensable, revocable
+license to:
+  (a) install the official plugin file, obtained only from the Author's
+      website or official repository, into your own Claude account; and
+  (b) use the skills inside Claude for your own personal, non-commercial
+      purposes, such as improving your own LinkedIn profile.
+Output that Claude produces for you while using the skills (for example your
+own headline or About text) belongs to you.
+
+3. RESTRICTIONS
+Except as expressly allowed in Section 2, you may NOT, in whole or in part:
+  (a) copy, reproduce, paste, print or store copies of the Work;
+  (b) modify, translate, adapt, rewrite, paraphrase or create derivative works
+      based on the Work;
+  (c) distribute, publish, share, upload, mirror, re-host, sell, rent, lend,
+      sublicense or otherwise make the Work available to any third party;
+  (d) include the Work, or any skill derived from it, in another plugin,
+      skill, product, course, training, service or marketplace;
+  (e) use the Work for commercial purposes, including paid coaching,
+      consulting, recruiting or training services;
+  (f) use the Work to train, fine-tune, evaluate or benchmark any artificial
+      intelligence or machine learning model, or include it in any dataset;
+  (g) scrape, extract or harvest the Work by automated means;
+  (h) remove, alter or hide any copyright notice, author name or this License.
+
+4. GITHUB PLATFORM
+Where this repository is public on GitHub, GitHub's Terms of Service allow
+other GitHub users to view and fork it within GitHub. That platform permission
+does not grant any right to use, copy, modify or distribute the Work outside
+the GitHub service. Any fork remains subject to this License in full.
+
+5. PERMISSION REQUESTS
+Any use not allowed by this License, including commercial, team or
+organizational use, requires prior written permission from the Author.
+Contact: https://www.shubhamnarkhede.com
+
+6. TERMINATION
+This License ends automatically and without notice if you breach any of its
+terms. On termination you must stop using the Work and delete all copies,
+including the installed plugin. Sections 1, 3, 7, 8 and 9 survive termination.
+
+7. NO WARRANTY
+The Work is provided "as is", without warranty of any kind, express or
+implied, including fitness for a particular purpose. The Author does not
+guarantee any career, recruiting or business outcome.
+
+8. LIMITATION OF LIABILITY
+To the extent permitted by law, the Author is not liable for any damages
+arising from use of the Work. Liability for intent, gross negligence and
+injury to life, body or health under mandatory law remains unaffected.
+
+9. GOVERNING LAW
+This License is governed by the laws of the Federal Republic of Germany,
+excluding the UN Convention on Contracts for the International Sale of Goods.
+Where legally permitted, the place of jurisdiction is Stuttgart, Germany.
+If any provision is invalid, the remaining provisions stay in effect.
+
+TRADEMARKS
+LinkedIn is a trademark of LinkedIn Corporation. Claude is a trademark of
+Anthropic PBC. This Work is not affiliated with or endorsed by either company.

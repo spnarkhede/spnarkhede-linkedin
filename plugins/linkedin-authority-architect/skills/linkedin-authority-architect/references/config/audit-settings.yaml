@@ -1,0 +1,56 @@
+application:
+  name: "LinkedIn Authority Architect"
+  version: "1.0"
+
+intake:
+  pdf_required: true
+  screenshot_required: true
+  goal_required: true
+  audience_required: true
+  proof_preferences_required: true
+  multiple_goals_allowed: true
+
+audit:
+  sections:
+    - banner
+    - profile_photo
+    - headline
+    - about
+    - featured
+    - experience
+
+  executive_summary:
+    minimum_sentences: 3
+    maximum_sentences: 5
+
+  written_priority_fixes: 5
+
+  include:
+    - overall_score
+    - category_scores
+    - executive_summary
+    - section_audit
+    - priority_fixes
+    - evidence_notes
+
+infographic:
+  enabled: true
+  number_of_images: 1
+  width: 1080
+  height: 1350
+  priority_fixes: 3
+  minimum_callouts: 6
+  maximum_callouts: 8
+
+evidence:
+  invention_allowed: false
+  preserve_attribution: true
+  preserve_units: true
+  flag_conflicts: true
+  unsupported_claims: conditional_only
+
+communication:
+  tone: professional
+  emphasis: evidence_led
+  default_language: user_language
+  avoid_generic_advice: true

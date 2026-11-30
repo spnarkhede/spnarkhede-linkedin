@@ -90,7 +90,9 @@
             |-- space-grotesk-latin-700-normal.woff2
         |-- site.css
         |-- site.js
+    |-- checklist.html
     |-- downloads
+        |-- linkedin-authority-architect.plugin
         |-- spnarkhede-linkedin.plugin
     |-- gdpr.html
     |-- icon.png
@@ -120,6 +122,65 @@
 |-- LICENSE
 |-- NOTICE
 |-- plugins
+    |-- linkedin-authority-architect
+        |-- .claude-plugin
+            |-- icon.png
+            |-- plugin.json
+        |-- .codex-plugin
+            |-- plugin.json
+        |-- assets
+            |-- icon.png
+        |-- commands
+            |-- about.md
+            |-- audit.md
+            |-- evidence.md
+            |-- experience.md
+            |-- headline.md
+            |-- infographic.md
+        |-- LICENSE
+        |-- NOTICE
+        |-- README.md
+        |-- skills
+            |-- linkedin-authority-architect
+                |-- references
+                    |-- config
+                        |-- audit-settings.yaml
+                        |-- evidence-policy.md
+                        |-- infographic-design.yaml
+                        |-- scoring-rubric.yaml
+                    |-- examples
+                        |-- shubham-profile-audit.md
+                    |-- GPT_CONFIGURATION.md
+                    |-- MASTER_INSTRUCTIONS.md
+                    |-- prompts
+                        |-- about-rewrite.md
+                        |-- experience-rewrite.md
+                        |-- headline-rewrite.md
+                        |-- infographic-prompt.md
+                        |-- profile-analysis.md
+                    |-- README.md
+                    |-- skills
+                        |-- 01-profile-intake.md
+                        |-- 02-pdf-extraction.md
+                        |-- 03-screenshot-analysis.md
+                        |-- 04-profile-scoring.md
+                        |-- 05-banner-audit.md
+                        |-- 06-photo-audit.md
+                        |-- 07-headline-audit.md
+                        |-- 08-about-audit.md
+                        |-- 09-featured-audit.md
+                        |-- 10-experience-audit.md
+                        |-- 11-evidence-validation.md
+                        |-- 12-conversion-optimisation.md
+                        |-- 13-priority-ranking.md
+                        |-- 14-report-generation.md
+                        |-- 15-infographic-generation.md
+                        |-- 16-quality-assurance.md
+                    |-- templates
+                        |-- audit-report.md
+                        |-- evidence-register.csv
+                        |-- infographic-content.md
+                |-- SKILL.md
     |-- spnarkhede-linkedin
         |-- .claude-plugin
             |-- icon.png
@@ -128,6 +189,7 @@
             |-- plugin.json
         |-- assets
             |-- icon.png
+            |-- paypal.png
         |-- LICENSE
         |-- NOTICE
         |-- README.md

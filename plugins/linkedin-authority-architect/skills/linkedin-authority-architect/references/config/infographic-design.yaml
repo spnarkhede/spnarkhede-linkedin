@@ -1,0 +1,75 @@
+design:
+  canvas:
+    width: 1080
+    height: 1350
+    orientation: portrait
+    aspect_ratio: "4:5"
+
+  palette:
+    background: "#FFFFFF"
+    primary_text: "#14253D"
+    secondary_text: "#526174"
+    border: "#DCE4EA"
+    accent: "#1768C1"
+    positive: "#168653"
+    negative: "#CE3D47"
+    light_positive: "#F0FAF3"
+    light_negative: "#FFF3F3"
+    light_neutral: "#F5F8FB"
+
+  typography:
+    family: "Clean sans-serif"
+    title_weight: bold
+    section_weight: bold
+    body_weight: regular
+    minimum_readable_size: 16
+
+  layout:
+    header:
+      include:
+        - name
+        - title
+        - subtitle
+        - score
+        - six_category_scores
+
+    central:
+      include:
+        - banner
+        - photo
+        - name
+        - headline
+        - about
+        - featured
+        - experience
+
+    annotations:
+      minimum: 6
+      maximum: 8
+      arrows_required: true
+      positive_color: green
+      negative_color: red
+
+    bottom:
+      heading: "Top Priority Fixes"
+      numbered_fixes: 3
+
+    footer:
+      left: "Person name"
+      right: "Profile Audit"
+
+  restrictions:
+    gradients: false
+    stock_photography: false
+    sidebar_ui: false
+    unnecessary_icons: false
+    decorative_clutter: false
+    invented_metrics: false
+
+quality:
+  exact_dimensions_required: true
+  no_cropping: true
+  no_outer_whitespace: true
+  readable_labels: true
+  consistent_scores: true
+  truthful_content: true

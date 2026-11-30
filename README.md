@@ -54,6 +54,16 @@ Call a skill by typing `/` in Claude, or just describe the task and the agent pi
 
 Or clone the repo and open the folder in Claude Code. The skills in `.claude/skills/` activate with no plugin install.
 
+### Option 4: Claude Code, second plugin
+
+The guided audit has its own plugin with slash commands such as `/linkedin-authority-architect:audit`:
+
+```
+/plugin install linkedin-authority-architect@spnarkhede
+```
+
+For Codex use `codex plugin add linkedin-authority-architect@spnarkhede`. See [its README](plugins/linkedin-authority-architect/README.md).
+
 ## Install on other AI platforms
 
 Find your tool in the table, then follow its section below.

@@ -105,3 +105,191 @@ footer .legal { margin-top:10px; }
 
 @media (max-width:900px) { .hero { grid-template-columns:1fr; } .steps, .how, .yesno { grid-template-columns:1fr; } .grid { grid-template-columns:repeat(2,1fr); } h1 { font-size:40px; } }
 @media (max-width:560px) { .grid { grid-template-columns:1fr; } nav .links { display:none; } .legal-body table { font-size:14px; } }
+
+/* Checklist page */
+.wrap.full { max-width:1900px; }
+.ck-main { padding:32px 0 56px; }
+.ck-toolbar { display:flex; flex-wrap:wrap; gap:12px; align-items:center; justify-content:space-between; margin-bottom:20px; }
+.ck-toolbar p { margin:0; color:var(--body); max-width:760px; }
+.ck-toolbar .btn { padding:10px 18px; font-size:15px; }
+.sheet { background:#fff; border:1px solid var(--line); border-radius:14px; padding:28px; margin-bottom:28px; }
+.sheet-head { display:grid; grid-template-columns:1fr 1.1fr; gap:28px; align-items:end; padding-bottom:18px; border-bottom:1px solid var(--line); }
+.sheet-head h2 { font-size:34px; margin:0 0 4px; }
+.sheet-head p { margin:0; color:var(--body); }
+.fields { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; }
+.fields label { display:block; font-size:12px; font-weight:700; color:#6B7789; }
+.fields input { width:100%; border:0; border-bottom:2px solid var(--navy); background:transparent; font:inherit; font-size:15px; padding:6px 0; color:var(--ink); border-radius:0; }
+.fields input:focus { outline:2px solid var(--blue); outline-offset:2px; }
+.front { display:grid; grid-template-columns:minmax(300px,24%) 1fr; gap:28px; margin-top:22px; }
+.ck-left { border-right:1px solid var(--line); padding-right:24px; }
+.ck-kicker { font-size:12px; font-weight:700; letter-spacing:1px; color:var(--blueInk); text-transform:uppercase; }
+.ck-title { font-family:'Space Grotesk', Arial, sans-serif; font-weight:700; font-size:26px; margin:0 0 6px; color:var(--navy); }
+.ck-hint { font-size:13px; font-style:italic; color:#6B7789; margin:0 0 10px; }
+.ck-sec { margin-top:14px; }
+.ck-sec h3 { margin:0 0 4px; font-family:'Space Grotesk', Arial, sans-serif; font-size:16px; color:var(--navy); }
+.ck-sec h3 span { color:var(--blueInk); margin-right:6px; }
+.ck { display:flex; gap:8px; align-items:flex-start; font-size:14px; line-height:1.4; margin:4px 0; cursor:pointer; }
+.ck input { margin:2px 0 0; width:15px; height:15px; flex:none; accent-color:var(--blueInk); }
+.ck.task { color:#1E7A4E; font-weight:700; }
+.ck.post input { accent-color:var(--blueInk); }
+.cmd { display:block; margin:3px 0 0 23px; padding:0; border:0; background:none; text-align:left; font-family:'JetBrains Mono', Consolas, monospace; font-size:12px; color:var(--blueInk); cursor:pointer; }
+.cmd::before { content:"▶ "; }
+.cmd:hover { text-decoration:underline; }
+.plan-wrap { overflow-x:auto; margin-top:14px; }
+.ck-sub { margin:0 0 6px; font-size:13px; font-weight:600; color:var(--ink); }
+.ck-toolbar-actions { display:flex; flex-wrap:wrap; gap:12px 18px; align-items:center; }
+.ck-opt { display:flex; align-items:center; gap:8px; font-size:14px; color:var(--body); cursor:pointer; }
+.ck-opt input { width:16px; height:16px; accent-color:var(--blueInk); }
+.appendix { display:none; }
+.appx-sec h4 { margin:0 0 4px; font-family:'Space Grotesk', Arial, sans-serif; font-size:14px; letter-spacing:.5px; text-transform:uppercase; color:var(--navy); }
+.appx-sec h4 span { color:var(--blueInk); margin-right:6px; }
+.ck-ctl { display:flex; gap:8px; margin-bottom:8px; }
+.ck-ctl button { font:inherit; font-size:12px; font-weight:600; padding:4px 10px; border:1px solid var(--line); border-radius:8px; background:var(--paper); color:var(--ink); cursor:pointer; }
+.ck-ctl button:hover { border-color:var(--blueInk); }
+.osec { border-bottom:1px solid var(--line); padding:6px 0; }
+.ohead { display:flex; align-items:center; gap:8px; width:100%; padding:3px 0; border:0; background:none; font:inherit; text-align:left; cursor:pointer; color:var(--navy); }
+.ohead::after { content:"▸"; margin-left:auto; color:var(--blueInk); font-size:12px; }
+.ohead[aria-expanded="true"]::after { content:"▾"; }
+.onum { font-family:'Space Grotesk', Arial, sans-serif; font-weight:700; color:var(--blueInk); font-size:14px; min-width:20px; }
+.otitle { font-family:'Space Grotesk', Arial, sans-serif; font-weight:700; font-size:15px; }
+.ocount { font-size:11px; color:#6B7789; background:var(--paper); border:1px solid var(--line); border-radius:999px; padding:0 7px; }
+.ocmds .cmd { margin:1px 0 0 28px; }
+.obody { margin:6px 0 4px 28px; }
+.obody[hidden] { display:none; }
+.why { display:block; font-size:12px; font-style:italic; color:#6B7789; font-weight:400; margin-top:1px; }
+.optfoot { margin-top:14px; }
+table.plan { width:100%; min-width:1040px; border-collapse:collapse; table-layout:fixed; }
+table.plan th { background:var(--navy); color:#fff; font-size:14px; padding:8px; text-align:center; }
+table.plan td { border:1px solid var(--line); vertical-align:top; padding:8px 9px; font-size:13px; }
+table.plan col.wkcol { width:13%; }
+td.wk { background:#E6EFFA; }
+td.wk b { font-size:17px; color:var(--navy); display:block; }
+td.wk small { color:#6B7789; display:block; margin-bottom:6px; }
+td.wk .lab { font-size:11px; font-weight:700; color:var(--blueInk); margin-top:6px; }
+td.wk code { display:block; font-size:11px; color:var(--blueInk); }
+td.hol { background:#ECEEF2; color:#6B7789; font-style:italic; text-align:center; vertical-align:middle; }
+.dayhead { font-weight:700; color:var(--navy); margin-bottom:4px; }
+.ptype { color:#C2620F; }
+.legend { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:14px; font-size:13px; color:#6B7789; }
+.legend b { color:var(--ink); }
+.legend .mix { color:#C2620F; }
+.below { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; margin-top:18px; padding-top:14px; border-top:1px solid var(--line); }
+.back-title { font-family:'Space Grotesk', Arial, sans-serif; font-size:34px; font-weight:700; margin:0 0 4px; color:var(--navy); }
+.tips { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; margin-top:18px; }
+.tip { border-radius:12px; padding:18px 20px; }
+.tip h3 { margin:0 0 8px; font-family:'Space Grotesk', Arial, sans-serif; font-size:19px; }
+.tip ul { margin:0; padding-left:18px; font-size:14px; color:var(--ink); }
+.tip li { margin-bottom:5px; }
+.tip .use { margin-top:8px; font-size:12px; color:#6B7789; }
+.tip .use code { color:var(--blueInk); }
+.tip.blue { background:#E6EFFA; } .tip.blue h3 { color:var(--blueInk); }
+.tip.orange { background:#FCEFE2; } .tip.orange h3 { color:#C2620F; }
+.tip.green { background:#E4F3EA; } .tip.green h3 { color:#1E7A4E; }
+.bottom { display:grid; grid-template-columns:2fr 1fr; gap:28px; margin-top:26px; }
+.bottom h3 { font-family:'Space Grotesk', Arial, sans-serif; font-size:22px; margin:0 0 4px; color:var(--navy); }
+table.track { width:100%; border-collapse:collapse; margin-top:10px; font-size:14px; }
+table.track th { background:var(--navy); color:#fff; padding:7px 8px; text-align:center; }
+table.track th:first-child, table.track td:first-child { text-align:left; font-weight:700; width:19%; }
+table.track td { border:1px solid var(--line); padding:0; height:34px; }
+table.track td:first-child { padding:0 8px; }
+table.track input { width:100%; height:100%; border:0; background:transparent; padding:0 6px; font:inherit; text-align:center; }
+.skillref { background:var(--paper); border-radius:12px; padding:16px 20px; }
+.skillref div { font-size:13px; margin-bottom:3px; color:#6B7789; }
+.skillref .cmd { display:inline; margin:0; }
+.skillref .cmd::before { content:""; }
+.credit { margin-top:22px; text-align:center; font-size:13px; color:#6B7789; }
+
+@media screen and (max-width:1100px) { .front, .sheet-head, .bottom { grid-template-columns:1fr; } .ck-left { border-right:0; padding-right:0; } .tips, .below, .legend { grid-template-columns:1fr; } .fields { grid-template-columns:repeat(2,1fr); } }
+
+@media print {
+  /* A3 landscape: 420 x 297 mm, 10 mm margins leave a 400 x 277 mm sheet (about 1512 x 1047 CSS px).
+     The front and back each fill one page. Sections print as they appear on screen, so leave them collapsed. */
+  @page { size: A3 landscape; margin: 10mm; }
+  * { -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+  html, body { background:#fff; }
+  header, footer, .toast, .noprint { display:none !important; }
+  .wrap.full { max-width:none; padding:0; }
+  .ck-main { padding:0; }
+  .sheet { border:0; border-radius:0; padding:0; margin:0; break-inside:avoid; }
+  #front { break-after:page; }
+  #back { break-after:auto; }
+  body.print-all #back { break-after:page; }
+  body.print-all .appendix { display:block; }
+  /* Sections always print collapsed so the layout is the same on every print. */
+  .obody { display:none !important; }
+  .ohead::after { display:none; }
+  .plan-wrap { overflow:visible; margin-top:6px; }
+  table.plan { min-width:0; }
+  tr, .tip, .osec { break-inside:avoid; }
+  .fields input, table.track input { color:#000; }
+
+  /* Front page */
+  #front { font-size:9px; zoom:1.1; }
+  #front .sheet-head { padding-bottom:8px; gap:20px; }
+  #front .sheet-head h2 { font-size:22px; margin-bottom:2px; }
+  #front .sheet-head p { font-size:10px; }
+  #front .fields label { font-size:8px; }
+  #front .fields input { font-size:10px; padding:2px 0; }
+  #front .front { grid-template-columns:240px 1fr; gap:14px; margin-top:8px; }
+  #front .ck-left { padding-right:12px; }
+  #front .ck-kicker { font-size:8px; }
+  #front .ck-title { font-size:15px; margin-bottom:2px; }
+  #front .ck-sub { font-size:9px; margin-bottom:2px; }
+  #front .ck-hint { font-size:8px; margin:0 0 4px; line-height:1.3; }
+  #front .osec { padding:2px 0; }
+  #front .ohead { padding:1px 0; gap:5px; }
+  #front .onum { font-size:10px; min-width:14px; }
+  #front .otitle { font-size:10.5px; }
+  #front .ocount { font-size:8px; padding:0 5px; }
+  #front .ohead::after { font-size:8px; }
+  #front .ocmds .cmd { font-size:8px; margin:0 0 0 19px; line-height:1.3; }
+  #front .obody { margin:2px 0 2px 19px; }
+  #front .ck { font-size:9px; gap:4px; margin:1px 0; line-height:1.25; }
+  #front .ck input { width:9px; height:9px; margin:1px 0 0; }
+  #front .why { font-size:8px; }
+  #front table.plan th { font-size:9px; padding:3px; }
+  #front table.plan td { padding:3px 4px; font-size:9px; }
+  #front td.wk b { font-size:11px; }
+  #front td.wk small { margin-bottom:2px; font-size:8px; }
+  #front td.wk .lab { font-size:7px; margin-top:2px; }
+  #front td.wk code { font-size:7.5px; }
+  #front td.wk strong { font-size:8.5px; line-height:1.2; display:block; }
+  #front .dayhead { font-size:9px; margin-bottom:1px; }
+  #front table.plan .cmd { font-size:7.5px; margin:0 0 0 13px; }
+  #front .below { gap:14px; margin-top:6px; padding-top:6px; }
+  #front .ck-sec { margin-top:0; }
+  #front .ck-sec h3 { font-size:10.5px; margin-bottom:1px; }
+  #front .below .cmd { font-size:8px; margin:2px 0 0 14px; }
+  #front .legend { font-size:8.5px; margin-top:6px; gap:10px; }
+
+  /* Optional third page: every action item in four columns */
+  #appendix { font-size:10px; zoom:1.25; }
+  #appendix .back-title { font-size:24px; }
+  #appendix .appx { columns:4; column-gap:22px; margin-top:12px; }
+  #appendix .appx-sec { break-inside:avoid; margin-bottom:12px; }
+  #appendix h4 { margin:0 0 3px; font-size:11px; }
+  #appendix .ck { font-size:9.5px; gap:5px; margin:2px 0; line-height:1.25; }
+  #appendix .ck input { width:10px; height:10px; margin:1px 0 0; }
+  #appendix .why { font-size:8.5px; }
+
+  /* Back page */
+  #back { font-size:10px; zoom:1.2; }
+  #back .back-title { font-size:24px; }
+  #back .sub { font-size:11px; }
+  #back .tips { gap:12px; margin-top:10px; }
+  #back .tip { padding:10px 14px; }
+  #back .tip h3 { font-size:13px; margin-bottom:4px; }
+  #back .tip ul { font-size:10px; padding-left:14px; }
+  #back .tip li { margin-bottom:2px; }
+  #back .tip .use { font-size:9px; margin-top:4px; }
+  #back .bottom { gap:20px; margin-top:14px; }
+  #back .bottom h3 { font-size:15px; }
+  #back .ck-hint { font-size:9px; margin-bottom:4px; }
+  #back table.track { font-size:10px; margin-top:4px; }
+  #back table.track th { padding:4px 6px; }
+  #back table.track td { height:24px; }
+  #back .skillref { padding:10px 14px; }
+  #back .skillref div { font-size:10px; margin-bottom:1px; }
+  #back .skillref .cmd { font-size:10px; }
+  #back .credit { margin-top:10px; font-size:9px; }
+}

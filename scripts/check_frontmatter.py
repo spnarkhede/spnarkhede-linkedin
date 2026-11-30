@@ -6,7 +6,7 @@ import re
 
 import yaml
 
-from common import CLAUDE_PLUGIN, ROOT, SKILLS_DIR, load_json, main_guard, report, skill_dirs, split_frontmatter
+from common import AUTHORITY_SKILLS_DIR, CLAUDE_PLUGIN, ROOT, SKILLS_DIR, load_json, main_guard, report, skill_dirs, split_frontmatter
 
 MAX_DESCRIPTION = 400
 EM_DASH = "\u2014"
@@ -44,7 +44,7 @@ def run() -> int:
     elif count != len(dirs):
         errors.append(f"plugin.json declares {count} skills but {len(dirs)} folders exist")
 
-    for folder in dirs:
+    for folder in [*dirs, *sorted(p for p in AUTHORITY_SKILLS_DIR.iterdir() if p.is_dir())]:
         skill_file = folder / "SKILL.md"
         rel = skill_file.relative_to(ROOT)
         if not skill_file.is_file():
@@ -75,7 +75,7 @@ def run() -> int:
         if EM_DASH in text:
             errors.append(f"{rel}: contains an em dash")
 
-    return report(errors, f"{len(dirs)} skills have valid frontmatter in {SKILLS_DIR.relative_to(ROOT)}")
+    return report(errors, f"{len(dirs)} skills in {SKILLS_DIR.relative_to(ROOT)} and the authority skill have valid frontmatter")
 
 
 if __name__ == "__main__":

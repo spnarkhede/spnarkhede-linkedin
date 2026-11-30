@@ -7,6 +7,12 @@
       "source": { "source": "local", "path": "./plugins/spnarkhede-linkedin" },
       "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
       "category": "Productivity"
+    },
+    {
+      "name": "linkedin-authority-architect",
+      "source": { "source": "local", "path": "./plugins/linkedin-authority-architect" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
     }
   ]
 }

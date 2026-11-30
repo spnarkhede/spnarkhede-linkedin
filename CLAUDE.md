@@ -5,6 +5,7 @@ For AI agents and humans changing this repo. `AGENTS.md` (Codex) and `CLAUDE.md`
 ## Layout
 
 - `plugins/spnarkhede-linkedin/skills/<name>/SKILL.md` is the only place to edit skill content.
+- `plugins/linkedin-authority-architect/` is a second plugin: one meta skill (`skills/linkedin-authority-architect/SKILL.md`), six slash commands in `commands/`, and the 32 step, config, prompt and template files in `skills/linkedin-authority-architect/references/`. It has its own version in its two plugin manifests and its entries in both marketplace files. It is not part of the "exactly 16 skills" count and is not mirrored into `.claude/skills/`.
 - `.claude/skills/`, `.github/skills/`, `skills/` and `docs/prompts/` are generated copies. Never edit them by hand. Run `python scripts/sync_mirrors.py`.
 - `docs/downloads/spnarkhede-linkedin.plugin` is generated. Run `python scripts/build_plugin.py`.
 - `docs/license.html` embeds the root `LICENSE` text between its `LICENSE:START` and `LICENSE:END` markers. Edit `LICENSE`, then run `python scripts/sync_mirrors.py`.

@@ -1,0 +1,91 @@
+version: "1.0"
+
+scoring:
+  minimum: 1
+  maximum: 10
+  overall_denominator: 60
+  overall_maximum: 100
+  rounding: nearest_integer
+
+categories:
+  audience:
+    label: "Audience clarity"
+    description: >
+      How easily the target visitor can identify
+      that this professional is relevant to them.
+    criteria:
+      - Target role is clear
+      - Relevant audience is identifiable
+      - Positioning is sufficiently focused
+      - Professional speciality is understandable
+
+  outcome:
+    label: "Outcome clarity"
+    description: >
+      How clearly the profile communicates
+      measurable professional achievements.
+    criteria:
+      - Specific outcomes
+      - Quantified improvements
+      - Clear scope and impact
+      - Connection to professional activities
+
+  offer:
+    label: "Offer clarity"
+    description: >
+      How clearly the profile communicates the
+      expertise or professional value available.
+    criteria:
+      - Recognisable professional identity
+      - Clear speciality
+      - Differentiation
+      - Alignment with target opportunities
+
+  proof:
+    label: "Proof strength"
+    description: >
+      How credible, specific, relevant, and
+      accessible the supporting evidence is.
+    criteria:
+      - Measurable achievements
+      - Relevant professional experience
+      - Project demonstrations
+      - Supporting recommendations
+      - Consistent factual claims
+
+  path:
+    label: "Conversion path"
+    description: >
+      How easily interested visitors can inspect
+      relevant work and take the desired action.
+    criteria:
+      - Clear next action
+      - Accessible portfolio or proof
+      - Relevant Featured content
+      - Low-friction contact options
+
+  goal:
+    label: "Goal relevance"
+    description: >
+      How well the complete profile supports
+      the user's stated objective.
+    criteria:
+      - Target role alignment
+      - Relevant terminology
+      - Relevant evidence
+      - Consistent professional positioning
+
+score_bands:
+  very_weak: [1, 2]
+  weak: [3, 4]
+  developing: [5, 6]
+  strong: [7, 8]
+  exceptional: [9, 10]
+
+rules:
+  - "Score existing content, not suggested content"
+  - "Support every score with a reason"
+  - "Do not invent evidence"
+  - "Do not award automatic points for followers"
+  - "Do not treat prestige as a substitute for impact"
+  - "Use the same scores in every output"

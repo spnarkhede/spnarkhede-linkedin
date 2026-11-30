@@ -1,0 +1,5 @@
+claim_id,claim,source,source_location,category,status,approved_for_use,notes
+E001,"Example quantified result","LinkedIn PDF","Experience - company A","Engineering impact","USER_REPORTED","Yes","Use with correct employer attribution"
+E002,"Example AI project","Profile screenshot","Projects section","AI project","DOCUMENTED","Yes","Project described; commercial traction not verified"
+E003,"Example uptime figure","Banner screenshot","Banner","Reliability","CONFLICTING","No","Check against PDF value"
+E004,"Example customer revenue","Not supplied","Unknown","Commercial proof","MISSING","No","Do not invent"

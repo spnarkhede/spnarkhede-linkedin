@@ -8,6 +8,11 @@ import subprocess
 import sys
 
 from common import (
+    AUTHORITY_CLAUDE_PLUGIN,
+    AUTHORITY_CODEX_PLUGIN,
+    AUTHORITY_DIR,
+    AUTHORITY_NAME,
+    AUTHORITY_SKILLS_DIR,
     CLAUDE_MARKETPLACE,
     CLAUDE_PLUGIN,
     CODEX_MARKETPLACE,
@@ -24,12 +29,49 @@ from common import (
 SHARED_FIELDS = ("name", "version", "description", "author", "repository", "homepage", "license")
 
 
-def marketplace_entry(data: dict, label: str, errors: list[str]) -> dict:
-    entries = [p for p in data.get("plugins", []) if p.get("name") == PLUGIN_NAME]
+def marketplace_entry(data: dict, label: str, errors: list[str], name: str = PLUGIN_NAME) -> dict:
+    entries = [p for p in data.get("plugins", []) if p.get("name") == name]
     if len(entries) != 1:
-        errors.append(f"{label}: expected exactly one plugin named {PLUGIN_NAME}, found {len(entries)}")
+        errors.append(f"{label}: expected exactly one plugin named {name}, found {len(entries)}")
         return {}
     return entries[0]
+
+
+def check_shared(sources: dict, errors: list[str]) -> None:
+    for field in SHARED_FIELDS:
+        values = {label: json.dumps(data[field], sort_keys=True) for label, data in sources.items() if field in data}
+        if len(set(values.values())) > 1:
+            detail = "; ".join(f"{label}={value}" for label, value in values.items())
+            errors.append(f"field {field!r} differs: {detail}")
+
+
+def check_authority(errors: list[str]) -> None:
+    """The authority plugin has its own version, but its manifests must agree with each other."""
+    claude_plugin = load_json(AUTHORITY_CLAUDE_PLUGIN)
+    codex_plugin = load_json(AUTHORITY_CODEX_PLUGIN)
+    claude_entry = marketplace_entry(load_json(CLAUDE_MARKETPLACE), ".claude-plugin/marketplace.json", errors, AUTHORITY_NAME)
+    marketplace_entry(load_json(CODEX_MARKETPLACE), ".agents/plugins/marketplace.json", errors, AUTHORITY_NAME)
+    check_shared(
+        {
+            f"{AUTHORITY_NAME} claude plugin.json": claude_plugin,
+            f"{AUTHORITY_NAME} codex plugin.json": codex_plugin,
+            f"{AUTHORITY_NAME} claude marketplace entry": claude_entry,
+        },
+        errors,
+    )
+    skill = AUTHORITY_SKILLS_DIR / AUTHORITY_NAME / "SKILL.md"
+    if not skill.is_file():
+        errors.append(f"missing {skill.relative_to(ROOT)}")
+    references = AUTHORITY_SKILLS_DIR / AUTHORITY_NAME / "references"
+    count = len([p for p in references.rglob("*") if p.is_file()]) if references.is_dir() else 0
+    if count != 32:
+        errors.append(f"{references.relative_to(ROOT)} must hold the 32 reference files, found {count}")
+    commands = list((AUTHORITY_DIR / "commands").glob("*.md"))
+    if not commands:
+        errors.append(f"{AUTHORITY_DIR.relative_to(ROOT)}/commands has no slash commands")
+    icon = AUTHORITY_CODEX_PLUGIN.parent.parent / codex_plugin["interface"]["composerIcon"]
+    if not icon.is_file():
+        errors.append(f"{AUTHORITY_NAME} composerIcon missing: {icon.relative_to(ROOT)}")
 
 
 def run() -> int:
@@ -48,11 +90,8 @@ def run() -> int:
     if GEMINI_EXTENSION.is_file():
         sources["gemini-extension.json"] = load_json(GEMINI_EXTENSION)
 
-    for field in SHARED_FIELDS:
-        values = {label: json.dumps(data[field], sort_keys=True) for label, data in sources.items() if field in data}
-        if len(set(values.values())) > 1:
-            detail = "; ".join(f"{label}={value}" for label, value in values.items())
-            errors.append(f"field {field!r} differs: {detail}")
+    check_shared(sources, errors)
+    check_authority(errors)
 
     marketplace_version = load_json(CLAUDE_MARKETPLACE).get("metadata", {}).get("version")
     if marketplace_version != claude_plugin.get("version"):

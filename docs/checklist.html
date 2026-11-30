@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LinkedIn Profile and Visibility Checklist · spnarkhede-LinkedIn</title>
+<meta name="description" content="A3 landscape checklist: set up your LinkedIn profile once with the 16 skills, then follow a 7 week plan from 1 December 2026 to 15 January 2027. Print it or tick it on screen.">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="./"><img src="icon.png" alt="">spnarkhede-LinkedIn</a>
+      <div class="links"><a href="./#install">Install</a><a href="./#skills">Skills</a><a href="checklist.html" aria-current="page">Checklist</a><a href="./#faq">FAQ</a><a href="privacy.html">Privacy</a><a href="gdpr.html">GDPR</a><a href="license.html">License</a><a href="https://github.com/spnarkhede/spnarkhede-linkedin">GitHub</a></div>
+    </nav>
+  </div>
+</header>
+
+<main class="ck-main">
+  <div class="wrap full">
+    <div class="ck-toolbar noprint">
+      <p>Tick boxes on screen, or print on A3 landscape (front and back) and tick them by hand. Sections always print collapsed so the sheet fits exactly. Tick the option on the right to add a third page with every action item. Click any skill command to copy it. Nothing you type here is saved or sent anywhere, so print or save it as a PDF before you close the tab.</p>
+      <div class="ck-toolbar-actions">
+        <label class="ck-opt"><input type="checkbox" id="print-all"> Also print all 77 action items (adds a third page)</label>
+        <button class="btn primary" type="button" id="print">Print or save as PDF</button>
+      </div>
+    </div>
+
+    <!-- FRONT -->
+    <section class="sheet" id="front">
+      <div class="sheet-head">
+        <div>
+          <h2>LinkedIn Profile and Visibility Checklist</h2>
+          <p>Set up your profile once, then follow the weekly plan from 1 December 2026 to 15 January 2027. Tick each box when done.</p>
+        </div>
+        <div class="fields">
+          <div><label for="f-name">Name</label><input id="f-name" type="text" autocomplete="off"></div>
+          <div><label for="f-dept">Department</label><input id="f-dept" type="text" autocomplete="off"></div>
+          <div><label for="f-start">Start date</label><input id="f-start" type="text" autocomplete="off"></div>
+          <div><label for="f-end">End date (all done)</label><input id="f-end" type="text" autocomplete="off"></div>
+        </div>
+      </div>
+
+      <div class="front">
+        <div class="ck-left">
+          <div class="ck-kicker">Setup</div>
+          <h2 class="ck-title">Do once</h2>
+          <p class="ck-sub">14 sections · 77 action points · from zero to All-Star</p>
+          <p class="ck-hint">Each skill works in your AI tool. In Claude type the command. In other tools say "Use the linkedin-headline skill". Paste your profile text and fill every [X] with real facts. Open a section to see its action items (top line) and why each matters (italic line).</p>
+          <div class="ck-ctl noprint"><button type="button" id="open-all">Expand all</button><button type="button" id="close-all">Collapse all</button></div>
+          <div id="do-once"></div>
+          <p class="ck-hint optfoot">Synthesised from 18+ LinkedIn optimization guides. Review and update your profile every quarter alongside your résumé. All-Star requires: photo, headline, industry, location, summary, experience, education, 3+ skills, 50+ connections.</p>
+        </div>
+
+        <div>
+          <div class="ck-kicker">Daily + 3 posts a week</div>
+          <h2 class="ck-title">Weekly plan: 1 December 2026 to 15 January 2027</h2>
+          <p class="ck-hint">Skill commands in the plan start with /spnarkhede-linkedin: (example: /spnarkhede-linkedin:linkedin-about).</p>
+          <div class="plan-wrap">
+            <table class="plan" aria-label="Weekly plan">
+              <colgroup><col class="wkcol"><col><col><col><col><col></colgroup>
+              <thead><tr><th>Week</th><th>Monday</th><th>Tuesday</th><th>Wednesday</th><th>Thursday</th><th>Friday</th></tr></thead>
+              <tbody id="plan"></tbody>
+            </table>
+          </div>
+          <div class="below" id="below"></div>
+          <div class="legend">
+            <div><b>Post mix</b> <span class="mix">30% reach · 60% teaching · 10% selling</span></div>
+            <div><b>Daily time</b> about 30 min, plus 60 min on post days</div>
+            <div><b>Grey days</b> holidays and days off: nothing to do</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BACK -->
+    <section class="sheet" id="back">
+      <h2 class="back-title">Tips and tricks</h2>
+      <p class="sub" style="margin:0">Keep this side next to you while you work through the plan.</p>
+      <div class="tips" id="tips"></div>
+
+      <div class="bottom">
+        <div>
+          <h3>Measure your progress</h3>
+          <p class="ck-hint">Find the numbers on your profile (Analytics) and in your post statistics. Growth over 7 weeks matters more than any single number.</p>
+          <table class="track" id="track"></table>
+        </div>
+        <div class="skillref">
+          <h3>All 16 skills</h3>
+          <p class="ck-hint">Type /spnarkhede-linkedin: followed by the name:</p>
+          <div id="skillref"></div>
+        </div>
+      </div>
+      <p class="credit">© 2026 Shubham Narkhede · shubhamnarkhede.com · Free for personal use. Not affiliated with LinkedIn, Anthropic, OpenAI, Google, GitHub or Microsoft.</p>
+    </section>
+
+    <!-- PRINT ONLY: all action items, shown only when "Also print all 77 action items" is ticked -->
+    <section class="sheet appendix" id="appendix" aria-hidden="true">
+      <h2 class="back-title">Full action checklist</h2>
+      <p class="sub" style="margin:0">All 14 sections with every action item. The italic line explains why it matters.</p>
+      <div class="appx" id="appx"></div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>Made by <a href="https://www.shubhamnarkhede.com">Shubham Narkhede</a> · <a href="https://www.github.com/spnarkhede">GitHub</a> · <a href="https://www.linkedin.com/in/spnarkhede">LinkedIn</a> · Proprietary license. Not affiliated with LinkedIn, Anthropic, OpenAI, Google, GitHub or Microsoft.</div>
+    <div class="legal"><a href="checklist.html">Checklist</a> · <a href="privacy.html">Privacy policy</a> · <a href="gdpr.html">GDPR</a> · <a href="license.html">License</a></div>
+  </div>
+</footer>
+<div class="toast" id="toast">Copied</div>
+
+<script src="assets/site.js"></script>
+<script>
+  const PFX = "/spnarkhede-linkedin:";
+  const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  const box = (html, cls = "") => `<label class="ck ${cls}"><input type="checkbox"><span>${html}</span></label>`;
+  const cmd = (name, short) => `<button type="button" class="cmd" data-copy="${PFX}${name}">${short ? "" : PFX}${name}</button>`;
+
+  // Three extra do-once sections that sit below the plan (not part of the 14 above).
+  const sections = [
+    ["A", "Positioning", ["Positioning line: I help [market] get [result] through [process], after [achievement]", "Unique voice: 3 phrases that sound like you", "3 to 4 content pillars chosen"], []],
+    ["B", "Systems", ["Post templates (Canva, Figma or PowerPoint)", "Content board for ideas (Notion, Trello or a sheet)", "Target list: 50 people and 10 companies"], []],
+    ["C", "Final check", ["Full profile review, both languages proofread", "Turn “Share profile updates” back on"], ["linkedin-profile-review-loop"]]
+  ];
+  const sectionHtml = ([n, title, items, skills]) =>
+    `<div class="ck-sec"><h3><span>${n}</span>${esc(title)}</h3>${items.map((t) => box(esc(t))).join("")}${skills.map((s) => cmd(s)).join("")}</div>`;
+  document.getElementById("below").innerHTML = sections.map((s) => `<div>${sectionHtml(s)}</div>`).join("");
+  const optimization = [
+    ["01", "Before you start", [
+      ["Turn off “Notify Network” before editing", "Settings & Privacy → How others see your activity → off"],
+      ["Define 3 things you want to convey", "Your value, your target role, your unique angle"],
+      ["Identify 3 people to request recommendations from", "Manager, peer, client — diverse perspectives"],
+      ["Note 3 companies/organisations to connect with", "Follow them now; recruiters scan followers first"]]],
+    ["02", "Profile photo", [
+      ["Professional headshot — recent, high quality", "Profiles with photos get 21× more views"],
+      ["75% face, 25% neutral/plain background", "No sunglasses, no group crops, no selfies"],
+      ["Business-appropriate attire, natural smile", "Match dress code of your target industry"],
+      ["Taken within last 24 months (or after style change)", "Outdated photos erode trust at interviews"]]],
+    ["03", "Background / banner", [
+      ["Replace the default grey with a branded image", "1584 × 396 px recommended (4:1 ratio)"],
+      ["Reflects industry, personal brand, or value proposition", "Even a favourite colour beats the default"],
+      ["Optionally include a quote, USP, or testimonial", "Text overlays turn it into a second headline"]]],
+    ["04", "Headline", [
+      ["Up to 220 characters — use as many as possible", "Most visible text after your name; shows in search"],
+      ["Includes current or target job title", "Recruiters search by title — match their language"],
+      ["Adds 2–3 key skills, specialisations, or value prop", "Formula: Role | Skill | Industry | Value"],
+      ["Packed with keywords your recruiter would search", "Paste job ads into a word-cloud tool to find top terms"],
+      ["No “Seeking opportunities” or “Open to work” text here", "Use the dedicated “Open to Work” feature instead"],
+      ["Avoids generic buzzwords (creative, driven, strategic)", "Be specific — vague adjectives add no signal"]]],
+    ["05", "Custom URL & contact info", [
+      ["Set personalised URL: linkedin.com/in/yourname", "Add to résumé, email signature, and business card"],
+      ["Add professional email address (visible to connections)", "Use a non-personal domain if possible"],
+      ["Link personal website, portfolio, or blog", "Change label from “Other” to a descriptive title"],
+      ["Add location and industry fields accurately", "Required for job recommendations and local searches"]]],
+    ["06", "About / summary", [
+      ["First 2–3 lines are a compelling hook", "“See more” is only shown after ~300 chars — hook fast"],
+      ["Written in first person (“I help…” not “John helps…”)", "Third person reads as stiff and impersonal"],
+      ["3–5 short paragraphs; use white space generously", "People who have a summary get 3.9× more views"],
+      ["Answers: What do you do? Why? What is your value?", "The “30-second commercial” — skills + story + next step"],
+      ["Include quantified achievements and key outcomes", "Numbers cut through — “Led team of 12” beats “team leader”"],
+      ["Rich with industry keywords throughout naturally", "All profile text is indexed for LinkedIn search"],
+      ["Ends with a clear call to action (how to reach you)", "Add email address so non-connections can contact you"],
+      ["Use up to 2,000–2,600 characters available", "More content = higher completeness score"],
+      ["Avoid copy-pasting your résumé — tell a human story", "Inject personality, values, and outside interests if relevant"]]],
+    ["07", "Featured section", [
+      ["Highlight 3–5 best posts, articles, or media samples", "Prime visual real estate — most relevant content first"],
+      ["Mix formats: articles, links, PDFs, presentations", "Video intro or project decks perform especially well"],
+      ["Keep content current — remove outdated items", "Stale featured content signals inactivity"]]],
+    ["08", "Experience", [
+      ["List all relevant roles (last 10–15 years minimum)", "Include internships, freelance, part-time, and leadership roles"],
+      ["Each role: title, employer, dates, location, description", "Link company name so the logo appears automatically"],
+      ["Use bullet points starting with action verbs", "Led, Built, Increased, Delivered — not “responsible for”"],
+      ["Quantify results wherever possible", "“Grew revenue 40%” beats “improved results”"],
+      ["Include a brief context line for unknown companies", "One sentence: what the company does and its scale"],
+      ["Add media — PDFs, links, decks, or project samples", "Attachments convert a profile into an online portfolio"],
+      ["Must include a current position (even “Student / In Transition”)", "Recruiters filter by current title — blank = invisible"],
+      ["Consistent formatting across all roles", "Same date format, punctuation style, and bullet structure"],
+      ["Complements — does not duplicate — your résumé", "Add context, personality, and media not possible on paper"]]],
+    ["09", "Education", [
+      ["List all institutions — start with most recent", "Include study abroad, online degrees, bootcamps"],
+      ["Spell out full degree name, major, concentration, minor", "“Master of Business Administration” not “MBA”"],
+      ["Include GPA only if 3.0 / 4.0 or above", "Omit graduation year if there is a gap to explain"],
+      ["List relevant clubs, committees, positions of responsibility", "Demonstrates leadership and soft skills beyond grades"],
+      ["Add relevant courses, certifications, and honours", "Especially valuable for recent graduates and career changers"]]],
+    ["10", "Skills & endorsements", [
+      ["Add 10–50 relevant skills (minimum 5)", "5+ skills = 17× more profile views; 10–15 is optimal"],
+      ["Pin top 3 most important skills to the top", "Only the first 3 show without clicking “see more”"],
+      ["Match skills to keywords in target job descriptions", "Remove outdated or irrelevant skills regularly"],
+      ["Request endorsements from managers, peers, clients", "Top 3 skills with 25+ endorsements signal credibility"],
+      ["Endorse others to encourage reciprocation", "Endorsements are visible social proof to recruiters"]]],
+    ["11", "Recommendations", [
+      ["Aim for 3–5 recommendations minimum", "Include at least one manager, one peer, one direct report"],
+      ["Request with a personalised, specific ask", "Tell them what skill or project to highlight"],
+      ["Write 2–3 recommendations for others first", "Often prompts reciprocal recommendations organically"],
+      ["Hide (not delete) generic or weak recommendations", "Quality over quantity — specific > “great to work with”"]]],
+    ["12", "Additional sections", [
+      ["Licences & Certifications — industry and professional", "Include expiry dates and issuing body"],
+      ["Volunteer Experience — paid-equivalent in hiring value", "41% of hiring managers value it equally to paid work"],
+      ["Projects — class, freelance, side projects, competitions", "Brief: what you did, your role, tools used, outcomes"],
+      ["Courses — relevant online, LinkedIn Learning, university", "Boosts credibility and signals continuous learning"],
+      ["Accomplishments — awards, honours, patents, publications", "Quantify where possible: “Top 5% of 800 sellers”"],
+      ["Languages — list all with proficiency level", "Even basic proficiency can differentiate you"],
+      ["Organisations & Associations — professional memberships", "Use discretion with religious or political affiliations"],
+      ["Open to Work — specify roles and locations precisely", "Visible to recruiters only OR public — your choice"]]],
+    ["13", "Activity & engagement", [
+      ["Post valuable content 1–2 times per week", "Consistency boosts algorithm visibility more than volume"],
+      ["Comment thoughtfully on peers' and leaders' posts", "Meaningful comments increase reach faster than likes"],
+      ["Share articles with your own written insight added", "Always add a personal takeaway — never just hit “share”"],
+      ["Join 3–5 groups relevant to industry and career goals", "Participate — answers and insights build thought leadership"],
+      ["Personalise every connection request you send", "State one specific reason you want to connect"],
+      ["Aim for 100–500+ connections over time", "50 minimum — below 50 reduces search ranking significantly"],
+      ["Follow target companies and respond to their posts", "Some recruiters check profile before checking applicants list"]]],
+    ["14", "Privacy, settings & All-Star", [
+      ["Set profile to Public for maximum recruiter visibility", "Active job seekers should always have a public profile"],
+      ["Reach “All-Star” profile strength", "Requires: photo, headline, industry, 50+ connections, 3+ skills, summary, experience"],
+      ["Check Social Selling Index (SSI) score regularly", "Visit linkedin.com/sales/ssi — compare to your industry"],
+      ["Turn on Creator Mode if you publish content", "Changes “Connect” to “Follow” — grows broader reach"],
+      ["Review and update profile every quarter", "Update alongside your résumé at end of each quarter"],
+      ["Proofread entire profile — grammar and spelling", "Triple-check: errors signal low attention to detail"]]]
+  ];
+  // Skills shown under each section title even when it is collapsed.
+  const optSkills = {
+    "01": ["linkedin-profile-audit", "linkedin-keyword-research"], "03": ["linkedin-banner"], "04": ["linkedin-headline"],
+    "05": ["linkedin-additional-sections"], "06": ["linkedin-about"], "07": ["linkedin-featured"], "08": ["linkedin-experience"],
+    "09": ["linkedin-education"], "10": ["linkedin-skills-section"], "11": ["linkedin-recommendations"],
+    "12": ["linkedin-additional-sections", "linkedin-projects"], "14": ["linkedin-profile-audit", "linkedin-profile-review-loop"]
+  };
+  document.getElementById("do-once").innerHTML = optimization.map(([n, title, items]) =>
+    `<div class="osec"><button type="button" class="ohead" aria-expanded="false" aria-controls="o-${n}"><span class="onum">${n}</span><span class="otitle">${esc(title)}</span><span class="ocount">${items.length}</span></button>` +
+    `<div class="ocmds">${(optSkills[n] || []).map((s) => cmd(s)).join("")}</div>` +
+    `<div class="obody" id="o-${n}" hidden>${items.map(([a, why]) => box(`${esc(a)}<em class="why">${esc(why)}</em>`)).join("")}</div></div>`).join("");
+
+  const setOpen = (head, open) => {
+    head.setAttribute("aria-expanded", open);
+    document.getElementById(head.getAttribute("aria-controls")).hidden = !open;
+  };
+  const heads = Array.from(document.querySelectorAll(".ohead"));
+  heads.forEach((h) => h.addEventListener("click", () => setOpen(h, h.getAttribute("aria-expanded") !== "true")));
+  document.getElementById("open-all").addEventListener("click", () => heads.forEach((h) => setOpen(h, true)));
+  document.getElementById("close-all").addEventListener("click", () => heads.forEach((h) => setOpen(h, false)));
+
+  // Print-only page with every action item, used when the print option is ticked.
+  document.getElementById("appx").innerHTML = optimization.map(([n, title, items]) =>
+    `<div class="appx-sec"><h4><span>${n}</span>${esc(title)}</h4>${items.map(([a, why]) => box(`${esc(a)}<em class="why">${esc(why)}</em>`)).join("")}</div>`).join("");
+
+  // Weekly plan. Tue 1 Dec 2026 to Fri 15 Jan 2027. Holidays are grey and hold only their name.
+  const daily = () => box("Comment on 20 to 30 posts") + box("Connect: up to 20 requests");
+  const postDay = (type, topic) => daily() + box("30 min engaging before") +
+    box(`<b>Post</b> <span class="ptype">(${type})</span> ${esc(topic)}`, "post") + box("30 min replying after");
+  const taskDay = (task, sk) => daily() + box(esc(task), "task") + (sk ? cmd(sk, true) : "");
+  const H = (name) => ({ holiday: name });
+  const weeks = [
+    { n: 1, range: "1 to 4 Dec", focus: "Audit, photo, banner, headline", skills: ["linkedin-profile-audit", "linkedin-headline"],
+      days: [H("Before start"), ["Tue 1 Dec", taskDay("Before you start + audit", "linkedin-profile-audit")], ["Wed 2 Dec", postDay("reach", "who you help and why")], ["Thu 3 Dec", taskDay("Photo, banner, headline", "linkedin-banner")], ["Fri 4 Dec", postDay("teaching", "one lesson from your work")]] },
+    { n: 2, range: "7 to 11 Dec", focus: "About and Experience", skills: ["linkedin-about", "linkedin-experience"],
+      days: [["Mon 7 Dec", postDay("teaching", "a mistake you fixed")], ["Tue 8 Dec", taskDay("Write About section", "linkedin-about")], ["Wed 9 Dec", postDay("teaching", "a how-to in 5 steps")], ["Thu 10 Dec", taskDay("Rewrite Experience", "linkedin-experience")], ["Fri 11 Dec", postDay("reach", "an opinion on your field")]] },
+    { n: 3, range: "14 to 18 Dec", focus: "Skills, Featured, Education, Projects", skills: ["linkedin-skills-section", "linkedin-featured"],
+      days: [["Mon 14 Dec", postDay("teaching", "a tool you use daily")], ["Tue 15 Dec", taskDay("Skills + Featured", "linkedin-skills-section")], ["Wed 16 Dec", postDay("teaching", "before and after example")], ["Thu 17 Dec", taskDay("Education + Projects", "linkedin-projects")], ["Fri 18 Dec", postDay("selling", "what you offer, one call to action")]] },
+    { n: 4, range: "21 to 25 Dec", focus: "Recommendations, short week", skills: ["linkedin-recommendations"],
+      days: [["Mon 21 Dec", postDay("teaching", "3 lessons from 2026")], ["Tue 22 Dec", taskDay("Send recommendation requests", "linkedin-recommendations")], ["Wed 23 Dec", postDay("reach", "thank your network")], H("Heiligabend"), H("1. Weihnachtstag")] },
+    { n: 5, range: "28 Dec to 1 Jan", focus: "Settings and extras, light week", skills: ["linkedin-additional-sections"],
+      days: [["Mon 28 Dec", taskDay("Extra sections + settings", "linkedin-additional-sections")], ["Tue 29 Dec", taskDay("German profile (optional)", "linkedin-second-language-profile")], ["Wed 30 Dec", postDay("reach", "your year in review")], H("Silvester"), H("Neujahr")] },
+    { n: 6, range: "4 to 8 Jan", focus: "Positioning and systems", skills: ["linkedin-keyword-research"],
+      days: [["Mon 4 Jan", postDay("reach", "your goals for 2027")], ["Tue 5 Jan", taskDay("Positioning line + pillars", "linkedin-keyword-research")], H("Heilige Drei Könige (BW)"), ["Thu 7 Jan", postDay("teaching", "a framework you use")], ["Fri 8 Jan", taskDay("Templates, content board, target list")]] },
+    { n: 7, range: "11 to 15 Jan", focus: "Final review and results", skills: ["linkedin-profile-review-loop", "linkedin-recruiter-reply"],
+      days: [["Mon 11 Jan", postDay("teaching", "a question you hear often")], ["Tue 12 Jan", taskDay("Final profile review", "linkedin-profile-review-loop")], ["Wed 13 Jan", postDay("teaching", "a case study with numbers")], ["Thu 14 Jan", taskDay("Track results, practise recruiter replies", "linkedin-recruiter-reply")], ["Fri 15 Jan", postDay("selling", "how people can work with you") + box("<b>Write your End date at the top</b>")]] }
+  ];
+  document.getElementById("plan").innerHTML = weeks.map((w) => `<tr>
+    <td class="wk"><b>Week ${w.n}</b><small>${w.range}</small><div class="lab">Focus</div><strong>${esc(w.focus)}</strong><div class="lab">Skills</div>${w.skills.map((s) => `<code>${s}</code>`).join("")}</td>
+    ${w.days.map((d) => d.holiday ? `<td class="hol">${esc(d.holiday)}</td>` : `<td><div class="dayhead">${d[0]}</div>${d[1]}</td>`).join("")}
+  </tr>`).join("");
+
+  // Back page
+  const tips = [
+    ["Get found by recruiters", "blue", ["Use the exact job title from postings in your headline and current role.", "Pin the 3 skills that match every role you target.", "Set your real city; add target cities in Open to Work.", "Choose “Recruiters only” for Open to Work. It is not fully hidden from your own employer.", "Repeat each core keyword in headline, About or Experience, and Skills."], "linkedin-keyword-research"],
+    ["Write posts people read", "orange", ["The first line decides everything: start with a result, a number or a scene.", "One idea per post. Short lines, white space, no wall of text.", "Teach more than you sell: 30% reach, 60% teaching, 10% selling.", "End with a question people can answer from experience.", "Never post confidential project details. Share lessons, not internals."]],
+    ["Comment and connect", "green", ["Write comments of 2 to 3 sentences that add a point, not “Great post!”.", "Comment early on posts from people your target employers follow.", "Add a one line personal note to every connection request.", "Stay at 20 requests a day or fewer, and avoid automation tools that break LinkedIn’s rules.", "Reply to every comment on your posts within the first hour if you can."]],
+    ["When a recruiter writes", "blue", ["Answer within 24 hours, even with a polite no.", "Ask for the job description, salary range and work model.", "Ask agency recruiters which company the role is for.", "Do not put your current salary in writing in the first reply.", "Offer 2 concrete time slots for a call."], "linkedin-recruiter-reply"],
+    ["Holiday season", "orange", ["Prepare the posts for 21 to 30 December before 18 December.", "Engagement is often lower between Christmas and New Year: use the time for profile work.", "A short “thank you” or “year in review” post fits the season.", "Restart full rhythm in the first week of January.", "Take the grey days off. Consistency beats intensity."]],
+    ["Using the skills", "green", ["Install the free spnarkhede-LinkedIn plugin from shubhamnarkhede.com, or follow the install tabs on the home page for your AI tool.", "In Claude, type / and pick a skill. In other tools, say “Use the linkedin-headline skill”.", "Paste your profile text or LinkedIn PDF export (More, Save to PDF).", "Replace every [X] with a real number. The skills never invent facts.", "Run the review loop last to polish every section."], "linkedin-profile-review-loop"]
+  ];
+  document.getElementById("tips").innerHTML = tips.map(([title, color, items, sk]) =>
+    `<div class="tip ${color}"><h3>${esc(title)}</h3><ul>${items.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>${sk ? `<div class="use">Use: <code>${PFX}${sk}</code></div>` : ""}</div>`).join("");
+
+  const metrics = ["Profile views", "Search appearances", "New connections", "Followers", "Post impressions", "Recruiter messages"];
+  document.getElementById("track").innerHTML =
+    `<thead><tr><th>Track every Friday</th>${[1, 2, 3, 4, 5, 6, 7].map((n) => `<th>Week ${n}</th>`).join("")}</tr></thead>` +
+    `<tbody>${metrics.map((m) => `<tr><td>${m}</td>${[1, 2, 3, 4, 5, 6, 7].map((n) => `<td><input type="text" aria-label="${m}, week ${n}" autocomplete="off"></td>`).join("")}</tr>`).join("")}</tbody>`;
+
+  const allSkills = [
+    ["linkedin-profile-audit", "score profile, top 5 fixes"], ["linkedin-keyword-research", "keywords from job postings"],
+    ["linkedin-banner", "banner text and image"], ["linkedin-headline", "3 headline options"],
+    ["linkedin-about", "About with a strong hook"], ["linkedin-experience", "result based job entries"],
+    ["linkedin-featured", "pick Featured items"], ["linkedin-education", "complete education"],
+    ["linkedin-projects", "project entries"], ["linkedin-skills-section", "top 3 and skill list"],
+    ["linkedin-recommendations", "requests and drafts"], ["linkedin-additional-sections", "languages, settings"],
+    ["linkedin-second-language-profile", "German profile"], ["linkedin-recruiter-reply", "answer recruiters"],
+    ["linkedin-profile-review-loop", "agents polish a section"], ["linkedin-recruiter-workshop", "build a training"]
+  ];
+  document.getElementById("skillref").innerHTML = allSkills.map(([n, d]) => `<div>${cmd(n, true)} ${esc(d)}</div>`).join("");
+
+  document.getElementById("print").addEventListener("click", () => window.print());
+  const printAll = document.getElementById("print-all");
+  const syncPrintMode = () => document.body.classList.toggle("print-all", printAll.checked);
+  printAll.addEventListener("change", syncPrintMode);
+  window.addEventListener("beforeprint", syncPrintMode);
+</script>
+</body>
+</html>

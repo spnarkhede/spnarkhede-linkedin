@@ -29,6 +29,17 @@ PROMPTS_DIR = ROOT / "docs" / "prompts"
 LICENSE_PAGE = ROOT / "docs" / "license.html"
 PLUGIN_ARCHIVE = ROOT / "docs" / "downloads" / f"{PLUGIN_NAME}.plugin"
 
+# Second plugin: the guided audit meta skill with its 32 reference files.
+AUTHORITY_NAME = "linkedin-authority-architect"
+AUTHORITY_DIR = ROOT / "plugins" / AUTHORITY_NAME
+AUTHORITY_SKILLS_DIR = AUTHORITY_DIR / "skills"
+AUTHORITY_CLAUDE_PLUGIN = AUTHORITY_DIR / ".claude-plugin" / "plugin.json"
+AUTHORITY_CODEX_PLUGIN = AUTHORITY_DIR / ".codex-plugin" / "plugin.json"
+AUTHORITY_ARCHIVE = ROOT / "docs" / "downloads" / f"{AUTHORITY_NAME}.plugin"
+
+# Every plugin folder with the archive built from it.
+PLUGIN_BUILDS = [(PLUGIN_DIR, PLUGIN_ARCHIVE), (AUTHORITY_DIR, AUTHORITY_ARCHIVE)]
+
 FRONTMATTER_RE = re.compile(r"\A---\r?\n(.*?)\r?\n---\r?\n?(.*)\Z", re.DOTALL)
 
 
