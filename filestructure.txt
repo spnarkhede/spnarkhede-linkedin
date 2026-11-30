@@ -81,10 +81,22 @@
 |-- AGENTS.md
 |-- CLAUDE.md
 |-- docs
+    |-- assets
+        |-- fonts
+            |-- inter-latin-wght-normal.woff2
+            |-- LICENSE-Inter.txt
+            |-- LICENSE-SpaceGrotesk.txt
+            |-- space-grotesk-latin-500-normal.woff2
+            |-- space-grotesk-latin-700-normal.woff2
+        |-- site.css
+        |-- site.js
     |-- downloads
         |-- spnarkhede-linkedin.plugin
+    |-- gdpr.html
     |-- icon.png
     |-- index.html
+    |-- license.html
+    |-- privacy.html
     |-- prompts
         |-- all-skills.md
         |-- linkedin-about.md

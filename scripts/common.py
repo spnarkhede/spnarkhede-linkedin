@@ -26,6 +26,7 @@ MIRRORS = [
     ROOT / "skills",
 ]
 PROMPTS_DIR = ROOT / "docs" / "prompts"
+LICENSE_PAGE = ROOT / "docs" / "license.html"
 PLUGIN_ARCHIVE = ROOT / "docs" / "downloads" / f"{PLUGIN_NAME}.plugin"
 
 FRONTMATTER_RE = re.compile(r"\A---\r?\n(.*?)\r?\n---\r?\n?(.*)\Z", re.DOTALL)

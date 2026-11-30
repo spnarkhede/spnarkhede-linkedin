@@ -172,7 +172,7 @@ skills/, .claude/skills/, .github/skills/   generated copies of the skills
 gemini-extension.json, GEMINI.md    Gemini CLI extension
 ROUTER.md, references/              router and shared principles for non plugin agents
 scripts/                            sync, build and check scripts (see AGENTS.md)
-docs/                               download website (GitHub Pages) and docs/prompts
+docs/                               download website (GitHub Pages): landing page, privacy, GDPR, license, prompts
 ```
 
 ## License

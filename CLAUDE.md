@@ -7,6 +7,8 @@ For AI agents and humans changing this repo. `AGENTS.md` (Codex) and `CLAUDE.md`
 - `plugins/spnarkhede-linkedin/skills/<name>/SKILL.md` is the only place to edit skill content.
 - `.claude/skills/`, `.github/skills/`, `skills/` and `docs/prompts/` are generated copies. Never edit them by hand. Run `python scripts/sync_mirrors.py`.
 - `docs/downloads/spnarkhede-linkedin.plugin` is generated. Run `python scripts/build_plugin.py`.
+- `docs/license.html` embeds the root `LICENSE` text between its `LICENSE:START` and `LICENSE:END` markers. Edit `LICENSE`, then run `python scripts/sync_mirrors.py`.
+- Site pages in `docs/` (`index.html`, `privacy.html`, `gdpr.html`, `license.html`) share `docs/assets/site.css`. Fonts are self-hosted. Do not add external scripts, fonts or analytics: the privacy policy says there are none.
 
 ## Versioning
 

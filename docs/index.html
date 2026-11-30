@@ -3,89 +3,33 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>spnarkhede-LinkedIn · 16 Claude skills for your LinkedIn profile</title>
-<meta name="description" content="Free plugin by Shubham Narkhede for Claude, Codex and GitHub Copilot: 16 skills to audit and rewrite every LinkedIn section, find recruiter keywords and answer recruiters.">
+<title>spnarkhede-LinkedIn · 16 AI skills for your LinkedIn profile</title>
+<meta name="description" content="Free plugin by Shubham Narkhede: 16 skills to audit and rewrite every LinkedIn section, find recruiter keywords and answer recruiters. Works with Claude, Codex, GitHub Copilot, Gemini, Cursor and ChatGPT.">
 <link rel="icon" href="icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
-<style>
-  :root { --navy:#0B1F3A; --navy2:#13294A; --paper:#F5F7FA; --ink:#14213D; --body:#4A5568; --blue:#3BA7FF; --blueInk:#1C64B8; --orange:#F28C28; --line:#D9E0EA; }
-  * { box-sizing:border-box; }
-  body { margin:0; font-family:Inter, Arial, sans-serif; color:var(--ink); background:var(--paper); line-height:1.55; }
-  a { color:var(--blueInk); }
-  .wrap { max-width:1120px; margin:0 auto; padding:0 24px; }
-  header { background:var(--navy); color:var(--paper); }
-  nav { display:flex; align-items:center; justify-content:space-between; padding:20px 0; }
-  .brand { display:flex; align-items:center; gap:12px; font-family:'Space Grotesk', Arial, sans-serif; font-weight:700; font-size:20px; color:var(--paper); text-decoration:none; }
-  .brand img { width:36px; height:36px; border-radius:8px; }
-  nav .links a { color:#C3D3E8; text-decoration:none; margin-left:24px; font-size:15px; }
-  nav .links a:hover { color:var(--paper); }
-  .hero { padding:64px 0 88px; display:grid; grid-template-columns:1.3fr 1fr; gap:48px; align-items:center; }
-  .eyebrow { font-family:'Space Grotesk', Arial, sans-serif; letter-spacing:3px; text-transform:uppercase; font-size:13px; color:var(--blue); font-weight:700; }
-  h1 { font-family:'Space Grotesk', Arial, sans-serif; font-size:52px; line-height:1.05; margin:12px 0 20px; }
-  .hero p { color:#C3D3E8; font-size:19px; max-width:560px; }
-  .cta { display:flex; flex-wrap:wrap; gap:12px; margin-top:28px; }
-  .btn { display:inline-flex; align-items:center; gap:8px; padding:14px 22px; border-radius:10px; font-weight:600; text-decoration:none; font-size:16px; border:2px solid transparent; cursor:pointer; }
-  .btn.primary { background:var(--orange); color:var(--ink); }
-  .btn.ghost { border-color:#2E4D78; color:var(--paper); background:transparent; }
-  .meta { margin-top:16px; font-size:14px; color:#8FA7C6; }
-  .panel { background:var(--navy2); border:1px solid #24406A; border-radius:16px; padding:24px; font-size:14px; }
-  .panel .row { display:flex; justify-content:space-between; padding:10px 0; border-bottom:1px solid #24406A; color:#C3D3E8; }
-  .panel .row:last-child { border:0; }
-  .panel b { color:var(--paper); }
-  section { padding:72px 0; }
-  h2 { font-family:'Space Grotesk', Arial, sans-serif; font-size:36px; margin:8px 0 12px; }
-  .sub { color:var(--body); font-size:17px; max-width:720px; }
-  .steps { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; margin-top:32px; }
-  .steps > * { min-width:0; }
-  .card { background:#fff; border:1px solid var(--line); border-radius:14px; padding:24px; }
-  .card h3 { margin:0 0 6px; font-size:19px; font-family:'Space Grotesk', Arial, sans-serif; }
-  .tag { display:inline-block; font-size:12px; font-weight:700; letter-spacing:1px; text-transform:uppercase; color:var(--orange); margin-bottom:8px; }
-  .card ol { padding-left:20px; margin:12px 0 0; color:var(--body); }
-  .card li { margin-bottom:6px; }
-  code, pre { font-family:'JetBrains Mono', Consolas, monospace; font-size:13px; }
-  pre { background:var(--navy); color:#E6EEF8; padding:14px; border-radius:10px; overflow-x:auto; margin:12px 0 0; }
-  .grid { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; margin-top:32px; }
-  .skill { background:#fff; border:1px solid var(--line); border-radius:14px; padding:18px; display:flex; flex-direction:column; gap:8px; }
-  .skill h3 { margin:0; font-size:17px; font-family:'Space Grotesk', Arial, sans-serif; }
-  .skill p { margin:0; font-size:14px; color:var(--body); flex:1; }
-  .skill .try { font-size:13px; color:var(--blueInk); font-style:italic; }
-  .copy { align-self:flex-start; font-size:12px; font-weight:600; border:1px solid var(--line); background:var(--paper); color:var(--ink); border-radius:8px; padding:6px 10px; cursor:pointer; }
-  .copy:hover { border-color:var(--blueInk); }
-  .alt { background:#fff; border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
-  details { background:var(--paper); border:1px solid var(--line); border-radius:12px; padding:16px 20px; margin-top:12px; }
-  summary { font-weight:600; cursor:pointer; }
-  details p { color:var(--body); margin:10px 0 0; }
-  footer { background:var(--navy); color:#8FA7C6; padding:32px 0; font-size:14px; }
-  footer a { color:var(--paper); }
-  .toast { position:fixed; bottom:24px; left:50%; transform:translateX(-50%); background:var(--ink); color:#fff; padding:10px 16px; border-radius:8px; font-size:14px; opacity:0; transition:opacity .2s; pointer-events:none; }
-  .toast.show { opacity:1; }
-  @media (max-width:900px) { .hero { grid-template-columns:1fr; } .steps { grid-template-columns:1fr; } .grid { grid-template-columns:repeat(2,1fr); } h1 { font-size:40px; } }
-  @media (max-width:560px) { .grid { grid-template-columns:1fr; } nav .links { display:none; } }
-</style>
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
 <header>
   <div class="wrap">
     <nav>
-      <a class="brand" href="#"><img src="icon.png" alt="">spnarkhede-LinkedIn</a>
-      <div class="links"><a href="#install">Install</a><a href="#skills">Skills</a><a href="#faq">FAQ</a><a href="https://github.com/spnarkhede/spnarkhede-linkedin">GitHub</a></div>
+      <a class="brand" href="./"><img src="icon.png" alt="">spnarkhede-LinkedIn</a>
+      <div class="links"><a href="#install">Install</a><a href="#skills">Skills</a><a href="#faq">FAQ</a><a href="privacy.html">Privacy</a><a href="gdpr.html">GDPR</a><a href="license.html">License</a><a href="https://github.com/spnarkhede/spnarkhede-linkedin">GitHub</a></div>
     </nav>
     <div class="hero">
       <div>
-        <div class="eyebrow">Free plugin for Claude, Codex and Copilot</div>
+        <div class="eyebrow">Free plugin · any AI tool</div>
         <h1>Get found by recruiters on LinkedIn</h1>
-        <p>16 Claude skills that audit your profile, rewrite every section in the words recruiters search for, and help you answer when they write.</p>
+        <p>16 AI skills that audit your profile, rewrite every section in the words recruiters search for, and help you answer when they write. Use them in Claude, Codex, GitHub Copilot, Gemini, Cursor, ChatGPT and more.</p>
         <div class="cta">
           <a class="btn primary" href="downloads/spnarkhede-linkedin.plugin" download>Download the plugin</a>
-          <a class="btn ghost" href="#install">How to install</a>
+          <a class="btn ghost" href="#install">Install in your AI tool</a>
         </div>
         <div class="meta">Version 1.1.1 · Free for personal use · No GitHub account needed</div>
       </div>
       <div class="panel" aria-label="Plugin facts">
         <div class="row"><span>Skills</span><b>16</b></div>
-        <div class="row"><span>Works in</span><b>Chat, Cowork, Claude Code</b></div>
-        <div class="row"><span>Plans</span><b>Pro, Max, Team, Enterprise</b></div>
+        <div class="row"><span>Works in</span><b>Claude, Codex, Copilot, Gemini, Cursor, ChatGPT</b></div>
+        <div class="row"><span>Format</span><b>Open SKILL.md files</b></div>
         <div class="row"><span>Author</span><b>Shubham Narkhede</b></div>
         <div class="row"><span>Price</span><b>Free, personal use</b></div>
       </div>
@@ -93,70 +37,210 @@
   </div>
 </header>
 
-<section id="install">
+<section id="how">
   <div class="wrap">
-    <div class="eyebrow" style="color:var(--blueInk)">Install</div>
-    <h2>Three ways to add it, pick one</h2>
-    <p class="sub">Option 1 needs nothing but this website. Options 2 and 3 give you automatic updates.</p>
-    <div class="steps">
-      <div class="card">
-        <span class="tag">Easiest · no GitHub</span>
-        <h3>Upload the file</h3>
-        <ol>
-          <li><a href="downloads/spnarkhede-linkedin.plugin" download>Download spnarkhede-linkedin.plugin</a></li>
-          <li>Open claude.ai or the Claude desktop app</li>
-          <li>Go to <b>Customize › Plugins › Add › Upload plugin</b></li>
-          <li>Select the file. Done.</li>
-        </ol>
-      </div>
-      <div class="card">
-        <span class="tag">Gets updates</span>
-        <h3>Add the marketplace</h3>
-        <ol>
-          <li>Go to <b>Customize › Plugins</b></li>
-          <li>Click <b>+</b>, then <b>Add marketplace</b></li>
-          <li>Enter <code>spnarkhede/spnarkhede-linkedin</code></li>
-          <li>Install <b>spnarkhede-linkedin</b></li>
-        </ol>
-      </div>
-      <div class="card">
-        <span class="tag">For developers</span>
-        <h3>Claude Code</h3>
-        <pre>/plugin marketplace add spnarkhede/spnarkhede-linkedin
-/plugin install spnarkhede-linkedin@spnarkhede</pre>
-        <button class="copy" data-copy="/plugin marketplace add spnarkhede/spnarkhede-linkedin&#10;/plugin install spnarkhede-linkedin@spnarkhede">Copy commands</button>
-      </div>
+    <div class="eyebrow" style="color:var(--blueInk)">How it works</div>
+    <h2>One set of skills, every AI tool</h2>
+    <p class="sub">The skills are plain Markdown files, so any AI tool that can read them works. You install them once in the tool you already use. Nothing is sent to this website.</p>
+    <div class="how">
+      <div class="card"><div class="num">1</div><h3>Pick your tool</h3><p>Choose Claude, Codex, Copilot, Gemini, Cursor, ChatGPT or another agent in the install section below.</p></div>
+      <div class="card"><div class="num">2</div><h3>Install or connect</h3><p>Run one command, upload one file, or paste one prompt file. Each tab shows the exact steps.</p></div>
+      <div class="card"><div class="num">3</div><h3>Ask in plain words</h3><p>Say "Audit my LinkedIn profile" and paste your text. The tool picks the right skill.</p></div>
     </div>
-    <p class="sub" style="margin-top:24px">Other tools: Codex CLI <code>codex plugin marketplace add spnarkhede/spnarkhede-linkedin</code>, any SKILL.md agent <code>npx skills add spnarkhede/spnarkhede-linkedin</code>. For ChatGPT or Gemini, paste a file from <a href="prompts/all-skills.md">the prompts bundle</a>.</p>
   </div>
 </section>
 
-<section id="skills" class="alt">
+<section id="install" class="alt">
+  <div class="wrap">
+    <div class="eyebrow" style="color:var(--blueInk)">Install and connect</div>
+    <h2>Pick your AI tool</h2>
+    <p class="sub">Tools marked <span class="badge">Native</span> install the plugin or read the skills directly. Tools marked <span class="badge manual">Manual</span> have no plugin system, so you give them the skill text instead.</p>
+
+    <div class="platforms">
+      <div class="tablist" role="tablist" aria-label="AI platforms">
+        <button class="tab" role="tab" id="tab-claude" aria-controls="panel-claude" aria-selected="true">Claude</button>
+        <button class="tab" role="tab" id="tab-codex" aria-controls="panel-codex" aria-selected="false">Codex</button>
+        <button class="tab" role="tab" id="tab-copilot" aria-controls="panel-copilot" aria-selected="false">GitHub Copilot</button>
+        <button class="tab" role="tab" id="tab-gemini" aria-controls="panel-gemini" aria-selected="false">Gemini CLI</button>
+        <button class="tab" role="tab" id="tab-agents" aria-controls="panel-agents" aria-selected="false">Any agent</button>
+        <button class="tab" role="tab" id="tab-cursor" aria-controls="panel-cursor" aria-selected="false">Cursor and others</button>
+        <button class="tab" role="tab" id="tab-chat" aria-controls="panel-chat" aria-selected="false">ChatGPT and Gemini web</button>
+      </div>
+
+      <div class="tabpanel" role="tabpanel" id="panel-claude" aria-labelledby="tab-claude">
+        <div class="steps">
+          <div class="card">
+            <span class="tag">Easiest · no GitHub</span>
+            <h3>Upload the file</h3>
+            <ol>
+              <li><a href="downloads/spnarkhede-linkedin.plugin" download>Download spnarkhede-linkedin.plugin</a></li>
+              <li>Open claude.ai or the Claude desktop app</li>
+              <li>Go to <b>Customize › Plugins › Add › Upload plugin</b></li>
+              <li>Select the file. Done.</li>
+            </ol>
+          </div>
+          <div class="card">
+            <span class="tag">Gets updates</span>
+            <h3>Add the marketplace</h3>
+            <ol>
+              <li>Go to <b>Customize › Plugins</b></li>
+              <li>Click <b>+</b>, then <b>Add marketplace</b></li>
+              <li>Enter <code>spnarkhede/spnarkhede-linkedin</code></li>
+              <li>Install <b>spnarkhede-linkedin</b></li>
+            </ol>
+          </div>
+          <div class="card">
+            <span class="tag">For developers</span>
+            <h3>Claude Code</h3>
+            <pre>/plugin marketplace add spnarkhede/spnarkhede-linkedin
+/plugin install spnarkhede-linkedin@spnarkhede</pre>
+            <button class="copy" data-copy="/plugin marketplace add spnarkhede/spnarkhede-linkedin&#10;/plugin install spnarkhede-linkedin@spnarkhede">Copy commands</button>
+            <p class="note">Or clone the repo and open it in Claude Code. The skills in <code>.claude/skills/</code> activate with no install.</p>
+          </div>
+        </div>
+        <p class="note">Needs a paid Claude plan (Pro, Max, Team or Enterprise). Call a skill with <code>/spnarkhede-linkedin:linkedin-profile-audit</code> or just describe the task.</p>
+      </div>
+
+      <div class="tabpanel" role="tabpanel" id="panel-codex" aria-labelledby="tab-codex" hidden>
+        <div class="card">
+          <span class="tag">Native · Codex CLI</span>
+          <h3>Add the marketplace, then the plugin</h3>
+          <pre>codex plugin marketplace add spnarkhede/spnarkhede-linkedin
+codex plugin add spnarkhede-linkedin@spnarkhede</pre>
+          <button class="copy" data-copy="codex plugin marketplace add spnarkhede/spnarkhede-linkedin&#10;codex plugin add spnarkhede-linkedin@spnarkhede">Copy commands</button>
+          <p class="note"><code>spnarkhede</code> after the <code>@</code> is the marketplace name. To try a local clone, run <code>codex plugin marketplace add .</code> inside the repo folder. Then ask "Audit my LinkedIn profile".</p>
+        </div>
+      </div>
+
+      <div class="tabpanel" role="tabpanel" id="panel-copilot" aria-labelledby="tab-copilot" hidden>
+        <div class="card">
+          <span class="tag">Native · VS Code and CLI</span>
+          <h3>Use the skills folder</h3>
+          <ol>
+            <li>Clone the repo and open the folder in VS Code, or copy <code>.github/skills/</code> into your own project.</li>
+            <li>Open Copilot Chat in agent mode. Copilot reads <code>.github/skills/&lt;name&gt;/SKILL.md</code> and loads the skill that matches your request.</li>
+            <li>To use the skills in every project, copy the skill folders into your personal skills folder (<code>~/.copilot/skills/</code>).</li>
+          </ol>
+          <pre>git clone https://github.com/spnarkhede/spnarkhede-linkedin</pre>
+          <button class="copy" data-copy="git clone https://github.com/spnarkhede/spnarkhede-linkedin">Copy command</button>
+          <p class="note">Agent skills support depends on your Copilot version and settings. If skills are not picked up, check the current GitHub Copilot documentation. The repo also ships <code>.github/copilot-instructions.md</code>, which points Copilot at the skills.</p>
+        </div>
+      </div>
+
+      <div class="tabpanel" role="tabpanel" id="panel-gemini" aria-labelledby="tab-gemini" hidden>
+        <div class="card">
+          <span class="tag">Native · Gemini CLI</span>
+          <h3>Install as an extension</h3>
+          <pre>gemini extensions install https://github.com/spnarkhede/spnarkhede-linkedin</pre>
+          <button class="copy" data-copy="gemini extensions install https://github.com/spnarkhede/spnarkhede-linkedin">Copy command</button>
+          <p class="note">The extension loads <code>GEMINI.md</code>, which sends Gemini to the matching <code>skills/&lt;name&gt;/SKILL.md</code>. Update later with <code>gemini extensions update spnarkhede-linkedin</code>.</p>
+        </div>
+      </div>
+
+      <div class="tabpanel" role="tabpanel" id="panel-agents" aria-labelledby="tab-agents" hidden>
+        <div class="steps">
+          <div class="card">
+            <span class="tag">Native · skills CLI</span>
+            <h3>Any SKILL.md aware agent</h3>
+            <pre>npx skills add spnarkhede/spnarkhede-linkedin</pre>
+            <button class="copy" data-copy="npx skills add spnarkhede/spnarkhede-linkedin">Copy command</button>
+            <p class="note">Lists the 16 skills and lets you choose the agent to install them for. Add <code>--list</code> to preview first.</p>
+          </div>
+          <div class="card">
+            <span class="tag">Native · Hermes Agent</span>
+            <h3>Clone into the skills folder</h3>
+            <pre>git clone https://github.com/spnarkhede/spnarkhede-linkedin ~/.hermes/skills/spnarkhede-linkedin</pre>
+            <button class="copy" data-copy="git clone https://github.com/spnarkhede/spnarkhede-linkedin ~/.hermes/skills/spnarkhede-linkedin">Copy command</button>
+          </div>
+          <div class="card">
+            <span class="tag">Any other agent</span>
+            <h3>Point it at the router</h3>
+            <p>Add this line to the agent's rules or system prompt:</p>
+            <pre>For any LinkedIn task, read ROUTER.md, then the matching skills/NAME/SKILL.md, and follow it.</pre>
+            <button class="copy" data-copy="For any LinkedIn task, read ROUTER.md, then the matching skills/&lt;name&gt;/SKILL.md, and follow it.">Copy line</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="tabpanel" role="tabpanel" id="panel-cursor" aria-labelledby="tab-cursor" hidden>
+        <div class="card">
+          <span class="tag">Manual · no plugin format</span>
+          <h3>Cursor, Cline, Windsurf, Aider</h3>
+          <ol>
+            <li>Clone the repo, or add it to your workspace.</li>
+            <li><b>Cursor:</b> the rule in <code>.cursor/rules/linkedin.mdc</code> is picked up when the repo is the workspace.</li>
+            <li><b>Cline, Windsurf, Aider and others:</b> add the router line from the "Any agent" tab to the tool's rules or system prompt.</li>
+          </ol>
+          <pre>git clone https://github.com/spnarkhede/spnarkhede-linkedin</pre>
+          <button class="copy" data-copy="git clone https://github.com/spnarkhede/spnarkhede-linkedin">Copy command</button>
+        </div>
+      </div>
+
+      <div class="tabpanel" role="tabpanel" id="panel-chat" aria-labelledby="tab-chat" hidden>
+        <div class="steps">
+          <div class="card">
+            <span class="tag">Manual · quick use</span>
+            <h3>Paste one skill</h3>
+            <ol>
+              <li>Open a skill file in the <a href="https://github.com/spnarkhede/spnarkhede-linkedin/tree/main/docs/prompts">prompts folder</a>.</li>
+              <li>Paste it into a new ChatGPT, Gemini or Copilot Chat conversation.</li>
+              <li>Then paste your profile text.</li>
+            </ol>
+          </div>
+          <div class="card">
+            <span class="tag">Manual · reusable</span>
+            <h3>Custom GPT or Gem</h3>
+            <ol>
+              <li>Download <a href="https://raw.githubusercontent.com/spnarkhede/spnarkhede-linkedin/main/docs/prompts/all-skills.md">all-skills.md</a>.</li>
+              <li>Create a Custom GPT or a Gemini Gem.</li>
+              <li>Upload the file as knowledge. Instruction fields have a length limit, so use a single skill file there if the bundle does not fit.</li>
+            </ol>
+          </div>
+          <div class="card">
+            <span class="tag">Manual · Claude Projects</span>
+            <h3>Project knowledge</h3>
+            <p>Add <code>all-skills.md</code> to a Claude Project's knowledge if you cannot install plugins on your plan.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <p class="note">Check it works: send <b>"Audit my LinkedIn profile."</b> in your tool. It should name a <code>linkedin-*</code> skill and ask for your profile text. If it answers generically, say "use linkedin-profile-audit".</p>
+  </div>
+</section>
+
+<section id="skills">
   <div class="wrap">
     <div class="eyebrow" style="color:var(--blueInk)">The 16 skills</div>
     <h2>One skill per job, use only what you need</h2>
-    <p class="sub">Type <code>/</code> in Claude to pick a skill, or describe the task and Claude chooses. Copy a command to start.</p>
+    <p class="sub">Describe the task and your tool picks the skill, or name it directly. Copy a ready prompt to start.</p>
     <div class="grid" id="grid"></div>
   </div>
 </section>
 
-<section id="faq">
+<section id="faq" class="alt">
   <div class="wrap">
     <div class="eyebrow" style="color:var(--blueInk)">FAQ</div>
     <h2>Questions</h2>
-    <details><summary>Do I need Claude Pro?</summary><p>You need a paid Claude plan: Pro, Max, Team or Enterprise. On a company Enterprise account, your admin may need to allow uploaded plugins.</p></details>
-    <details><summary>Do I need a GitHub account?</summary><p>No. Download the file from this page and upload it in Claude. GitHub is only needed if you want the marketplace route with updates.</p></details>
+    <details><summary>Which AI tools does it work with?</summary><p>Claude, Codex, GitHub Copilot, Gemini CLI, Cursor, Cline, Windsurf, Aider, Hermes and any agent that reads SKILL.md files. ChatGPT, Gemini web and Copilot Chat work by pasting the skill text. See the install tabs above.</p></details>
+    <details><summary>Do I need a paid plan?</summary><p>That depends on your AI tool, not on this plugin. Uploading the plugin in Claude needs a paid Claude plan. The other tools use whatever access you already have. On a company account, your admin may need to allow plugins.</p></details>
+    <details><summary>Do I need a GitHub account?</summary><p>No. Download the file from this page and upload it in Claude, or paste the prompt files into any chat tool. GitHub is only needed for the marketplace, clone and update routes.</p></details>
     <details><summary>Will it invent things on my profile?</summary><p>No. Every skill is told never to invent employers, titles, numbers or quotes. Missing facts show as [X] for you to fill in.</p></details>
-    <details><summary>How do I update?</summary><p>Marketplace users get new versions automatically. If you uploaded the file, download the new version here and upload it again.</p></details>
-    <details><summary>Is my profile data shared with you?</summary><p>No. The plugin is a set of instructions that run inside your own Claude account. Nothing is sent to this website.</p></details>
+    <details><summary>How do I update?</summary><p>Marketplace, extension and clone installs update with the tool's update command or <code>git pull</code>. If you uploaded or pasted a file, download the new version here and use it again.</p></details>
+    <details><summary>Is my profile data shared with you?</summary><p>No. The plugin is a set of instructions that run inside your own AI tool. What you type goes to the AI provider you chose, under that provider's terms. Nothing is sent to this website. Read the <a href="privacy.html">privacy policy</a> and the <a href="gdpr.html">GDPR information</a>.</p></details>
+    <details><summary>What am I allowed to do with it?</summary><p>Install the official plugin and use it for your own personal, non commercial use. Copying, redistributing, commercial use and AI training are not allowed. Read the full <a href="license.html">license</a>.</p></details>
   </div>
 </section>
 
 <footer>
-  <div class="wrap">Made by <a href="https://www.shubhamnarkhede.com">Shubham Narkhede</a> · <a href="https://www.github.com/spnarkhede">GitHub</a> · <a href="https://www.linkedin.com/in/spnarkhede">LinkedIn</a> · © 2026 Shubham Narkhede. All rights reserved. Free for personal use; copying, modifying or redistributing the skills is not permitted. Not affiliated with LinkedIn or Anthropic.</div>
+  <div class="wrap">
+    <div>Made by <a href="https://www.shubhamnarkhede.com">Shubham Narkhede</a> · <a href="https://www.github.com/spnarkhede">GitHub</a> · <a href="https://www.linkedin.com/in/spnarkhede">LinkedIn</a> · Proprietary license. Not affiliated with LinkedIn, Anthropic, OpenAI, Google, GitHub or Microsoft.</div>
+    <div class="legal"><a href="privacy.html">Privacy policy</a> · <a href="gdpr.html">GDPR</a> · <a href="license.html">License</a></div>
+  </div>
 </footer>
 <div class="toast" id="toast">Copied</div>
 
+<script src="assets/site.js"></script>
 <script>
   const skills = [
     ["Audit", "linkedin-profile-audit", "Scores your whole profile on 14 sections and ranks the top 5 fixes.", "Audit my LinkedIn profile"],
@@ -178,25 +262,33 @@
   ];
   const grid = document.getElementById("grid");
   skills.forEach(([title, slug, text, tryIt]) => {
-    const cmd = "/spnarkhede-linkedin:" + slug;
     const el = document.createElement("div");
     el.className = "skill";
-    el.innerHTML = `<h3></h3><p></p><span class="try"></span><button class="copy">Copy command</button>`;
+    el.innerHTML = `<h3></h3><p></p><span class="try"></span><button class="copy">Copy prompt</button>`;
     el.querySelector("h3").textContent = title;
     el.querySelector("p").textContent = text;
     el.querySelector(".try").textContent = "Try: “" + tryIt + "”";
-    el.querySelector("button").dataset.copy = cmd;
+    el.querySelector("button").dataset.copy = "Use the " + slug + " skill. " + tryIt + ".";
     grid.appendChild(el);
   });
-  const toast = document.getElementById("toast");
-  document.addEventListener("click", async (e) => {
-    const b = e.target.closest("[data-copy]");
-    if (!b) return;
-    try { await navigator.clipboard.writeText(b.dataset.copy); toast.textContent = "Copied"; }
-    catch (err) { toast.textContent = "Copy failed, select the text instead"; }
-    toast.classList.add("show");
-    setTimeout(() => toast.classList.remove("show"), 1400);
+
+  const tabs = Array.from(document.querySelectorAll(".tab"));
+  function selectTab(tab) {
+    tabs.forEach((t) => {
+      const on = t === tab;
+      t.setAttribute("aria-selected", on);
+      t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute("aria-controls")).hidden = !on;
+    });
+  }
+  tabs.forEach((tab, i) => {
+    tab.addEventListener("click", () => selectTab(tab));
+    tab.addEventListener("keydown", (e) => {
+      const next = e.key === "ArrowRight" ? tabs[(i + 1) % tabs.length] : e.key === "ArrowLeft" ? tabs[(i - 1 + tabs.length) % tabs.length] : null;
+      if (next) { e.preventDefault(); next.focus(); selectTab(next); }
+    });
   });
+  selectTab(tabs.find((t) => "#" + t.id.replace("tab-", "") === location.hash) || tabs[0]);
 </script>
 </body>
 </html>
