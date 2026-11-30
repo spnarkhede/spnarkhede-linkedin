@@ -1,7 +1,7 @@
 ---
 name: linkedin-recruiter-reply
 description: 'Drafts a reply to a recruiter message on LinkedIn: interested, not now, or not a fit, with the right questions and no oversharing. Use when the user pastes a recruiter InMail or asks how to answer one.'
-license: MIT
+license: Proprietary. All rights reserved. See LICENSE.
 metadata:
   author: Shubham Narkhede
   version: "1.0.0"
@@ -52,3 +52,7 @@ Give a 4 point prep list: check the recruiter's profile, check the posting exist
 ## Output
 
 The reply draft in plain text, the prep list, and one line noting anything the user should confirm before sending.
+
+---
+
+Copyright (c) 2026 Shubham Narkhede. All rights reserved. Proprietary, see LICENSE. Do not copy, modify or redistribute.

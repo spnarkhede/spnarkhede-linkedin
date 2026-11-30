@@ -1,7 +1,7 @@
 ---
 name: linkedin-recruiter-workshop
 description: 'Builds a 60 minute interactive session on being found by recruiters: Standard vs Recruiter licence, recruiter filters, keyword mining, English vs German profiles, active sourcing replies and a keyword practice round. Use when the user is preparing a LinkedIn talk or training.'
-license: MIT
+license: Proprietary. All rights reserved. See LICENSE.
 metadata:
   author: Shubham Narkhede
   version: "1.0.0"
@@ -51,3 +51,7 @@ LinkedIn changes products often. If search tools exist, verify before building: 
 ## Output
 
 The deck with speaker notes, an optional one page worksheet, and the source list.
+
+---
+
+Copyright (c) 2026 Shubham Narkhede. All rights reserved. Proprietary, see LICENSE. Do not copy, modify or redistribute.

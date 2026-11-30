@@ -1,7 +1,7 @@
 ---
 name: linkedin-education
 description: 'Writes LinkedIn Education entries with full degree names, focus areas, thesis and activities. Use when the user wants education entries added, completed or improved.'
-license: MIT
+license: Proprietary. All rights reserved. See LICENSE.
 metadata:
   author: Shubham Narkhede
   version: "1.0.0"
@@ -49,3 +49,7 @@ List the most recent institution first. Include study abroad, online degrees and
 ## Output
 
 Each entry as ready to paste text, most recent first, with any fields the user still needs to confirm.
+
+---
+
+Copyright (c) 2026 Shubham Narkhede. All rights reserved. Proprietary, see LICENSE. Do not copy, modify or redistribute.

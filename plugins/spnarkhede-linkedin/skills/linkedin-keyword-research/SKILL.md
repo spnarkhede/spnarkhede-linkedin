@@ -1,7 +1,7 @@
 ---
 name: linkedin-keyword-research
 description: 'Extracts the job titles, skills, domain terms and certifications recruiters search for from 3 to 5 job postings, and maps the gaps in a LinkedIn profile. Use when the user wants to know which keywords matter for a target role.'
-license: MIT
+license: Proprietary. All rights reserved. See LICENSE.
 metadata:
   author: Shubham Narkhede
   version: "1.0.0"
@@ -49,3 +49,7 @@ Each core keyword should appear in 3 places: headline or current title, About or
 ## Output
 
 The ranked keyword table, a score (core keywords found out of total), the placement plan, and the learning gaps.
+
+---
+
+Copyright (c) 2026 Shubham Narkhede. All rights reserved. Proprietary, see LICENSE. Do not copy, modify or redistribute.

@@ -1,7 +1,7 @@
 ---
 name: linkedin-about
 description: 'Writes a LinkedIn About section in first person with a hook in the first 300 characters, proof with numbers and a clear call to action. Use when the user wants a new or improved About or summary section.'
-license: MIT
+license: Proprietary. All rights reserved. See LICENSE.
 metadata:
   author: Shubham Narkhede
   version: "1.0.0"
@@ -69,3 +69,7 @@ Target 1,200 to 2,000 characters. The limit is 2,600.
 ## Output
 
 The finished About in plain text, the character count, the list of keywords used, and the list of [X] placeholders to fill.
+
+---
+
+Copyright (c) 2026 Shubham Narkhede. All rights reserved. Proprietary, see LICENSE. Do not copy, modify or redistribute.

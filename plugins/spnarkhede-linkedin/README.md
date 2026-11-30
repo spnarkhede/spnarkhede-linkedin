@@ -5,7 +5,7 @@
 Author: Shubham Narkhede
 Website: https://www.shubhamnarkhede.com
 GitHub: https://www.github.com/spnarkhede
-License: MIT
+License: Proprietary, all rights reserved
 
 ## Skills
 

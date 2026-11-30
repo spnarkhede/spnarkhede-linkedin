@@ -1,7 +1,7 @@
 ---
 name: linkedin-experience
 description: 'Rewrites LinkedIn Experience entries with a context line and action verb bullets that end in measurable results. Use when the user wants job entries written, improved or made consistent.'
-license: MIT
+license: Proprietary. All rights reserved. See LICENSE.
 metadata:
   author: Shubham Narkhede
   version: "1.0.0"
@@ -62,3 +62,7 @@ Recent roles get 4 to 5 bullets. Roles older than 10 years get 1 to 2 or a singl
 ## Output
 
 Each role as ready to paste text (title line, date and location line, context line, bullets, skills line), then the list of [X] placeholders, then any title suggestions the user must confirm.
+
+---
+
+Copyright (c) 2026 Shubham Narkhede. All rights reserved. Proprietary, see LICENSE. Do not copy, modify or redistribute.

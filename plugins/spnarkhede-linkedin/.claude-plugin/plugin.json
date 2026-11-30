@@ -1,6 +1,6 @@
 {
   "name": "spnarkhede-linkedin",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "spnarkhede-LinkedIn: 16 skills to audit, write and optimize every LinkedIn profile section, research recruiter keywords, answer recruiters, run a multi agent review loop and build a recruiter visibility workshop.",
   "author": {
     "name": "Shubham Narkhede",
@@ -8,6 +8,15 @@
   },
   "homepage": "https://www.shubhamnarkhede.com",
   "repository": "https://www.github.com/spnarkhede",
-  "license": "MIT",
-  "keywords": ["linkedin", "profile", "recruiter", "job-search", "personal-branding", "career", "keywords", "headline"]
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "linkedin",
+    "profile",
+    "recruiter",
+    "job-search",
+    "personal-branding",
+    "career",
+    "keywords",
+    "headline"
+  ]
 }

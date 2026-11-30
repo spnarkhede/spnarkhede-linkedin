@@ -1,7 +1,7 @@
 ---
 name: linkedin-recommendations
 description: 'Plans LinkedIn recommendations: who to ask, a personal request message, and editable sample drafts for the recommender. Use when the user wants to request, write or improve recommendations.'
-license: MIT
+license: Proprietary. All rights reserved. See LICENSE.
 metadata:
   author: Shubham Narkhede
   version: "1.0.0"
@@ -51,3 +51,7 @@ Suggest the user writes 2 recommendations for others first. Write those drafts o
 ## Output
 
 The recommender plan table, one request message per person, and sample drafts where requested. Remind the user they can hide weak recommendations instead of deleting them.
+
+---
+
+Copyright (c) 2026 Shubham Narkhede. All rights reserved. Proprietary, see LICENSE. Do not copy, modify or redistribute.

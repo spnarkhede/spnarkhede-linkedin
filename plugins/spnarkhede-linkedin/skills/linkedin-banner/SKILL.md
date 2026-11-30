@@ -1,7 +1,7 @@
 ---
 name: linkedin-banner
 description: 'Designs a LinkedIn background banner at 1584 x 396 px with a value line placed clear of the profile photo. Use when the user wants banner text, a banner layout, or a ready to upload banner image.'
-license: MIT
+license: Proprietary. All rights reserved. See LICENSE.
 metadata:
   author: Shubham Narkhede
   version: "1.0.0"
@@ -57,3 +57,7 @@ Without an image tool, give the full spec: colours as hex codes, font names and 
 ## Output
 
 The banner text options, the layout spec, and the PNG file if one was rendered, with one line telling the user to check it on mobile after upload.
+
+---
+
+Copyright (c) 2026 Shubham Narkhede. All rights reserved. Proprietary, see LICENSE. Do not copy, modify or redistribute.

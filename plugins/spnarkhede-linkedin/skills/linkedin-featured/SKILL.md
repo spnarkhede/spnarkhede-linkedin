@@ -1,7 +1,7 @@
 ---
 name: linkedin-featured
 description: 'Picks and titles 3 to 5 LinkedIn Featured items that prove the profile claims. Use when the user wants to set up, reorder or clean the Featured section.'
-license: MIT
+license: Proprietary. All rights reserved. See LICENSE.
 metadata:
   author: Shubham Narkhede
   version: "1.0.0"
@@ -53,3 +53,7 @@ Tell the user to review Featured every quarter and remove anything that no longe
 ## Output
 
 The ordered list of 3 to 5 items, each with card title and one line description, plus the items dropped and why.
+
+---
+
+Copyright (c) 2026 Shubham Narkhede. All rights reserved. Proprietary, see LICENSE. Do not copy, modify or redistribute.

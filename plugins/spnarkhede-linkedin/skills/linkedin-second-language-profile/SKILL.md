@@ -1,7 +1,7 @@
 ---
 name: linkedin-second-language-profile
 description: 'Decides the primary LinkedIn profile language and creates a second language version, for example English and German, adapted to local job title keywords. Use when the user targets recruiters in more than one language.'
-license: MIT
+license: Proprietary. All rights reserved. See LICENSE.
 metadata:
   author: Shubham Narkhede
   version: "1.0.0"
@@ -49,3 +49,7 @@ The feature is not available in the mobile app. LinkedIn does not translate cont
 ## Output
 
 The language recommendation with one reason, the adapted text section by section, the list of keyword swaps made, and the setup steps.
+
+---
+
+Copyright (c) 2026 Shubham Narkhede. All rights reserved. Proprietary, see LICENSE. Do not copy, modify or redistribute.

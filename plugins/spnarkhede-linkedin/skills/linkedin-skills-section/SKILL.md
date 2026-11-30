@@ -1,7 +1,7 @@
 ---
 name: linkedin-skills-section
 description: 'Builds the LinkedIn Skills section: top 3 pinned skills that cover every target role, 30 to 50 grouped skills in recruiter wording, and an endorsement plan. Use when the user wants skills added, cleaned or reordered.'
-license: MIT
+license: Proprietary. All rights reserved. See LICENSE.
 metadata:
   author: Shubham Narkhede
   version: "1.0.0"
@@ -53,3 +53,7 @@ Aim for 30 to 50 skills, grouped for the user's own overview: languages and fram
 ## Output
 
 The pinned top 3 with one line on why, the grouped list to add, the list to remove, and the learning gaps.
+
+---
+
+Copyright (c) 2026 Shubham Narkhede. All rights reserved. Proprietary, see LICENSE. Do not copy, modify or redistribute.

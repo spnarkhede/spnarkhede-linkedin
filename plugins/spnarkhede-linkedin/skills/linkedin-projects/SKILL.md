@@ -1,7 +1,7 @@
 ---
 name: linkedin-projects
 description: 'Writes LinkedIn Projects entries that answer what it does, your role, the stack and the result. Use when the user wants side projects, portfolio apps or work projects added to the Projects section.'
-license: MIT
+license: Proprietary. All rights reserved. See LICENSE.
 metadata:
   author: Shubham Narkhede
   version: "1.0.0"
@@ -50,3 +50,7 @@ Keep 3 to 6 projects. Put first the ones closest to the target role. Drop school
 ## Output
 
 Each project entry as ready to paste text, ordered by relevance, plus the [X] placeholders to fill.
+
+---
+
+Copyright (c) 2026 Shubham Narkhede. All rights reserved. Proprietary, see LICENSE. Do not copy, modify or redistribute.

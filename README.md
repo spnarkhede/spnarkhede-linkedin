@@ -4,7 +4,7 @@
 
 A Claude plugin with 16 skills that audit, write and optimize every section of a LinkedIn profile, find the keywords recruiters search for, answer recruiter messages and run a multi agent review loop.
 
-Author: Shubham Narkhede · Website: [www.shubhamnarkhede.com](https://www.shubhamnarkhede.com) · GitHub: [github.com/spnarkhede](https://www.github.com/spnarkhede) · License: MIT
+Author: Shubham Narkhede · Website: [www.shubhamnarkhede.com](https://www.shubhamnarkhede.com) · GitHub: [github.com/spnarkhede](https://www.github.com/spnarkhede) · License: Proprietary, all rights reserved
 
 Works on every paid Claude plan (Pro, Max, Team, Enterprise) in claude.ai, the desktop app, Cowork and Claude Code.
 
@@ -75,4 +75,6 @@ docs/                               download website (GitHub Pages)
 
 ## License
 
-MIT © 2026 Shubham Narkhede
+Copyright (c) 2026 Shubham Narkhede. All rights reserved.
+
+This is not open source. You may install the official plugin and use the skills for your own personal, non commercial use. You may not copy, modify, redistribute, sell, or use the content to train AI models. Full terms in [LICENSE](LICENSE). For other uses, contact me via [shubhamnarkhede.com](https://www.shubhamnarkhede.com).

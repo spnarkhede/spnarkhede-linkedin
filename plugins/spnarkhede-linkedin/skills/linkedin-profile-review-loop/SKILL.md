@@ -1,7 +1,7 @@
 ---
 name: linkedin-profile-review-loop
 description: 'Runs a multi agent loop on any LinkedIn profile section: a Strategist, a Writer, a Recruiter Critic, an Editor Critic and a blind Judge improve each draft until it scores 85 of 100. Use when the user wants agents that review and improve each other.'
-license: MIT
+license: Proprietary. All rights reserved. See LICENSE.
 metadata:
   author: Shubham Narkhede
   version: "1.0.0"
@@ -78,3 +78,7 @@ Across all sections: same numbers, same titles, same date format, each top 10 ke
 ## Output
 
 Per section: final text, score table, change log naming which agent caused each change, and open [X] placeholders.
+
+---
+
+Copyright (c) 2026 Shubham Narkhede. All rights reserved. Proprietary, see LICENSE. Do not copy, modify or redistribute.
