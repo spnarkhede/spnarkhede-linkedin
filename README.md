@@ -6,7 +6,7 @@ A plugin with 16 skills that audit, write and optimize every section of a Linked
 
 Author: Shubham Narkhede · Website: [www.shubhamnarkhede.com](https://www.shubhamnarkhede.com) · GitHub: [github.com/spnarkhede](https://www.github.com/spnarkhede) · License: Proprietary, all rights reserved
 
-Works on every paid Claude plan (Pro, Max, Team, Enterprise) in claude.ai, the desktop app, Cowork and Claude Code. See [Runtime compatibility](#runtime-compatibility) for the other tools.
+Works on every paid Claude plan (Pro, Max, Team, Enterprise) in claude.ai, the desktop app, Cowork and Claude Code. See [Install on other AI platforms](#install-on-other-ai-platforms) for Codex, Copilot, Gemini, Cursor, ChatGPT and more.
 
 ## Skills
 
@@ -52,42 +52,102 @@ Call a skill by typing `/` in Claude, or just describe the task and the agent pi
 /plugin install spnarkhede-linkedin@spnarkhede
 ```
 
-### Option 4: Codex CLI
+Or clone the repo and open the folder in Claude Code. The skills in `.claude/skills/` activate with no plugin install.
+
+## Install on other AI platforms
+
+Find your tool in the table, then follow its section below.
+
+| Platform | How | Support |
+| --- | --- | --- |
+| Claude Code, Claude Desktop, claude.ai | Marketplace or `.plugin` upload (see above) | Native |
+| [Codex CLI](#codex-cli) | `codex plugin marketplace add` | Native |
+| [GitHub Copilot](#github-copilot-vs-code-and-cli) (VS Code, CLI) | `.github/skills/` | Native |
+| [Gemini CLI](#gemini-cli) | `gemini extensions install` | Native |
+| [Any SKILL.md aware agent](#any-skillmd-aware-agent) | `npx skills add` | Native |
+| [Hermes Agent](#hermes-agent) | Clone into `~/.hermes/skills/` | Native |
+| [Cursor, Cline, Windsurf, Aider](#cursor-cline-windsurf-and-aider) | Clone, rules point at the skills | Manual |
+| [ChatGPT, Gemini web, Copilot Chat](#chatgpt-gemini-web-and-copilot-chat) | Paste the `docs/prompts/` files | Manual |
+
+Every tool reads the same skill files. Nothing is installed twice and nothing differs between platforms except how the tool finds them.
+
+### Codex CLI
 
 ```
 codex plugin marketplace add spnarkhede/spnarkhede-linkedin
 codex plugin add spnarkhede-linkedin@spnarkhede
 ```
 
-### Option 5: Any agent that reads SKILL.md
+`spnarkhede` after the `@` is the marketplace name. To test a local clone, run `codex plugin marketplace add .` from the repo folder. Then ask "Audit my LinkedIn profile" and check that Codex loads a `linkedin-*` skill.
+
+### GitHub Copilot (VS Code and CLI)
+
+1. Clone the repo and open the folder in VS Code, or copy the `.github/skills/` folder into your own project.
+2. Open Copilot Chat in agent mode. Copilot finds the skills in `.github/skills/<name>/SKILL.md` and loads the one that matches your request.
+3. To use the skills in every project, copy the skill folders into your personal skills folder (`~/.copilot/skills/`).
+
+Check the current Copilot documentation if your version does not pick up skills, because agent skills support depends on the Copilot version and settings. The file [.github/copilot-instructions.md](.github/copilot-instructions.md) already points Copilot at the skills.
+
+### Gemini CLI
+
+```
+gemini extensions install https://github.com/spnarkhede/spnarkhede-linkedin
+```
+
+The extension is defined by [gemini-extension.json](gemini-extension.json) and loads [GEMINI.md](GEMINI.md), which sends Gemini to the matching `skills/<name>/SKILL.md`. Update later with `gemini extensions update spnarkhede-linkedin`.
+
+### Any SKILL.md aware agent
 
 ```
 npx skills add spnarkhede/spnarkhede-linkedin
 ```
 
-### Option 6: Clone and open
+The `skills` CLI lists the 16 skills and lets you choose which agent to install them for. Add `--list` to preview without installing.
+
+### Hermes Agent
 
 ```
-git clone https://github.com/spnarkhede/spnarkhede-linkedin
+git clone https://github.com/spnarkhede/spnarkhede-linkedin ~/.hermes/skills/spnarkhede-linkedin
 ```
 
-Open the folder in Claude Code and the skills in `.claude/skills/` activate with no plugin install. GitHub Copilot in VS Code reads `.github/skills/` the same way. Gemini CLI can install the folder as an extension with `gemini extensions install https://github.com/spnarkhede/spnarkhede-linkedin`.
+Hermes reads `skills/*/SKILL.md` from the cloned folder.
 
-### Option 7: Copy and paste (ChatGPT, Gemini web, Copilot Chat)
+### Cursor, Cline, Windsurf and Aider
 
-These tools cannot install a plugin from a repo. Open [docs/prompts/all-skills.md](docs/prompts/all-skills.md), or one file per skill in [docs/prompts/](docs/prompts), and paste it into the chat, a Custom GPT or a Gemini Gem as instructions.
+These tools have no plugin format, so you point them at the skill files.
 
-## Runtime compatibility
+1. Clone the repo, or add it to your workspace.
+2. **Cursor:** the rule in [.cursor/rules/linkedin.mdc](.cursor/rules/linkedin.mdc) is picked up automatically when the repo is the workspace.
+3. **Cline, Windsurf, Aider and others:** add this line to the tool's rules or system prompt: `For any LinkedIn task, read ROUTER.md, then the matching skills/<name>/SKILL.md, and follow it.`
 
-| Platform | How | Support |
-| --- | --- | --- |
-| Claude Code, Claude Desktop, claude.ai | Marketplace or `.plugin` upload | Native |
-| Codex CLI | `codex plugin marketplace add` | Native |
-| Any SKILL.md aware agent | `npx skills add` | Native |
-| GitHub Copilot (VS Code, CLI) | `.github/skills/` | Native |
-| Gemini CLI | `gemini-extension.json` and `GEMINI.md` | Native |
-| Cursor, Cline, Windsurf, Aider | Clone, rules point at `skills/*/SKILL.md` | Manual |
-| ChatGPT, Gemini web, Copilot Chat | Paste `docs/prompts/` files | Manual |
+[AGENTS.md](AGENTS.md) holds the repo rules for tools that read it.
+
+### ChatGPT, Gemini web and Copilot Chat
+
+These tools cannot install a plugin from a repo, so you give them the skill text instead.
+
+1. Download [docs/prompts/all-skills.md](docs/prompts/all-skills.md), or a single skill from [docs/prompts/](docs/prompts).
+2. **Quick use:** paste one skill file into a new chat, then paste your profile text.
+3. **Reusable:** create a Custom GPT (ChatGPT) or a Gem (Gemini) and upload `all-skills.md` as its knowledge file or instructions. Instruction fields have a length limit, so use a single skill file there if the bundle does not fit.
+4. Also works as a Claude Project: add the file to the project knowledge.
+
+## Check that it works
+
+In any tool, send:
+
+> Audit my LinkedIn profile.
+
+The tool should name a `linkedin-*` skill or follow the audit steps, and ask for your profile text. If it answers generically, name the skill directly (for example "use linkedin-profile-audit") or point it at `ROUTER.md`.
+
+## Update
+
+| Install | How to update |
+| --- | --- |
+| Claude marketplace, Claude Code | Update from the plugin menu, or reinstall |
+| Codex CLI | Re-run the two add commands |
+| Gemini CLI | `gemini extensions update spnarkhede-linkedin` |
+| `npx skills`, clone | Run the command again, or `git pull` |
+| Pasted prompts | Download the new files from `docs/prompts/` |
 
 ## Quick start
 
