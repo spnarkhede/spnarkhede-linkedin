@@ -1,6 +1,6 @@
 ---
 name: linkedin-additional-sections
-description: 'Completes LinkedIn extra sections and settings: languages, certifications, volunteer work, courses, honours, Open to Work, custom URL, contact info and visibility. Use when the user wants a profile completed to All-Star strength.'
+description: 'Completes LinkedIn extra sections and settings: languages, certifications, volunteer work, courses, honours, Open to Work, custom URL, contact info and visibility. Use when the user wants a profile completed to All-Star strength. Not for the Skills list (use linkedin-skills-section).'
 license: Proprietary. All rights reserved. See LICENSE.
 metadata:
   author: Shubham Narkhede

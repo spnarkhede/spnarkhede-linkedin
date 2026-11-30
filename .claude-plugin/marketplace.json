@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "Claude plugins by Shubham Narkhede",
-    "version": "1.1.0"
+    "version": "1.1.1"
   },
   "plugins": [
     {
       "name": "spnarkhede-linkedin",
       "source": "./plugins/spnarkhede-linkedin",
-      "description": "16 skills to audit, write and optimize every LinkedIn profile section, research recruiter keywords, answer recruiters and run a multi agent review loop.",
-      "version": "1.1.0",
+      "description": "16 skills to audit, write and optimize every LinkedIn profile section, research recruiter keywords, answer recruiters, run a multi agent review loop and build a recruiter visibility workshop.",
+      "version": "1.1.1",
       "author": {
         "name": "Shubham Narkhede",
         "url": "https://www.shubhamnarkhede.com"

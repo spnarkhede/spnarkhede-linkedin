@@ -1,0 +1,12 @@
+{
+  "name": "spnarkhede",
+  "interface": { "displayName": "Shubham Narkhede" },
+  "plugins": [
+    {
+      "name": "spnarkhede-linkedin",
+      "source": { "source": "local", "path": "./plugins/spnarkhede-linkedin" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}

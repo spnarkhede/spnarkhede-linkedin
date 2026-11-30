@@ -1,6 +1,6 @@
 ---
 name: linkedin-keyword-research
-description: 'Extracts the job titles, skills, domain terms and certifications recruiters search for from 3 to 5 job postings, and maps the gaps in a LinkedIn profile. Use when the user wants to know which keywords matter for a target role.'
+description: 'Extracts the job titles, skills, domain terms and certifications recruiters search for from 3 to 5 job postings, and maps the gaps in a LinkedIn profile. Use when the user wants to know which keywords matter for a target role. Not for a full profile score (use linkedin-profile-audit).'
 license: Proprietary. All rights reserved. See LICENSE.
 metadata:
   author: Shubham Narkhede

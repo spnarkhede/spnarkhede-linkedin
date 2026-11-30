@@ -1,6 +1,6 @@
 ---
 name: linkedin-recruiter-workshop
-description: 'Builds a 60 minute interactive session on being found by recruiters: Standard vs Recruiter licence, recruiter filters, keyword mining, English vs German profiles, active sourcing replies and a keyword practice round. Use when the user is preparing a LinkedIn talk or training.'
+description: 'Builds a 60 minute interactive session on being found by recruiters: Standard vs Recruiter licence, recruiter filters, keyword mining, English vs German profiles, active sourcing replies and a keyword practice round. Use when the user is preparing a LinkedIn talk or training. Not for fixing a personal profile (use linkedin-profile-audit).'
 license: Proprietary. All rights reserved. See LICENSE.
 metadata:
   author: Shubham Narkhede

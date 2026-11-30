@@ -1,6 +1,6 @@
 ---
 name: linkedin-recommendations
-description: 'Plans LinkedIn recommendations: who to ask, a personal request message, and editable sample drafts for the recommender. Use when the user wants to request, write or improve recommendations.'
+description: 'Plans LinkedIn recommendations: who to ask, a personal request message, and editable sample drafts for the recommender. Use when the user wants to request, write or improve recommendations. Not for skill endorsements (use linkedin-skills-section).'
 license: Proprietary. All rights reserved. See LICENSE.
 metadata:
   author: Shubham Narkhede

@@ -2,15 +2,15 @@
 
 # spnarkhede-LinkedIn
 
-A Claude plugin with 16 skills that audit, write and optimize every section of a LinkedIn profile, find the keywords recruiters search for, answer recruiter messages and run a multi agent review loop.
+A plugin with 16 skills that audit, write and optimize every section of a LinkedIn profile, find the keywords recruiters search for, answer recruiter messages and run a multi agent review loop. It runs in Claude, Codex, GitHub Copilot, Gemini CLI and any agent that reads `SKILL.md` files.
 
 Author: Shubham Narkhede · Website: [www.shubhamnarkhede.com](https://www.shubhamnarkhede.com) · GitHub: [github.com/spnarkhede](https://www.github.com/spnarkhede) · License: Proprietary, all rights reserved
 
-Works on every paid Claude plan (Pro, Max, Team, Enterprise) in claude.ai, the desktop app, Cowork and Claude Code.
+Works on every paid Claude plan (Pro, Max, Team, Enterprise) in claude.ai, the desktop app, Cowork and Claude Code. See [Runtime compatibility](#runtime-compatibility) for the other tools.
 
 ## Skills
 
-Call a skill by typing `/` in Claude, or just describe the task and Claude picks the right one.
+Call a skill by typing `/` in Claude, or just describe the task and the agent picks the right one. The `/spnarkhede-linkedin:...` commands below are the Claude form.
 
 | Short name | Command | What it does |
 | --- | --- | --- |
@@ -52,6 +52,43 @@ Call a skill by typing `/` in Claude, or just describe the task and Claude picks
 /plugin install spnarkhede-linkedin@spnarkhede
 ```
 
+### Option 4: Codex CLI
+
+```
+codex plugin marketplace add spnarkhede/spnarkhede-linkedin
+codex plugin add spnarkhede-linkedin@spnarkhede
+```
+
+### Option 5: Any agent that reads SKILL.md
+
+```
+npx skills add spnarkhede/spnarkhede-linkedin
+```
+
+### Option 6: Clone and open
+
+```
+git clone https://github.com/spnarkhede/spnarkhede-linkedin
+```
+
+Open the folder in Claude Code and the skills in `.claude/skills/` activate with no plugin install. GitHub Copilot in VS Code reads `.github/skills/` the same way. Gemini CLI can install the folder as an extension with `gemini extensions install https://github.com/spnarkhede/spnarkhede-linkedin`.
+
+### Option 7: Copy and paste (ChatGPT, Gemini web, Copilot Chat)
+
+These tools cannot install a plugin from a repo. Open [docs/prompts/all-skills.md](docs/prompts/all-skills.md), or one file per skill in [docs/prompts/](docs/prompts), and paste it into the chat, a Custom GPT or a Gemini Gem as instructions.
+
+## Runtime compatibility
+
+| Platform | How | Support |
+| --- | --- | --- |
+| Claude Code, Claude Desktop, claude.ai | Marketplace or `.plugin` upload | Native |
+| Codex CLI | `codex plugin marketplace add` | Native |
+| Any SKILL.md aware agent | `npx skills add` | Native |
+| GitHub Copilot (VS Code, CLI) | `.github/skills/` | Native |
+| Gemini CLI | `gemini-extension.json` and `GEMINI.md` | Native |
+| Cursor, Cline, Windsurf, Aider | Clone, rules point at `skills/*/SKILL.md` | Manual |
+| ChatGPT, Gemini web, Copilot Chat | Paste `docs/prompts/` files | Manual |
+
 ## Quick start
 
 Try one of these in a new chat after installing:
@@ -68,9 +105,14 @@ Every skill follows the same rules: no invented facts or numbers (unknowns becom
 ## Repository layout
 
 ```
-.claude-plugin/marketplace.json     marketplace listing
-plugins/spnarkhede-linkedin/        the plugin (16 skills)
-docs/                               download website (GitHub Pages)
+.claude-plugin/marketplace.json     Claude marketplace listing
+.agents/plugins/marketplace.json    Codex marketplace listing
+plugins/spnarkhede-linkedin/        the plugin (16 skills, Claude and Codex manifests)
+skills/, .claude/skills/, .github/skills/   generated copies of the skills
+gemini-extension.json, GEMINI.md    Gemini CLI extension
+ROUTER.md, references/              router and shared principles for non plugin agents
+scripts/                            sync, build and check scripts (see AGENTS.md)
+docs/                               download website (GitHub Pages) and docs/prompts
 ```
 
 ## License

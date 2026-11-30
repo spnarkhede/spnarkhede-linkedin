@@ -1,6 +1,6 @@
 ---
 name: linkedin-second-language-profile
-description: 'Decides the primary LinkedIn profile language and creates a second language version, for example English and German, adapted to local job title keywords. Use when the user targets recruiters in more than one language.'
+description: 'Decides the primary LinkedIn profile language and creates a second language version, for example English and German, adapted to local job title keywords. Use when the user targets recruiters in more than one language. Not for writing a single section in one language (use the matching section skill, for example linkedin-about).'
 license: Proprietary. All rights reserved. See LICENSE.
 metadata:
   author: Shubham Narkhede

@@ -1,0 +1,200 @@
+|-- .agents
+    |-- plugins
+        |-- marketplace.json
+|-- .claude
+    |-- skills
+        |-- linkedin-about
+            |-- SKILL.md
+        |-- linkedin-additional-sections
+            |-- SKILL.md
+        |-- linkedin-banner
+            |-- SKILL.md
+        |-- linkedin-education
+            |-- SKILL.md
+        |-- linkedin-experience
+            |-- SKILL.md
+        |-- linkedin-featured
+            |-- SKILL.md
+        |-- linkedin-headline
+            |-- SKILL.md
+        |-- linkedin-keyword-research
+            |-- SKILL.md
+        |-- linkedin-profile-audit
+            |-- SKILL.md
+        |-- linkedin-profile-review-loop
+            |-- SKILL.md
+        |-- linkedin-projects
+            |-- SKILL.md
+        |-- linkedin-recommendations
+            |-- SKILL.md
+        |-- linkedin-recruiter-reply
+            |-- SKILL.md
+        |-- linkedin-recruiter-workshop
+            |-- SKILL.md
+        |-- linkedin-second-language-profile
+            |-- SKILL.md
+        |-- linkedin-skills-section
+            |-- SKILL.md
+|-- .claude-plugin
+    |-- marketplace.json
+|-- .cursor
+    |-- rules
+        |-- linkedin.mdc
+|-- .github
+    |-- copilot-instructions.md
+    |-- skills
+        |-- linkedin-about
+            |-- SKILL.md
+        |-- linkedin-additional-sections
+            |-- SKILL.md
+        |-- linkedin-banner
+            |-- SKILL.md
+        |-- linkedin-education
+            |-- SKILL.md
+        |-- linkedin-experience
+            |-- SKILL.md
+        |-- linkedin-featured
+            |-- SKILL.md
+        |-- linkedin-headline
+            |-- SKILL.md
+        |-- linkedin-keyword-research
+            |-- SKILL.md
+        |-- linkedin-profile-audit
+            |-- SKILL.md
+        |-- linkedin-profile-review-loop
+            |-- SKILL.md
+        |-- linkedin-projects
+            |-- SKILL.md
+        |-- linkedin-recommendations
+            |-- SKILL.md
+        |-- linkedin-recruiter-reply
+            |-- SKILL.md
+        |-- linkedin-recruiter-workshop
+            |-- SKILL.md
+        |-- linkedin-second-language-profile
+            |-- SKILL.md
+        |-- linkedin-skills-section
+            |-- SKILL.md
+    |-- workflows
+        |-- verify.yml
+|-- .gitignore
+|-- AGENTS.md
+|-- CLAUDE.md
+|-- docs
+    |-- downloads
+        |-- spnarkhede-linkedin.plugin
+    |-- icon.png
+    |-- index.html
+    |-- prompts
+        |-- all-skills.md
+        |-- linkedin-about.md
+        |-- linkedin-additional-sections.md
+        |-- linkedin-banner.md
+        |-- linkedin-education.md
+        |-- linkedin-experience.md
+        |-- linkedin-featured.md
+        |-- linkedin-headline.md
+        |-- linkedin-keyword-research.md
+        |-- linkedin-profile-audit.md
+        |-- linkedin-profile-review-loop.md
+        |-- linkedin-projects.md
+        |-- linkedin-recommendations.md
+        |-- linkedin-recruiter-reply.md
+        |-- linkedin-recruiter-workshop.md
+        |-- linkedin-second-language-profile.md
+        |-- linkedin-skills-section.md
+|-- gemini-extension.json
+|-- GEMINI.md
+|-- LICENSE
+|-- NOTICE
+|-- plugins
+    |-- spnarkhede-linkedin
+        |-- .claude-plugin
+            |-- icon.png
+            |-- plugin.json
+        |-- .codex-plugin
+            |-- plugin.json
+        |-- assets
+            |-- icon.png
+        |-- LICENSE
+        |-- NOTICE
+        |-- README.md
+        |-- skills
+            |-- linkedin-about
+                |-- SKILL.md
+            |-- linkedin-additional-sections
+                |-- SKILL.md
+            |-- linkedin-banner
+                |-- SKILL.md
+            |-- linkedin-education
+                |-- SKILL.md
+            |-- linkedin-experience
+                |-- SKILL.md
+            |-- linkedin-featured
+                |-- SKILL.md
+            |-- linkedin-headline
+                |-- SKILL.md
+            |-- linkedin-keyword-research
+                |-- SKILL.md
+            |-- linkedin-profile-audit
+                |-- SKILL.md
+            |-- linkedin-profile-review-loop
+                |-- SKILL.md
+            |-- linkedin-projects
+                |-- SKILL.md
+            |-- linkedin-recommendations
+                |-- SKILL.md
+            |-- linkedin-recruiter-reply
+                |-- SKILL.md
+            |-- linkedin-recruiter-workshop
+                |-- SKILL.md
+            |-- linkedin-second-language-profile
+                |-- SKILL.md
+            |-- linkedin-skills-section
+                |-- SKILL.md
+|-- README.md
+|-- references
+    |-- principles.md
+|-- ROUTER.md
+|-- scripts
+    |-- build_plugin.py
+    |-- check_frontmatter.py
+    |-- check_manifests.py
+    |-- check_markdown_references.py
+    |-- check_no_secrets.py
+    |-- common.py
+    |-- sync_mirrors.py
+    |-- update_filestructure.py
+|-- skills
+    |-- linkedin-about
+        |-- SKILL.md
+    |-- linkedin-additional-sections
+        |-- SKILL.md
+    |-- linkedin-banner
+        |-- SKILL.md
+    |-- linkedin-education
+        |-- SKILL.md
+    |-- linkedin-experience
+        |-- SKILL.md
+    |-- linkedin-featured
+        |-- SKILL.md
+    |-- linkedin-headline
+        |-- SKILL.md
+    |-- linkedin-keyword-research
+        |-- SKILL.md
+    |-- linkedin-profile-audit
+        |-- SKILL.md
+    |-- linkedin-profile-review-loop
+        |-- SKILL.md
+    |-- linkedin-projects
+        |-- SKILL.md
+    |-- linkedin-recommendations
+        |-- SKILL.md
+    |-- linkedin-recruiter-reply
+        |-- SKILL.md
+    |-- linkedin-recruiter-workshop
+        |-- SKILL.md
+    |-- linkedin-second-language-profile
+        |-- SKILL.md
+    |-- linkedin-skills-section
+        |-- SKILL.md

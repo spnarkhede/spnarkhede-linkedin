@@ -1,6 +1,6 @@
 ---
 name: linkedin-experience
-description: 'Rewrites LinkedIn Experience entries with a context line and action verb bullets that end in measurable results. Use when the user wants job entries written, improved or made consistent.'
+description: 'Rewrites LinkedIn Experience entries with a context line and action verb bullets that end in measurable results. Use when the user wants job entries written, improved or made consistent. Not for side projects (use linkedin-projects).'
 license: Proprietary. All rights reserved. See LICENSE.
 metadata:
   author: Shubham Narkhede

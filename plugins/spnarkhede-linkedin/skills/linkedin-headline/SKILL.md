@@ -1,6 +1,6 @@
 ---
 name: linkedin-headline
-description: 'Writes a LinkedIn headline of up to 220 characters that matches what recruiters type into search. Use when the user wants a new headline, a headline review, or headline options for a target role.'
+description: 'Writes a LinkedIn headline of up to 220 characters that matches what recruiters type into search. Use when the user wants a new headline, a headline review, or headline options for a target role. Not for the About section (use linkedin-about).'
 license: Proprietary. All rights reserved. See LICENSE.
 metadata:
   author: Shubham Narkhede

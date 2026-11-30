@@ -1,0 +1,1 @@
+LinkedIn profile tasks in this repo are handled by the skills in `.github/skills/`. For any LinkedIn work, read the matching `.github/skills/<name>/SKILL.md` first and follow it. The router is `ROUTER.md` and shared rules are in `references/principles.md`. Never invent facts or numbers; write `[X]` for unknowns.

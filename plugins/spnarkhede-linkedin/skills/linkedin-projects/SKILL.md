@@ -1,6 +1,6 @@
 ---
 name: linkedin-projects
-description: 'Writes LinkedIn Projects entries that answer what it does, your role, the stack and the result. Use when the user wants side projects, portfolio apps or work projects added to the Projects section.'
+description: 'Writes LinkedIn Projects entries that answer what it does, your role, the stack and the result. Use when the user wants side projects, portfolio apps or work projects added to the Projects section. Not for job entries (use linkedin-experience).'
 license: Proprietary. All rights reserved. See LICENSE.
 metadata:
   author: Shubham Narkhede

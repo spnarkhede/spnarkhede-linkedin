@@ -1,6 +1,6 @@
 ---
 name: linkedin-profile-review-loop
-description: 'Runs a multi agent loop on any LinkedIn profile section: a Strategist, a Writer, a Recruiter Critic, an Editor Critic and a blind Judge improve each draft until it scores 85 of 100. Use when the user wants agents that review and improve each other.'
+description: 'Runs a multi agent loop on any LinkedIn profile section: a Strategist, a Writer, a Recruiter Critic, an Editor Critic and a blind Judge improve each draft until it scores 85 of 100. Use when the user wants agents that review and improve each other. Not for a single quick draft (use the matching section skill, for example linkedin-headline).'
 license: Proprietary. All rights reserved. See LICENSE.
 metadata:
   author: Shubham Narkhede

@@ -1,6 +1,6 @@
 ---
 name: linkedin-about
-description: 'Writes a LinkedIn About section in first person with a hook in the first 300 characters, proof with numbers and a clear call to action. Use when the user wants a new or improved About or summary section.'
+description: 'Writes a LinkedIn About section in first person with a hook in the first 300 characters, proof with numbers and a clear call to action. Use when the user wants a new or improved About or summary section. Not for the headline (use linkedin-headline) or job entries (use linkedin-experience).'
 license: Proprietary. All rights reserved. See LICENSE.
 metadata:
   author: Shubham Narkhede

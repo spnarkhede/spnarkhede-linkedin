@@ -1,6 +1,6 @@
 ---
 name: linkedin-featured
-description: 'Picks and titles 3 to 5 LinkedIn Featured items that prove the profile claims. Use when the user wants to set up, reorder or clean the Featured section.'
+description: 'Picks and titles 3 to 5 LinkedIn Featured items that prove the profile claims. Use when the user wants to set up, reorder or clean the Featured section. Not for Projects entries (use linkedin-projects).'
 license: Proprietary. All rights reserved. See LICENSE.
 metadata:
   author: Shubham Narkhede

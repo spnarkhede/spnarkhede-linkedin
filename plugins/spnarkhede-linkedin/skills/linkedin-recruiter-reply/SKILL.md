@@ -1,6 +1,6 @@
 ---
 name: linkedin-recruiter-reply
-description: 'Drafts a reply to a recruiter message on LinkedIn: interested, not now, or not a fit, with the right questions and no oversharing. Use when the user pastes a recruiter InMail or asks how to answer one.'
+description: 'Drafts a reply to a recruiter message on LinkedIn: interested, not now, or not a fit, with the right questions and no oversharing. Use when the user pastes a recruiter InMail or asks how to answer one. Not for rewriting profile text (use linkedin-profile-audit).'
 license: Proprietary. All rights reserved. See LICENSE.
 metadata:
   author: Shubham Narkhede

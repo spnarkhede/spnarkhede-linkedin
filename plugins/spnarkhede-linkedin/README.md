@@ -1,6 +1,6 @@
 # spnarkhede-LinkedIn plugin
 
-16 independent Claude skills that cover every section of a LinkedIn profile, plus keyword research, recruiter replies, a multi agent review loop and a workshop builder. Each skill works on its own. Install only the ones you need.
+16 independent skills that cover every section of a LinkedIn profile, plus keyword research, recruiter replies, a multi agent review loop and a workshop builder. Each skill works on its own. Install only the ones you need. Ships with Claude and Codex manifests.
 
 Author: Shubham Narkhede
 Website: https://www.shubhamnarkhede.com
@@ -38,6 +38,11 @@ Claude Code:
 Claude apps: open the spnarkhede-linkedin.plugin file and press the install button.
 
 Claude Code: claude plugin install from this folder or a marketplace that lists it.
+
+Codex CLI:
+
+    codex plugin marketplace add spnarkhede/spnarkhede-linkedin
+    codex plugin add spnarkhede-linkedin@spnarkhede
 
 ## Principles every skill follows
 

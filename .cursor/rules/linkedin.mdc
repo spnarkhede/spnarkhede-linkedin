@@ -1,0 +1,6 @@
+---
+description: LinkedIn profile work. Read the matching skill before writing or reviewing any LinkedIn content.
+alwaysApply: false
+---
+
+For any LinkedIn task (profile audit, headline, About, Experience, keywords, recruiter replies), read the router in `ROUTER.md` at the repo root, then read the matching `skills/<name>/SKILL.md` and follow it. Rules shared by every skill are in `references/principles.md`. Never invent facts or numbers; write `[X]` for unknowns.

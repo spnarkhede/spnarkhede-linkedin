@@ -1,6 +1,6 @@
 ---
 name: linkedin-education
-description: 'Writes LinkedIn Education entries with full degree names, focus areas, thesis and activities. Use when the user wants education entries added, completed or improved.'
+description: 'Writes LinkedIn Education entries with full degree names, focus areas, thesis and activities. Use when the user wants education entries added, completed or improved. Not for certifications or languages (use linkedin-additional-sections).'
 license: Proprietary. All rights reserved. See LICENSE.
 metadata:
   author: Shubham Narkhede
