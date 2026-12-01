@@ -21,11 +21,12 @@
 <main class="ck-main">
   <div class="wrap full">
     <div class="ck-toolbar noprint">
-      <p>Tick boxes on screen, or print on A3 landscape (front and back) and tick them by hand. Sections always print collapsed so the sheet fits exactly. Tick the option on the right to add a third page with every action item. Click any skill command to copy it. Nothing you type here is saved or sent anywhere, so print or save it as a PDF before you close the tab.</p>
+      <p>Click the text of any checklist line to rewrite it, use the × to remove a line and "+ Add item" to write your own. Tick boxes on screen, or download the PDF and tick them by hand. Sections print collapsed so the sheet fits exactly. Click any skill command to copy it. Nothing you type here is saved or sent anywhere, so download your PDF before you close the tab.</p>
       <div class="ck-toolbar-actions">
         <label class="ck-opt"><input type="checkbox" id="print-all"> Also print all 77 action items (adds a third page)</label>
-        <button class="btn primary" type="button" id="print">Print or save as PDF</button>
+        <button class="btn primary" type="button" id="print">Download PDF</button>
       </div>
+      <p class="ck-note">In the print dialog choose <b>Save as PDF</b> as the printer. The page size is already set to A3 landscape.</p>
     </div>
 
     <!-- FRONT -->
@@ -37,6 +38,7 @@
         </div>
         <div class="fields">
           <div><label for="f-name">Name</label><input id="f-name" type="text" autocomplete="off"></div>
+          <div><label for="f-target">Target Position</label><input id="f-target" type="text" autocomplete="off"></div>
           <div><label for="f-dept">Department</label><input id="f-dept" type="text" autocomplete="off"></div>
           <div><label for="f-start">Start date</label><input id="f-start" type="text" autocomplete="off"></div>
           <div><label for="f-end">End date (all done)</label><input id="f-end" type="text" autocomplete="off"></div>
@@ -55,21 +57,21 @@
         </div>
 
         <div>
-          <div class="ck-kicker">Daily + 3 posts a week</div>
+          <div class="ck-kicker">Every day</div>
           <h2 class="ck-title">Weekly plan: 1 December 2026 to 15 January 2027</h2>
-          <p class="ck-hint">Skill commands in the plan start with /spnarkhede-linkedin: (example: /spnarkhede-linkedin:linkedin-about).</p>
+          <p class="ck-hint">Each day has the same six lines. Click a line to rewrite it. Skill commands in the plan start with /spnarkhede-linkedin: (example: /spnarkhede-linkedin:linkedin-about).</p>
           <div class="plan-wrap">
             <table class="plan" aria-label="Weekly plan">
-              <colgroup><col class="wkcol"><col><col><col><col><col></colgroup>
-              <thead><tr><th>Week</th><th>Monday</th><th>Tuesday</th><th>Wednesday</th><th>Thursday</th><th>Friday</th></tr></thead>
+              <colgroup><col class="wkcol"><col><col><col><col><col><col class="rescol"></colgroup>
+              <thead><tr><th>Week</th><th>Monday</th><th>Tuesday</th><th>Wednesday</th><th>Thursday</th><th>Friday</th><th>End of week</th></tr></thead>
               <tbody id="plan"></tbody>
             </table>
           </div>
           <div class="below" id="below"></div>
           <div class="legend">
             <div><b>Post mix</b> <span class="mix">30% reach · 60% teaching · 10% selling</span></div>
-            <div><b>Daily time</b> about 30 min, plus 60 min on post days</div>
-            <div><b>Grey days</b> holidays and days off: nothing to do</div>
+            <div><b>Make it yours</b> rewrite any line, remove it or add your own</div>
+            <div><b>Grey days</b> holidays and days off, with their dates</div>
           </div>
         </div>
       </div>
@@ -105,6 +107,16 @@
   </div>
 </main>
 
+<section class="coffee noprint" aria-label="Support this work">
+  <div class="wrap">
+    <a href="https://www.paypal.com/qrcodes/p2pqrc/4S225ZYMDJZJJ" class="coffee-qr" aria-label="Buy me a Coffee with PayPal"><img src="assets/paypal.png" width="112" height="110" alt="PayPal QR code"></a>
+    <div>
+      <h2>Buy me a Coffee</h2>
+      <p>If this checklist helped you, you can support my work. Scan the QR code with the PayPal app or click it. The checklist stays free either way.</p>
+    </div>
+  </div>
+</section>
+
 <footer>
   <div class="wrap">
     <div>Made by <a href="https://www.shubhamnarkhede.com">Shubham Narkhede</a> · <a href="https://www.github.com/spnarkhede">GitHub</a> · <a href="https://www.linkedin.com/in/spnarkhede">LinkedIn</a> · Proprietary license. Not affiliated with LinkedIn, Anthropic, OpenAI, Google, GitHub or Microsoft.</div>
@@ -113,11 +125,15 @@
 </footer>
 <div class="toast" id="toast">Copied</div>
 
+<!-- Print only: repeats at the bottom left of every printed page -->
+<div class="coffee-print" aria-hidden="true"><img src="assets/paypal.png" width="70" height="69" alt=""><div><b>Buy me a Coffee</b><span>PayPal</span></div></div>
+
 <script src="assets/site.js"></script>
 <script>
   const PFX = "/spnarkhede-linkedin:";
   const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
-  const box = (html, cls = "") => `<label class="ck ${cls}"><input type="checkbox"><span>${html}</span></label>`;
+  const box = (html, cls = "") => `<div class="ck ${cls}"><input type="checkbox" aria-label="Done"><span class="et" contenteditable="true" spellcheck="false">${html}</span><button type="button" class="rm noprint" aria-label="Remove item" title="Remove">×</button></div>`;
+  const addBtn = `<button type="button" class="add noprint">+ Add item</button>`;
   const cmd = (name, short) => `<button type="button" class="cmd" data-copy="${PFX}${name}">${short ? "" : PFX}${name}</button>`;
 
   // Three extra do-once sections that sit below the plan (not part of the 14 above).
@@ -232,7 +248,7 @@
   document.getElementById("do-once").innerHTML = optimization.map(([n, title, items]) =>
     `<div class="osec"><button type="button" class="ohead" aria-expanded="false" aria-controls="o-${n}"><span class="onum">${n}</span><span class="otitle">${esc(title)}</span><span class="ocount">${items.length}</span></button>` +
     `<div class="ocmds">${(optSkills[n] || []).map((s) => cmd(s)).join("")}</div>` +
-    `<div class="obody" id="o-${n}" hidden>${items.map(([a, why]) => box(`${esc(a)}<em class="why">${esc(why)}</em>`)).join("")}</div></div>`).join("");
+    `<div class="obody" id="o-${n}" hidden>${items.map(([a, why]) => box(`${esc(a)}<em class="why">${esc(why)}</em>`)).join("")}${addBtn}</div></div>`).join("");
 
   const setOpen = (head, open) => {
     head.setAttribute("aria-expanded", open);
@@ -247,31 +263,37 @@
   document.getElementById("appx").innerHTML = optimization.map(([n, title, items]) =>
     `<div class="appx-sec"><h4><span>${n}</span>${esc(title)}</h4>${items.map(([a, why]) => box(`${esc(a)}<em class="why">${esc(why)}</em>`)).join("")}</div>`).join("");
 
-  // Weekly plan. Tue 1 Dec 2026 to Fri 15 Jan 2027. Holidays are grey and hold only their name.
-  const daily = () => box("Comment on 20 to 30 posts") + box("Connect: up to 20 requests");
-  const postDay = (type, topic) => daily() + box("30 min engaging before") +
-    box(`<b>Post</b> <span class="ptype">(${type})</span> ${esc(topic)}`, "post") + box("30 min replying after");
-  const taskDay = (task, sk) => daily() + box(esc(task), "task") + (sk ? cmd(sk, true) : "");
-  const H = (name) => ({ holiday: name });
+  // Weekly plan. Tue 1 Dec 2026 to Fri 15 Jan 2027. Every day carries the same six editable lines.
+  const DAILY = ["Write an Article", "Comment Valuable", "Connect Contacts", "Add Achievement", "Reply Recruiters"];
+  const day = (post, task, sk, extra = "") => (post || box("Write a Post", "post")) + DAILY.map((t) => box(t)).join("") +
+    (task ? box(esc(task), "task") + (sk ? cmd(sk, true) : "") : "") + extra + addBtn;
+  const postDay = (type, topic, extra) => day(box(`Write a Post <span class="ptype">(${type})</span>: ${esc(topic)}`, "post"), null, null, extra);
+  const taskDay = (task, sk) => day(null, task, sk);
+  const H = (date, name) => ({ date, holiday: name });
+  const METRICS = ["Profile views", "Search appearances", "New connections", "Followers", "Post impressions", "Recruiter messages"];
+  const METRICS_SHORT = ["Views", "Searches", "New connections", "Followers", "Impressions", "Recruiter msgs"];
   const weeks = [
     { n: 1, range: "1 to 4 Dec", focus: "Audit, photo, banner, headline", skills: ["linkedin-profile-audit", "linkedin-headline"],
-      days: [H("Before start"), ["Tue 1 Dec", taskDay("Before you start + audit", "linkedin-profile-audit")], ["Wed 2 Dec", postDay("reach", "who you help and why")], ["Thu 3 Dec", taskDay("Photo, banner, headline", "linkedin-banner")], ["Fri 4 Dec", postDay("teaching", "one lesson from your work")]] },
+      days: [H("Mon 30 Nov", "Before start"), ["Tue 1 Dec", taskDay("Before you start + audit", "linkedin-profile-audit")], ["Wed 2 Dec", postDay("reach", "who you help and why")], ["Thu 3 Dec", taskDay("Photo, banner, headline", "linkedin-banner")], ["Fri 4 Dec", postDay("teaching", "one lesson from your work")]] },
     { n: 2, range: "7 to 11 Dec", focus: "About and Experience", skills: ["linkedin-about", "linkedin-experience"],
       days: [["Mon 7 Dec", postDay("teaching", "a mistake you fixed")], ["Tue 8 Dec", taskDay("Write About section", "linkedin-about")], ["Wed 9 Dec", postDay("teaching", "a how-to in 5 steps")], ["Thu 10 Dec", taskDay("Rewrite Experience", "linkedin-experience")], ["Fri 11 Dec", postDay("reach", "an opinion on your field")]] },
     { n: 3, range: "14 to 18 Dec", focus: "Skills, Featured, Education, Projects", skills: ["linkedin-skills-section", "linkedin-featured"],
       days: [["Mon 14 Dec", postDay("teaching", "a tool you use daily")], ["Tue 15 Dec", taskDay("Skills + Featured", "linkedin-skills-section")], ["Wed 16 Dec", postDay("teaching", "before and after example")], ["Thu 17 Dec", taskDay("Education + Projects", "linkedin-projects")], ["Fri 18 Dec", postDay("selling", "what you offer, one call to action")]] },
     { n: 4, range: "21 to 25 Dec", focus: "Recommendations, short week", skills: ["linkedin-recommendations"],
-      days: [["Mon 21 Dec", postDay("teaching", "3 lessons from 2026")], ["Tue 22 Dec", taskDay("Send recommendation requests", "linkedin-recommendations")], ["Wed 23 Dec", postDay("reach", "thank your network")], H("Heiligabend"), H("1. Weihnachtstag")] },
+      days: [["Mon 21 Dec", postDay("teaching", "3 lessons from 2026")], ["Tue 22 Dec", taskDay("Send recommendation requests", "linkedin-recommendations")], ["Wed 23 Dec", postDay("reach", "thank your network")], H("Thu 24 Dec", "Heiligabend"), H("Fri 25 Dec", "1. Weihnachtstag")] },
     { n: 5, range: "28 Dec to 1 Jan", focus: "Settings and extras, light week", skills: ["linkedin-additional-sections"],
-      days: [["Mon 28 Dec", taskDay("Extra sections + settings", "linkedin-additional-sections")], ["Tue 29 Dec", taskDay("German profile (optional)", "linkedin-second-language-profile")], ["Wed 30 Dec", postDay("reach", "your year in review")], H("Silvester"), H("Neujahr")] },
+      days: [["Mon 28 Dec", taskDay("Extra sections + settings", "linkedin-additional-sections")], ["Tue 29 Dec", taskDay("German profile (optional)", "linkedin-second-language-profile")], ["Wed 30 Dec", postDay("reach", "your year in review")], H("Thu 31 Dec", "Silvester"), H("Fri 1 Jan", "Neujahr")] },
     { n: 6, range: "4 to 8 Jan", focus: "Positioning and systems", skills: ["linkedin-keyword-research"],
-      days: [["Mon 4 Jan", postDay("reach", "your goals for 2027")], ["Tue 5 Jan", taskDay("Positioning line + pillars", "linkedin-keyword-research")], H("Heilige Drei Könige (BW)"), ["Thu 7 Jan", postDay("teaching", "a framework you use")], ["Fri 8 Jan", taskDay("Templates, content board, target list")]] },
+      days: [["Mon 4 Jan", postDay("reach", "your goals for 2027")], ["Tue 5 Jan", taskDay("Positioning line + pillars", "linkedin-keyword-research")], H("Wed 6 Jan", "Heilige Drei Könige (BW)"), ["Thu 7 Jan", postDay("teaching", "a framework you use")], ["Fri 8 Jan", taskDay("Templates, content board, target list")]] },
     { n: 7, range: "11 to 15 Jan", focus: "Final review and results", skills: ["linkedin-profile-review-loop", "linkedin-recruiter-reply"],
-      days: [["Mon 11 Jan", postDay("teaching", "a question you hear often")], ["Tue 12 Jan", taskDay("Final profile review", "linkedin-profile-review-loop")], ["Wed 13 Jan", postDay("teaching", "a case study with numbers")], ["Thu 14 Jan", taskDay("Track results, practise recruiter replies", "linkedin-recruiter-reply")], ["Fri 15 Jan", postDay("selling", "how people can work with you") + box("<b>Write your End date at the top</b>")]] }
+      days: [["Mon 11 Jan", postDay("teaching", "a question you hear often")], ["Tue 12 Jan", taskDay("Final profile review", "linkedin-profile-review-loop")], ["Wed 13 Jan", postDay("teaching", "a case study with numbers")], ["Thu 14 Jan", taskDay("Track results, practise recruiter replies", "linkedin-recruiter-reply")], ["Fri 15 Jan", postDay("selling", "how people can work with you", box("<b>Write your End date at the top</b>"))]] }
   ];
+  const resultsCell = (n) => `<td class="res">${box("Track result and analytics", "task")}${METRICS_SHORT.map((m, i) =>
+    `<label class="res-row"><span>${m}</span><input type="text" data-w="${n}" data-m="${i}" autocomplete="off" aria-label="${METRICS[i]}, week ${n}"></label>`).join("")}</td>`;
   document.getElementById("plan").innerHTML = weeks.map((w) => `<tr>
     <td class="wk"><b>Week ${w.n}</b><small>${w.range}</small><div class="lab">Focus</div><strong>${esc(w.focus)}</strong><div class="lab">Skills</div>${w.skills.map((s) => `<code>${s}</code>`).join("")}</td>
-    ${w.days.map((d) => d.holiday ? `<td class="hol">${esc(d.holiday)}</td>` : `<td><div class="dayhead">${d[0]}</div>${d[1]}</td>`).join("")}
+    ${w.days.map((d) => d.holiday ? `<td class="hol"><div class="dayhead">${d.date}</div>${esc(d.holiday)}</td>` : `<td><div class="dayhead">${d[0]}</div>${d[1]}</td>`).join("")}
+    ${resultsCell(w.n)}
   </tr>`).join("");
 
   // Back page
@@ -286,10 +308,10 @@
   document.getElementById("tips").innerHTML = tips.map(([title, color, items, sk]) =>
     `<div class="tip ${color}"><h3>${esc(title)}</h3><ul>${items.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>${sk ? `<div class="use">Use: <code>${PFX}${sk}</code></div>` : ""}</div>`).join("");
 
-  const metrics = ["Profile views", "Search appearances", "New connections", "Followers", "Post impressions", "Recruiter messages"];
+  const metrics = METRICS;
   document.getElementById("track").innerHTML =
     `<thead><tr><th>Track every Friday</th>${[1, 2, 3, 4, 5, 6, 7].map((n) => `<th>Week ${n}</th>`).join("")}</tr></thead>` +
-    `<tbody>${metrics.map((m) => `<tr><td>${m}</td>${[1, 2, 3, 4, 5, 6, 7].map((n) => `<td><input type="text" aria-label="${m}, week ${n}" autocomplete="off"></td>`).join("")}</tr>`).join("")}</tbody>`;
+    `<tbody>${metrics.map((m, i) => `<tr><td>${m}</td>${[1, 2, 3, 4, 5, 6, 7].map((n) => `<td><input type="text" data-w="${n}" data-m="${i}" aria-label="${m}, week ${n}" autocomplete="off"></td>`).join("")}</tr>`).join("")}</tbody>`;
 
   const allSkills = [
     ["linkedin-profile-audit", "score profile, top 5 fixes"], ["linkedin-keyword-research", "keywords from job postings"],
@@ -304,6 +326,38 @@
   document.getElementById("skillref").innerHTML = allSkills.map(([n, d]) => `<div>${cmd(n, true)} ${esc(d)}</div>`).join("");
 
   document.getElementById("print").addEventListener("click", () => window.print());
+
+  // Editing: add and remove lines, keep text plain, and keep the weekly results in sync with the back page table.
+  document.addEventListener("click", (e) => {
+    const add = e.target.closest(".add");
+    if (add) {
+      const holder = document.createElement("div");
+      holder.innerHTML = box("");
+      const item = holder.firstElementChild;
+      add.before(item);
+      item.querySelector(".et").focus();
+    }
+    const remove = e.target.closest(".rm");
+    if (remove) remove.closest(".ck").remove();
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Enter" && e.target.classList && e.target.classList.contains("et")) {
+      e.preventDefault();
+      e.target.blur();
+    }
+  });
+  document.addEventListener("paste", (e) => {
+    if (!e.target.closest || !e.target.closest(".et")) return;
+    e.preventDefault();
+    document.execCommand("insertText", false, (e.clipboardData || window.clipboardData).getData("text/plain"));
+  });
+  document.addEventListener("input", (e) => {
+    const field = e.target;
+    if (!field.dataset || !field.dataset.w) return;
+    document.querySelectorAll(`input[data-w="${field.dataset.w}"][data-m="${field.dataset.m}"]`).forEach((other) => {
+      if (other !== field) other.value = field.value;
+    });
+  });
   const printAll = document.getElementById("print-all");
   const syncPrintMode = () => document.body.classList.toggle("print-all", printAll.checked);
   printAll.addEventListener("change", syncPrintMode);
