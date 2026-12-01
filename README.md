@@ -236,17 +236,11 @@ These tools cannot install a plugin from a repo, so you give them the skill text
 3. **Reusable:** create a Custom GPT (ChatGPT) or a Gem (Gemini) and upload a bundle as its knowledge file or instructions. Instruction fields have a length limit, so use a single skill file there if the bundle does not fit.
 4. Also works as a Claude Project: add the file to the project knowledge.
 
-### MCP server (all plugins in one place)
+### MCP server (hosted, private)
 
-The [mcp-server](mcp-server/README.md) folder holds a Node.js MCP server that serves all four plugins and every skill to any MCP client, and provides the `run_linkedin_workflow` tool for the 27 master workflows.
+All four plugins and every skill are also available through a private MCP server that runs on Cloudflare. It is locked: you need an access token. The server and its connection guides for Claude Code, Claude Desktop, Codex, VS Code and Copilot, Gemini CLI, Cursor and Windsurf live in the separate private repository `spnarkhede/spnarkhede-linkedin-mcp`. It provides the `run_linkedin_workflow` tool for the 27 master workflows and builds the skill text from this repository.
 
-```
-cd mcp-server
-npm install
-npm start
-```
-
-Client settings for Claude, Codex, Copilot, Gemini and Cursor are in [mcp-server/README.md](mcp-server/README.md). To keep your own prompts private, the server can read them from a folder outside the repository and run in protected mode. Note that text published in this MIT licensed repository is public by design.
+The skills in this repository do not need it. Every skill is self-contained.
 
 ## Check that it works
 
@@ -289,12 +283,11 @@ skills/, .claude/skills/, .github/skills/   generated copies of the skills of tw
 gemini-extension.json, GEMINI.md    Gemini CLI extension
 ROUTER.md, references/              router and shared principles for non plugin agents
 scripts/                            sync, build and check scripts (see AGENTS.md)
-mcp-server/                         MCP server for all plugins and the run_linkedin_workflow tool
 docs/                               website (GitHub Pages): landing page, checklist, privacy, GDPR, license, prompts
 ```
 
 ## License
 
-MIT License. Copyright (c) 2026 Shubham Narkhede ([www.shubhamnarkhede.com](https://www.shubhamnarkhede.com), [ai-skills.shubhamnarkhede.com](https://ai-skills.shubhamnarkhede.com), [github.com/spnarkhede/spnarkhede-linkedin](https://github.com/spnarkhede/spnarkhede-linkedin)).
+MIT License. Copyright (c) 2026 Shubham Narkhede ([www.shubhamnarkhede.com](https://www.shubhamnarkhede.com), [linkedin-skills.shubhamnarkhede.com](https://linkedin-skills.shubhamnarkhede.com), [github.com/spnarkhede/spnarkhede-linkedin](https://github.com/spnarkhede/spnarkhede-linkedin)).
 
 You may use, copy, modify, merge, publish, distribute, sublicense and sell the plugins and skills, including commercially, as long as the copyright and license notice stays in every copy. They are provided as is, without warranty. Full terms in [LICENSE](LICENSE).

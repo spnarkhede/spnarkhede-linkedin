@@ -10,7 +10,7 @@ License: MIT. See LICENSE.
 
 Every skill is self-contained. The instructions are in each `SKILL.md`, so the plugin works in any AI tool that reads skills, with no connector and no account. The five grouped skills (`linkedin-authority`, `content-marketing`, `personal-branding`, `sales-lead-generation`, `get-started`) hold several modes. Each mode is a `## Mode:` section inside the skill.
 
-If you want one tool that serves these skills over the Model Context Protocol, including the `run_linkedin_workflow` tool, use the MCP server in the repository folder `mcp-server/`.
+If you want one tool that serves these skills over the Model Context Protocol, including the `run_linkedin_workflow` tool, use the private hosted MCP server from the repository `spnarkhede/spnarkhede-linkedin-mcp`.
 
 ## Install
 

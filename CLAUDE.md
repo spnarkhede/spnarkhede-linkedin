@@ -31,12 +31,12 @@ Each plugin has its own version. The version of a plugin must match in its Claud
 - Skill names are public. A rename means updating manifests, READMEs, the root `ROUTER.md` router, the checklist page and sibling cross references.
 - Write plain Markdown. Do not name Claude only or Codex only tools in a skill body.
 - Never commit personal data.
-- Only Shubham Narkhede, www.shubhamnarkhede.com, ai-skills.shubhamnarkhede.com and github.com/spnarkhede/spnarkhede-linkedin may appear as copyright holder, author or credit. Everything is MIT licensed. The only third-party notices are the font licenses in `docs/assets/fonts/`, which must stay.
-- Master skills are self-contained. Do not make a skill depend on a connected tool. Grouped skills keep one `## Mode: \`id\`` heading per mode, because `mcp-server/src/workflows.js` maps the 41 `run_linkedin_workflow` ids to those headings.
+- Only Shubham Narkhede, www.shubhamnarkhede.com, linkedin-skills.shubhamnarkhede.com and github.com/spnarkhede/spnarkhede-linkedin may appear as copyright holder, author or credit. Everything is MIT licensed. The only third-party notices are the font licenses in `docs/assets/fonts/`, which must stay.
+- Master skills are self-contained. Do not make a skill depend on a connected tool. Grouped skills keep one `## Mode: \`id\`` heading per mode, because the MCP server (separate repository `spnarkhede-linkedin-mcp`, file `src/workflows.js`) maps the 41 `run_linkedin_workflow` ids to those headings. After renaming a master skill or a mode, update that map and redeploy.
 
 ## MCP server
 
-`mcp-server/` (Node.js) serves all plugins and skills over MCP and provides `run_linkedin_workflow`. Run `cd mcp-server && npm test` after changing a master skill, a mode heading or the server. Private prompts go in `private-prompts/` (gitignored) or `PRIVATE_PROMPTS_DIR`, never in the repository.
+The MCP server lives in the separate private repository `spnarkhede/spnarkhede-linkedin-mcp` (a Cloudflare Worker behind token authentication). It builds its content from this repository's `plugins/` folder with `npm run content`. This repository holds no server code. Never put tokens or deployed prompt copies here.
 
 ## Validate before every push
 
@@ -48,7 +48,6 @@ python scripts/check_frontmatter.py
 python scripts/check_manifests.py
 python scripts/check_markdown_references.py
 python scripts/check_no_secrets.py
-cd mcp-server && npm ci && npm test
 ```
 
 CI runs the same checks in `.github/workflows/verify.yml`.
