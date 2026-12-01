@@ -1,7 +1,7 @@
 ---
 name: spnarkhede-linkedin-architect
 description: 'Runs a guided, evidence-led audit of a LinkedIn profile from a PDF export and screenshot: intake, extraction, six-dimension scoring, a written audit with five priority fixes, evidence checks and a 1080 x 1350 infographic, one step at a time. Use when the user wants a full scored audit against a goal. Not for writing one section (use a section skill such as linkedin-headline).'
-license: Proprietary. All rights reserved. See LICENSE.
+license: MIT
 metadata:
   author: Shubham Narkhede
   version: "1.0.0"
@@ -70,4 +70,4 @@ The overall and six category scores, the executive summary, the six section audi
 
 ---
 
-Copyright (c) 2026 Shubham Narkhede. All rights reserved. Proprietary, see LICENSE. Do not copy, modify or redistribute.
+Copyright (c) 2026 Shubham Narkhede. Released under the MIT License, see LICENSE.

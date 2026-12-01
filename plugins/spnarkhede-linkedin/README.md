@@ -7,7 +7,7 @@ This plugin is independent. It needs no other spnarkhede plugin and no connected
 Author: Shubham Narkhede
 Website: https://www.shubhamnarkhede.com
 GitHub: https://www.github.com/spnarkhede
-License: Proprietary, all rights reserved
+License: MIT
 
 ## Skills
 

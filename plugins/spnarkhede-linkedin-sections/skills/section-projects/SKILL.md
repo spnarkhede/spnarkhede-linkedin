@@ -1,7 +1,7 @@
 ---
 name: section-projects
 description: 'Writes LinkedIn Projects entries that answer what it does, your role, the stack and the result. Use when the user wants side projects, portfolio apps or work projects added to the Projects section. Not for job entries (use section-experience).'
-license: Proprietary. All rights reserved. See LICENSE.
+license: MIT
 metadata:
   author: Shubham Narkhede
   version: "1.0.0"
@@ -53,4 +53,4 @@ Each project entry as ready to paste text, ordered by relevance, plus the [X] pl
 
 ---
 
-Copyright (c) 2026 Shubham Narkhede. All rights reserved. Proprietary, see LICENSE. Do not copy, modify or redistribute.
+Copyright (c) 2026 Shubham Narkhede. Released under the MIT License, see LICENSE.

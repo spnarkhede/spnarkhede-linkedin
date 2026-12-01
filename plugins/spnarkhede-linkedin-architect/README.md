@@ -6,7 +6,7 @@ This plugin is independent. It needs no other spnarkhede plugin and no connected
 
 Author: Shubham Narkhede
 Website: https://www.shubhamnarkhede.com
-License: Proprietary, all rights reserved
+License: MIT
 
 ## Slash commands
 

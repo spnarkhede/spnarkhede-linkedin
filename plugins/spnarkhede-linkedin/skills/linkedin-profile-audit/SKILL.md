@@ -1,7 +1,7 @@
 ---
 name: linkedin-profile-audit
 description: 'Audits a full LinkedIn profile against a 14 section checklist and returns a scored report with the top 5 fixes ranked by impact. Use when the user asks for a profile review, audit or score. Not for rewriting one section (use a section skill, for example section-about).'
-license: Proprietary. All rights reserved. See LICENSE.
+license: MIT
 metadata:
   author: Shubham Narkhede
   version: "1.0.0"
@@ -57,4 +57,4 @@ The score table, the total, the top 5 fixes with exact replacement text, and one
 
 ---
 
-Copyright (c) 2026 Shubham Narkhede. All rights reserved. Proprietary, see LICENSE. Do not copy, modify or redistribute.
+Copyright (c) 2026 Shubham Narkhede. Released under the MIT License, see LICENSE.

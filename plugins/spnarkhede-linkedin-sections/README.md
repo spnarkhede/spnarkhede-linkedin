@@ -7,7 +7,7 @@ This plugin is independent. It needs no other spnarkhede plugin and no connected
 Author: Shubham Narkhede  
 Website: https://www.shubhamnarkhede.com  
 Repository: https://github.com/spnarkhede/spnarkhede-linkedin  
-License: Proprietary, all rights reserved. See LICENSE.
+License: MIT. See LICENSE.
 
 ## Install
 
