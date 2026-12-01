@@ -88,9 +88,11 @@
             |-- LICENSE-SpaceGrotesk.txt
             |-- space-grotesk-latin-500-normal.woff2
             |-- space-grotesk-latin-700-normal.woff2
+        |-- paypal.png
         |-- site.css
         |-- site.js
     |-- checklist.html
+    |-- CNAME
     |-- downloads
         |-- linkedin-authority-architect.plugin
         |-- spnarkhede-linkedin.plugin
@@ -271,4 +273,133 @@
     |-- linkedin-second-language-profile
         |-- SKILL.md
     |-- linkedin-skills-section
+        |-- SKILL.md
+|-- skillset
+    |-- attention-grabbing-headline
+        |-- agents
+            |-- openai.yaml
+        |-- SKILL.md
+    |-- brutal-reality-check
+        |-- agents
+            |-- openai.yaml
+        |-- SKILL.md
+    |-- content-marketing
+        |-- agents
+            |-- openai.yaml
+        |-- SKILL.md
+    |-- corporate-headshot-woman
+        |-- agents
+            |-- openai.yaml
+        |-- SKILL.md
+    |-- founder-portrait-woman
+        |-- agents
+            |-- openai.yaml
+        |-- SKILL.md
+    |-- get-started
+        |-- agents
+            |-- openai.yaml
+        |-- SKILL.md
+    |-- impact-experience-section
+        |-- agents
+            |-- openai.yaml
+        |-- SKILL.md
+    |-- linkedin-about-four-paragraphs
+        |-- agents
+            |-- openai.yaml
+        |-- SKILL.md
+    |-- linkedin-authority
+        |-- agents
+            |-- openai.yaml
+        |-- SKILL.md
+    |-- linkedin-banner
+        |-- agents
+            |-- openai.yaml
+        |-- SKILL.md
+    |-- linkedin-banner-style-2
+        |-- agents
+            |-- openai.yaml
+        |-- SKILL.md
+    |-- linkedin-comment-drafter
+        |-- agents
+            |-- openai.yaml
+        |-- SKILL.md
+    |-- linkedin-content-planner
+        |-- agents
+            |-- openai.yaml
+        |-- SKILL.md
+    |-- linkedin-employee-advocacy
+        |-- agents
+            |-- openai.yaml
+        |-- SKILL.md
+    |-- linkedin-engager-analytics
+        |-- agents
+            |-- openai.yaml
+        |-- SKILL.md
+    |-- linkedin-hook-extractor
+        |-- agents
+            |-- openai.yaml
+        |-- SKILL.md
+    |-- linkedin-humanizer
+        |-- agents
+            |-- openai.yaml
+        |-- SKILL.md
+    |-- linkedin-interviewer
+        |-- agents
+            |-- openai.yaml
+        |-- SKILL.md
+    |-- linkedin-photo-woman
+        |-- agents
+            |-- openai.yaml
+        |-- SKILL.md
+    |-- linkedin-post-writer
+        |-- agents
+            |-- openai.yaml
+        |-- SKILL.md
+    |-- linkedin-profile-optimizer
+        |-- agents
+            |-- openai.yaml
+        |-- SKILL.md
+    |-- linkedin-reply-handler
+        |-- agents
+            |-- openai.yaml
+        |-- SKILL.md
+    |-- linkedin-repurposer
+        |-- agents
+            |-- openai.yaml
+        |-- SKILL.md
+    |-- linkedin-thread-monitor
+        |-- agents
+            |-- openai.yaml
+        |-- SKILL.md
+    |-- magnetic-about-section
+        |-- agents
+            |-- openai.yaml
+        |-- SKILL.md
+    |-- modern-workspace-woman
+        |-- agents
+            |-- openai.yaml
+        |-- SKILL.md
+    |-- one-page-ats-resume
+        |-- agents
+            |-- openai.yaml
+        |-- SKILL.md
+    |-- personal-branding
+        |-- agents
+            |-- openai.yaml
+        |-- SKILL.md
+    |-- professional-profile-photo
+        |-- agents
+            |-- openai.yaml
+        |-- SKILL.md
+    |-- resume-linkedin-post-generator
+        |-- agents
+            |-- openai.yaml
+        |-- SKILL.md
+    |-- sales-lead-generation
+        |-- agents
+            |-- openai.yaml
+        |-- SKILL.md
+    |-- skills-that-get-you-found
+        |-- agents
+            |-- openai.yaml
         |-- SKILL.md
