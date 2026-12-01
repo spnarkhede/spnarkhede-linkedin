@@ -95,7 +95,7 @@
           <div id="skillref"></div>
         </div>
       </div>
-      <p class="credit">© 2026 Shubham Narkhede · shubhamnarkhede.com · Free for personal use. Not affiliated with LinkedIn, Anthropic, OpenAI, Google, GitHub or Microsoft.</p>
+      <p class="credit">© 2026 Shubham Narkhede · shubhamnarkhede.com · ai-skills.shubhamnarkhede.com · MIT License. Not affiliated with LinkedIn, Anthropic, OpenAI, Google, GitHub or Microsoft.</p>
     </section>
 
     <!-- PAGE 3: the four plugins and all their skills, read from assets/catalog.json -->
@@ -126,7 +126,7 @@
 
 <footer>
   <div class="wrap">
-    <div>Made by <a href="https://www.shubhamnarkhede.com">Shubham Narkhede</a> · <a href="https://www.github.com/spnarkhede">GitHub</a> · <a href="https://www.linkedin.com/in/spnarkhede">LinkedIn</a> · Proprietary license. Not affiliated with LinkedIn, Anthropic, OpenAI, Google, GitHub or Microsoft.</div>
+    <div>Made by <a href="https://www.shubhamnarkhede.com">Shubham Narkhede</a> · <a href="https://www.github.com/spnarkhede">GitHub</a> · <a href="https://www.linkedin.com/in/spnarkhede">LinkedIn</a> · MIT License. Not affiliated with LinkedIn, Anthropic, OpenAI, Google, GitHub or Microsoft.</div>
     <div class="legal"><a href="checklist.html">Checklist</a> · <a href="privacy.html">Privacy policy</a> · <a href="gdpr.html">GDPR</a> · <a href="license.html">License</a></div>
   </div>
 </footer>
@@ -346,7 +346,7 @@
         const items = p.skills.map((s) => `<li><button type="button" class="cmd" data-copy="/${p.name}:${s.name}">${esc(s.name)}</button><span>${esc(s.summary)}</span></li>`).join("");
         const commands = p.commands.length
           ? `<div class="catsub">Slash commands</div><ul class="catlist">${p.commands.map((c) => `<li><button type="button" class="cmd" data-copy="/${p.name}:${c}">/${p.name}:${esc(c)}</button></li>`).join("")}</ul>` : "";
-        const needs = p.name === "spnarkhede-linkedin-master" ? `<p class="catnote">Needs a connected run_linkedin_workflow tool.</p>` : "";
+        const needs = "";
         return `<div class="catcol">
           <div class="cathead"><span class="pnum">${i + 1}</span><div><h3>${esc(p.name)}</h3><small>${p.skills.length} ${p.skills.length === 1 ? "skill" : "skills"} · v${esc(p.version)}</small></div></div>
           <p class="catdesc">${esc(p.description)}</p>

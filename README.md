@@ -4,7 +4,7 @@
 
 Four independent plugins with 77 skills for LinkedIn: audits, every profile section, recruiter replies, content, outreach, photos and more. Each plugin installs on its own and needs no other plugin. They run in Claude, Codex, GitHub Copilot, Gemini CLI and any agent that reads `SKILL.md` files.
 
-Author: Shubham Narkhede · Website: [www.shubhamnarkhede.com](https://www.shubhamnarkhede.com) · GitHub: [github.com/spnarkhede](https://www.github.com/spnarkhede) · License: Proprietary, all rights reserved
+Author: Shubham Narkhede · Website: [www.shubhamnarkhede.com](https://www.shubhamnarkhede.com) · GitHub: [github.com/spnarkhede](https://www.github.com/spnarkhede) · License: MIT
 
 Works on every paid Claude plan (Pro, Max, Team, Enterprise) in claude.ai, the desktop app, Cowork and Claude Code. See [Install on other AI platforms](#install-on-other-ai-platforms) for Codex, Copilot, Gemini, Cursor, ChatGPT and more.
 
@@ -45,7 +45,7 @@ Evidence-led LinkedIn profile audit in one guided run: intake, six-dimension sco
 
 ### spnarkhede-linkedin-master
 
-32 LinkedIn skills for headlines, About, experience, banners, photos, posts, comments, replies, outreach and branding. They call a connected run_linkedin_workflow tool. (32 skills, version 1.0.0)
+32 LinkedIn skills for headlines, About, experience, banners, photos, posts, comments, replies, outreach and branding. Each skill is self-contained and needs no connected tool. (32 skills, version 1.1.0)
 
 - Claude Code: `/plugin install spnarkhede-linkedin-master@spnarkhede`
 - Codex CLI: `codex plugin add spnarkhede-linkedin-master@spnarkhede`
@@ -77,7 +77,7 @@ Evidence-led LinkedIn profile audit in one guided run: intake, six-dimension sco
 | `linkedin-reply-handler` | Draft replies to supplied comments or a supplied thread |
 | `linkedin-repurposer` | Adapt supplied articles, transcripts or social content into a LinkedIn post |
 | `linkedin-thread-monitor` | Review a supplied comment/thread snapshot for follow-up opportunities |
-| `magnetic-about-section` | Write a 200?250 word LinkedIn About section from a resume or existing About, with a hook,... |
+| `magnetic-about-section` | Write a 200 to 250 word LinkedIn About section from a resume or existing About, with a hook,... |
 | `modern-workspace-woman` | Create a professional portrait of a woman at a modern desk with natural light |
 | `one-page-ats-resume` | Create raw LaTeX for a one-page, ATS-friendly resume from a supplied resume or LinkedIn... |
 | `personal-branding` | Define professional positioning, build an authority roadmap, or choose content pillars for a... |
@@ -236,6 +236,18 @@ These tools cannot install a plugin from a repo, so you give them the skill text
 3. **Reusable:** create a Custom GPT (ChatGPT) or a Gem (Gemini) and upload a bundle as its knowledge file or instructions. Instruction fields have a length limit, so use a single skill file there if the bundle does not fit.
 4. Also works as a Claude Project: add the file to the project knowledge.
 
+### MCP server (all plugins in one place)
+
+The [mcp-server](mcp-server/README.md) folder holds a Node.js MCP server that serves all four plugins and every skill to any MCP client, and provides the `run_linkedin_workflow` tool for the 27 master workflows.
+
+```
+cd mcp-server
+npm install
+npm start
+```
+
+Client settings for Claude, Codex, Copilot, Gemini and Cursor are in [mcp-server/README.md](mcp-server/README.md). To keep your own prompts private, the server can read them from a folder outside the repository and run in protected mode. Note that text published in this MIT licensed repository is public by design.
+
 ## Check that it works
 
 In any tool, send:
@@ -277,11 +289,12 @@ skills/, .claude/skills/, .github/skills/   generated copies of the skills of tw
 gemini-extension.json, GEMINI.md    Gemini CLI extension
 ROUTER.md, references/              router and shared principles for non plugin agents
 scripts/                            sync, build and check scripts (see AGENTS.md)
+mcp-server/                         MCP server for all plugins and the run_linkedin_workflow tool
 docs/                               website (GitHub Pages): landing page, checklist, privacy, GDPR, license, prompts
 ```
 
 ## License
 
-Copyright (c) 2026 Shubham Narkhede. All rights reserved.
+MIT License. Copyright (c) 2026 Shubham Narkhede ([www.shubhamnarkhede.com](https://www.shubhamnarkhede.com), [ai-skills.shubhamnarkhede.com](https://ai-skills.shubhamnarkhede.com), [github.com/spnarkhede/spnarkhede-linkedin](https://github.com/spnarkhede/spnarkhede-linkedin)).
 
-This is not open source. You may install the official plugins and use the skills for your own personal, non commercial use. You may not copy, modify, redistribute, sell, or use the content to train AI models. Full terms in [LICENSE](LICENSE). For other uses, contact me via [shubhamnarkhede.com](https://www.shubhamnarkhede.com).
+You may use, copy, modify, merge, publish, distribute, sublicense and sell the plugins and skills, including commercially, as long as the copyright and license notice stays in every copy. They are provided as is, without warranty. Full terms in [LICENSE](LICENSE).

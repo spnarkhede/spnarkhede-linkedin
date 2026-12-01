@@ -40,4 +40,4 @@ A guided, scored audit with an infographic. Read [plugins/spnarkhede-linkedin-ar
 
 ## spnarkhede-linkedin-master (32 skills)
 
-Skills for headlines, About, experience, banners, photos, posts, comments, replies, outreach and branding. They need a connected `run_linkedin_workflow` tool. See [plugins/spnarkhede-linkedin-master/README.md](plugins/spnarkhede-linkedin-master/README.md). Each skill is in `plugins/spnarkhede-linkedin-master/skills/<name>/SKILL.md`.
+Skills for headlines, About, experience, banners, photos, posts, comments, replies, outreach and branding. Every skill is self-contained and needs no connected tool. See [plugins/spnarkhede-linkedin-master/README.md](plugins/spnarkhede-linkedin-master/README.md). Each skill is in `plugins/spnarkhede-linkedin-master/skills/<name>/SKILL.md`.

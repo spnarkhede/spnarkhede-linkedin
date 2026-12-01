@@ -24,7 +24,7 @@
           <a class="btn primary" href="#skills">See the 4 plugins</a>
           <a class="btn ghost" href="#install">Install in your AI tool</a>
         </div>
-        <div class="meta">4 independent plugins · Free for personal use · No GitHub account needed</div>
+        <div class="meta">4 independent plugins · MIT License · No GitHub account needed</div>
       </div>
       <div class="panel" aria-label="Plugin facts">
         <div class="row"><span>Plugins</span><b>4, each independent</b></div>
@@ -32,7 +32,7 @@
         <div class="row"><span>Works in</span><b>Claude, Codex, Copilot, Gemini, Cursor, ChatGPT</b></div>
         <div class="row"><span>Format</span><b>Open SKILL.md files</b></div>
         <div class="row"><span>Author</span><b>Shubham Narkhede</b></div>
-        <div class="row"><span>Price</span><b>Free, personal use</b></div>
+        <div class="row"><span>License</span><b>MIT, free to use</b></div>
       </div>
     </div>
   </div>
@@ -65,6 +65,7 @@
         <button class="tab" role="tab" id="tab-gemini" aria-controls="panel-gemini" aria-selected="false">Gemini CLI</button>
         <button class="tab" role="tab" id="tab-agents" aria-controls="panel-agents" aria-selected="false">Any agent</button>
         <button class="tab" role="tab" id="tab-cursor" aria-controls="panel-cursor" aria-selected="false">Cursor and others</button>
+        <button class="tab" role="tab" id="tab-mcp" aria-controls="panel-mcp" aria-selected="false">MCP server</button>
         <button class="tab" role="tab" id="tab-chat" aria-controls="panel-chat" aria-selected="false">ChatGPT and Gemini web</button>
       </div>
 
@@ -177,6 +178,24 @@ codex plugin add spnarkhede-linkedin@spnarkhede</pre>
         </div>
       </div>
 
+      <div class="tabpanel" role="tabpanel" id="panel-mcp" aria-labelledby="tab-mcp" hidden>
+        <div class="card">
+          <span class="tag">MCP · every plugin in one server</span>
+          <h3>MCP server</h3>
+          <p>One server gives any MCP client all four plugins and the <code>run_linkedin_workflow</code> tool, which maps the 27 master workflows. It runs on your computer and sends nothing anywhere.</p>
+          <ol>
+            <li>Install Node.js 18 or newer and clone the repo.</li>
+            <li>Install and start the server.</li>
+            <li>Add it to your tool. Claude Code: <code>claude mcp add spnarkhede-linkedin -- node /path/to/spnarkhede-linkedin/mcp-server/src/index.js</code>. Settings for Codex, Copilot, Gemini and Cursor are in the <a href="https://github.com/spnarkhede/spnarkhede-linkedin/tree/main/mcp-server">server README</a>.</li>
+          </ol>
+          <pre>git clone https://github.com/spnarkhede/spnarkhede-linkedin
+cd spnarkhede-linkedin/mcp-server
+npm install
+npm start</pre>
+          <button class="copy" data-copy="git clone https://github.com/spnarkhede/spnarkhede-linkedin&#10;cd spnarkhede-linkedin/mcp-server&#10;npm install&#10;npm start">Copy commands</button>
+        </div>
+      </div>
+
       <div class="tabpanel" role="tabpanel" id="panel-chat" aria-labelledby="tab-chat" hidden>
         <div class="steps">
           <div class="card">
@@ -226,19 +245,19 @@ codex plugin add spnarkhede-linkedin@spnarkhede</pre>
     <h2>Questions</h2>
     <details><summary>Which AI tools does it work with?</summary><p>Claude, Codex, GitHub Copilot, Gemini CLI, Cursor, Cline, Windsurf, Aider, Hermes and any agent that reads SKILL.md files. ChatGPT, Gemini web and Copilot Chat work by pasting the skill text. See the install tabs above.</p></details>
     <details><summary>Are the plugins independent?</summary><p>Yes. Each of the four plugins has its own skills, manifests and license, and installs on its own. None needs another. Install only the ones you want.</p></details>
-    <details><summary>Does any plugin need an extra tool?</summary><p>Only <code>spnarkhede-linkedin-master</code>. Its 32 skills call a connected <code>run_linkedin_workflow</code> tool. If that tool is not connected in your AI tool, they tell you the service is unavailable. The other three plugins need nothing extra.</p></details>
+    <details><summary>Does any plugin need an extra tool?</summary><p>No. Every skill in all four plugins is self-contained and works in any AI tool that reads skills. If you want one server that exposes every skill over the Model Context Protocol, use the MCP server in the <code>mcp-server</code> folder of the repository.</p></details>
     <details><summary>Do I need a paid plan?</summary><p>That depends on your AI tool, not on this plugin. Uploading the plugin in Claude needs a paid Claude plan. The other tools use whatever access you already have. On a company account, your admin may need to allow plugins.</p></details>
     <details><summary>Do I need a GitHub account?</summary><p>No. Download the file from this page and upload it in Claude, or paste the prompt files into any chat tool. GitHub is only needed for the marketplace, clone and update routes.</p></details>
     <details><summary>Will it invent things on my profile?</summary><p>No. Every skill is told never to invent employers, titles, numbers or quotes. Missing facts show as [X] for you to fill in.</p></details>
     <details><summary>How do I update?</summary><p>Marketplace, extension and clone installs update with the tool's update command or <code>git pull</code>. If you uploaded or pasted a file, download the new version here and use it again.</p></details>
     <details><summary>Is my profile data shared with you?</summary><p>No. The plugin is a set of instructions that run inside your own AI tool. What you type goes to the AI provider you chose, under that provider's terms. Nothing is sent to this website. Read the <a href="privacy.html">privacy policy</a> and the <a href="gdpr.html">GDPR information</a>.</p></details>
-    <details><summary>What am I allowed to do with it?</summary><p>Install the official plugin and use it for your own personal, non commercial use. Copying, redistributing, commercial use and AI training are not allowed. Read the full <a href="license.html">license</a>.</p></details>
+    <details><summary>What am I allowed to do with it?</summary><p>Everything the MIT License allows: use, copy, modify, merge, publish, distribute, sublicense and sell the plugins and skills, including commercially, as long as the copyright and license notice stays in every copy. Read the full <a href="license.html">license</a>.</p></details>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
-    <div>Made by <a href="https://www.shubhamnarkhede.com">Shubham Narkhede</a> · <a href="https://www.github.com/spnarkhede">GitHub</a> · <a href="https://www.linkedin.com/in/spnarkhede">LinkedIn</a> · Proprietary license. Not affiliated with LinkedIn, Anthropic, OpenAI, Google, GitHub or Microsoft.</div>
+    <div>Made by <a href="https://www.shubhamnarkhede.com">Shubham Narkhede</a> · <a href="https://www.github.com/spnarkhede">GitHub</a> · <a href="https://www.linkedin.com/in/spnarkhede">LinkedIn</a> · MIT License. Not affiliated with LinkedIn, Anthropic, OpenAI, Google, GitHub or Microsoft.</div>
     <div class="legal"><a href="checklist.html">Checklist</a> · <a href="privacy.html">Privacy policy</a> · <a href="gdpr.html">GDPR</a> · <a href="license.html">License</a></div>
   </div>
 </footer>
@@ -256,8 +275,7 @@ codex plugin add spnarkhede-linkedin@spnarkhede</pre>
           `<button type="button" class="chip" data-copy="/${p.name}:${s.name}"><code>${esc(s.name)}</code><span>${esc(s.summary)}</span></button>`).join("");
         const commands = p.commands.length
           ? `<p class="note">Slash commands: ${p.commands.map((c) => `<button type="button" class="chip inline" data-copy="/${p.name}:${c}"><code>/${p.name}:${esc(c)}</code></button>`).join(" ")}</p>` : "";
-        const needs = p.name === "spnarkhede-linkedin-master"
-          ? `<p class="note"><b>Needs a connected tool:</b> every skill in this plugin calls a connected <code>run_linkedin_workflow</code> tool. Without it the skills say the service is unavailable.</p>` : "";
+        const needs = "";
         return `<div class="pcard">
           <div class="phead"><span class="pnum">${i + 1}</span><h3>${esc(p.title)}</h3><span class="badge">${p.skills.length} ${p.skills.length === 1 ? "skill" : "skills"} · v${esc(p.version)}</span></div>
           <p class="sub" style="margin:6px 0 0">${esc(p.description)}</p>
