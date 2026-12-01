@@ -72,4 +72,4 @@ Per section: final text, score table, change log naming which agent caused each 
 
 ---
 
-Copyright (c) 2026 Shubham Narkhede. All rights reserved. Proprietary, see LICENSE. Do not copy, modify or redistribute.
+Copyright (c) 2026 Shubham Narkhede. Released under the MIT License, see LICENSE.

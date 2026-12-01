@@ -63,4 +63,4 @@ The finished About in plain text, the character count, the list of keywords used
 
 ---
 
-Copyright (c) 2026 Shubham Narkhede. All rights reserved. Proprietary, see LICENSE. Do not copy, modify or redistribute.
+Copyright (c) 2026 Shubham Narkhede. Released under the MIT License, see LICENSE.

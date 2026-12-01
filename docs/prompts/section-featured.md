@@ -47,4 +47,4 @@ The ordered list of 3 to 5 items, each with card title and one line description,
 
 ---
 
-Copyright (c) 2026 Shubham Narkhede. All rights reserved. Proprietary, see LICENSE. Do not copy, modify or redistribute.
+Copyright (c) 2026 Shubham Narkhede. Released under the MIT License, see LICENSE.

@@ -39,7 +39,7 @@ Rules for every option:
 - 220 characters or fewer. Show the count.
 - The target title appears in the first 60 characters, since mobile and search cut the rest.
 - Separate parts with a vertical bar or a middle dot.
-- Proof uses a fact: "7+ yrs at Amazon and Bosch", "Design system used by 5 products".
+- Proof uses a fact: "7+ yrs in [industry]", "Design system used by 5 products".
 
 ## The refusals
 
@@ -60,4 +60,4 @@ The keyword list (top 10), then the three headline options in plain text with ch
 
 ---
 
-Copyright (c) 2026 Shubham Narkhede. All rights reserved. Proprietary, see LICENSE. Do not copy, modify or redistribute.
+Copyright (c) 2026 Shubham Narkhede. Released under the MIT License, see LICENSE.

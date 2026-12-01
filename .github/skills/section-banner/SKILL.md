@@ -1,7 +1,7 @@
 ---
 name: section-banner
 description: 'Designs a LinkedIn background banner at 1584 x 396 px with a value line placed clear of the profile photo. Use when the user wants banner text, a banner layout, or a ready to upload banner image. Not for the headline (use section-headline).'
-license: Proprietary. All rights reserved. See LICENSE.
+license: MIT
 metadata:
   author: Shubham Narkhede
   version: "1.0.0"
@@ -60,4 +60,4 @@ The banner text options, the layout spec, and the PNG file if one was rendered, 
 
 ---
 
-Copyright (c) 2026 Shubham Narkhede. All rights reserved. Proprietary, see LICENSE. Do not copy, modify or redistribute.
+Copyright (c) 2026 Shubham Narkhede. Released under the MIT License, see LICENSE.

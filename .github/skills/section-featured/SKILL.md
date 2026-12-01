@@ -1,7 +1,7 @@
 ---
 name: section-featured
 description: 'Picks and titles 3 to 5 LinkedIn Featured items that prove the profile claims. Use when the user wants to set up, reorder or clean the Featured section. Not for Projects entries (use section-projects).'
-license: Proprietary. All rights reserved. See LICENSE.
+license: MIT
 metadata:
   author: Shubham Narkhede
   version: "1.0.0"
@@ -56,4 +56,4 @@ The ordered list of 3 to 5 items, each with card title and one line description,
 
 ---
 
-Copyright (c) 2026 Shubham Narkhede. All rights reserved. Proprietary, see LICENSE. Do not copy, modify or redistribute.
+Copyright (c) 2026 Shubham Narkhede. Released under the MIT License, see LICENSE.

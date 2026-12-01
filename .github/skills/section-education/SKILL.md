@@ -1,7 +1,7 @@
 ---
 name: section-education
 description: 'Writes LinkedIn Education entries with full degree names, focus areas, thesis and activities. Use when the user wants education entries added, completed or improved. Not for certifications or languages (use section-extras).'
-license: Proprietary. All rights reserved. See LICENSE.
+license: MIT
 metadata:
   author: Shubham Narkhede
   version: "1.0.0"
@@ -52,4 +52,4 @@ Each entry as ready to paste text, most recent first, with any fields the user s
 
 ---
 
-Copyright (c) 2026 Shubham Narkhede. All rights reserved. Proprietary, see LICENSE. Do not copy, modify or redistribute.
+Copyright (c) 2026 Shubham Narkhede. Released under the MIT License, see LICENSE.

@@ -1,7 +1,7 @@
 ---
 name: section-recommendations
 description: 'Plans LinkedIn recommendations: who to ask, a personal request message, and editable sample drafts for the recommender. Use when the user wants to request, write or improve recommendations. Not for skill endorsements (use section-skills).'
-license: Proprietary. All rights reserved. See LICENSE.
+license: MIT
 metadata:
   author: Shubham Narkhede
   version: "1.0.0"
@@ -54,4 +54,4 @@ The recommender plan table, one request message per person, and sample drafts wh
 
 ---
 
-Copyright (c) 2026 Shubham Narkhede. All rights reserved. Proprietary, see LICENSE. Do not copy, modify or redistribute.
+Copyright (c) 2026 Shubham Narkhede. Released under the MIT License, see LICENSE.

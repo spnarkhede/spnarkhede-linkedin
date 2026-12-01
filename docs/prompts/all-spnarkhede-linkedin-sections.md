@@ -3448,7 +3448,7 @@ The finished About in plain text, the character count, the list of keywords used
 
 ---
 
-Copyright (c) 2026 Shubham Narkhede. All rights reserved. Proprietary, see LICENSE. Do not copy, modify or redistribute.
+Copyright (c) 2026 Shubham Narkhede. Released under the MIT License, see LICENSE.
 
 
 ---
@@ -3508,7 +3508,7 @@ The banner text options, the layout spec, and the PNG file if one was rendered, 
 
 ---
 
-Copyright (c) 2026 Shubham Narkhede. All rights reserved. Proprietary, see LICENSE. Do not copy, modify or redistribute.
+Copyright (c) 2026 Shubham Narkhede. Released under the MIT License, see LICENSE.
 
 
 ---
@@ -3560,7 +3560,7 @@ Each entry as ready to paste text, most recent first, with any fields the user s
 
 ---
 
-Copyright (c) 2026 Shubham Narkhede. All rights reserved. Proprietary, see LICENSE. Do not copy, modify or redistribute.
+Copyright (c) 2026 Shubham Narkhede. Released under the MIT License, see LICENSE.
 
 
 ---
@@ -3625,7 +3625,7 @@ Each role as ready to paste text (title line, date and location line, context li
 
 ---
 
-Copyright (c) 2026 Shubham Narkhede. All rights reserved. Proprietary, see LICENSE. Do not copy, modify or redistribute.
+Copyright (c) 2026 Shubham Narkhede. Released under the MIT License, see LICENSE.
 
 
 ---
@@ -3683,7 +3683,7 @@ A checklist of every field with the exact text to enter, and the settings to cha
 
 ---
 
-Copyright (c) 2026 Shubham Narkhede. All rights reserved. Proprietary, see LICENSE. Do not copy, modify or redistribute.
+Copyright (c) 2026 Shubham Narkhede. Released under the MIT License, see LICENSE.
 
 
 ---
@@ -3739,7 +3739,7 @@ The ordered list of 3 to 5 items, each with card title and one line description,
 
 ---
 
-Copyright (c) 2026 Shubham Narkhede. All rights reserved. Proprietary, see LICENSE. Do not copy, modify or redistribute.
+Copyright (c) 2026 Shubham Narkhede. Released under the MIT License, see LICENSE.
 
 
 ---
@@ -3787,7 +3787,7 @@ Rules for every option:
 - 220 characters or fewer. Show the count.
 - The target title appears in the first 60 characters, since mobile and search cut the rest.
 - Separate parts with a vertical bar or a middle dot.
-- Proof uses a fact: "7+ yrs at Amazon and Bosch", "Design system used by 5 products".
+- Proof uses a fact: "7+ yrs in [industry]", "Design system used by 5 products".
 
 ## The refusals
 
@@ -3808,7 +3808,7 @@ The keyword list (top 10), then the three headline options in plain text with ch
 
 ---
 
-Copyright (c) 2026 Shubham Narkhede. All rights reserved. Proprietary, see LICENSE. Do not copy, modify or redistribute.
+Copyright (c) 2026 Shubham Narkhede. Released under the MIT License, see LICENSE.
 
 
 ---
@@ -3861,7 +3861,7 @@ Each project entry as ready to paste text, ordered by relevance, plus the [X] pl
 
 ---
 
-Copyright (c) 2026 Shubham Narkhede. All rights reserved. Proprietary, see LICENSE. Do not copy, modify or redistribute.
+Copyright (c) 2026 Shubham Narkhede. Released under the MIT License, see LICENSE.
 
 
 ---
@@ -3915,7 +3915,7 @@ The recommender plan table, one request message per person, and sample drafts wh
 
 ---
 
-Copyright (c) 2026 Shubham Narkhede. All rights reserved. Proprietary, see LICENSE. Do not copy, modify or redistribute.
+Copyright (c) 2026 Shubham Narkhede. Released under the MIT License, see LICENSE.
 
 
 ---
@@ -3971,7 +3971,7 @@ The pinned top 3 with one line on why, the grouped list to add, the list to remo
 
 ---
 
-Copyright (c) 2026 Shubham Narkhede. All rights reserved. Proprietary, see LICENSE. Do not copy, modify or redistribute.
+Copyright (c) 2026 Shubham Narkhede. Released under the MIT License, see LICENSE.
 
 
 ---

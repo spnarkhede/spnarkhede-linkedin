@@ -54,7 +54,7 @@ The ranked keyword table, a score (core keywords found out of total), the placem
 
 ---
 
-Copyright (c) 2026 Shubham Narkhede. All rights reserved. Proprietary, see LICENSE. Do not copy, modify or redistribute.
+Copyright (c) 2026 Shubham Narkhede. Released under the MIT License, see LICENSE.
 
 
 ---
@@ -111,7 +111,7 @@ The score table, the total, the top 5 fixes with exact replacement text, and one
 
 ---
 
-Copyright (c) 2026 Shubham Narkhede. All rights reserved. Proprietary, see LICENSE. Do not copy, modify or redistribute.
+Copyright (c) 2026 Shubham Narkhede. Released under the MIT License, see LICENSE.
 
 
 ---
@@ -192,7 +192,7 @@ Per section: final text, score table, change log naming which agent caused each 
 
 ---
 
-Copyright (c) 2026 Shubham Narkhede. All rights reserved. Proprietary, see LICENSE. Do not copy, modify or redistribute.
+Copyright (c) 2026 Shubham Narkhede. Released under the MIT License, see LICENSE.
 
 
 ---
@@ -247,7 +247,7 @@ The reply draft in plain text, the prep list, and one line noting anything the u
 
 ---
 
-Copyright (c) 2026 Shubham Narkhede. All rights reserved. Proprietary, see LICENSE. Do not copy, modify or redistribute.
+Copyright (c) 2026 Shubham Narkhede. Released under the MIT License, see LICENSE.
 
 
 ---
@@ -301,7 +301,7 @@ The deck with speaker notes, an optional one page worksheet, and the source list
 
 ---
 
-Copyright (c) 2026 Shubham Narkhede. All rights reserved. Proprietary, see LICENSE. Do not copy, modify or redistribute.
+Copyright (c) 2026 Shubham Narkhede. Released under the MIT License, see LICENSE.
 
 
 ---
@@ -353,4 +353,4 @@ The language recommendation with one reason, the adapted text section by section
 
 ---
 
-Copyright (c) 2026 Shubham Narkhede. All rights reserved. Proprietary, see LICENSE. Do not copy, modify or redistribute.
+Copyright (c) 2026 Shubham Narkhede. Released under the MIT License, see LICENSE.

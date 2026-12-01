@@ -1,7 +1,7 @@
 ---
 name: section-extras
 description: 'Completes LinkedIn extra sections and settings: languages, certifications, volunteer work, courses, honours, Open to Work, custom URL, contact info and visibility. Use when the user wants a profile completed to All-Star strength. Not for the Skills list (use section-skills).'
-license: Proprietary. All rights reserved. See LICENSE.
+license: MIT
 metadata:
   author: Shubham Narkhede
   version: "1.0.0"
@@ -58,4 +58,4 @@ A checklist of every field with the exact text to enter, and the settings to cha
 
 ---
 
-Copyright (c) 2026 Shubham Narkhede. All rights reserved. Proprietary, see LICENSE. Do not copy, modify or redistribute.
+Copyright (c) 2026 Shubham Narkhede. Released under the MIT License, see LICENSE.

@@ -1,7 +1,7 @@
 ---
 name: section-experience
 description: 'Rewrites LinkedIn Experience entries with a context line and action verb bullets that end in measurable results. Use when the user wants job entries written, improved or made consistent. Not for side projects (use section-projects).'
-license: Proprietary. All rights reserved. See LICENSE.
+license: MIT
 metadata:
   author: Shubham Narkhede
   version: "1.0.0"
@@ -65,4 +65,4 @@ Each role as ready to paste text (title line, date and location line, context li
 
 ---
 
-Copyright (c) 2026 Shubham Narkhede. All rights reserved. Proprietary, see LICENSE. Do not copy, modify or redistribute.
+Copyright (c) 2026 Shubham Narkhede. Released under the MIT License, see LICENSE.

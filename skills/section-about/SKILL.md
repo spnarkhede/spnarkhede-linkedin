@@ -1,7 +1,7 @@
 ---
 name: section-about
 description: 'Writes a LinkedIn About section in first person with a hook in the first 300 characters, proof with numbers and a clear call to action. Use when the user wants a new or improved About or summary section. Not for the headline (use section-headline) or job entries (use section-experience).'
-license: Proprietary. All rights reserved. See LICENSE.
+license: MIT
 metadata:
   author: Shubham Narkhede
   version: "1.0.0"
@@ -72,4 +72,4 @@ The finished About in plain text, the character count, the list of keywords used
 
 ---
 
-Copyright (c) 2026 Shubham Narkhede. All rights reserved. Proprietary, see LICENSE. Do not copy, modify or redistribute.
+Copyright (c) 2026 Shubham Narkhede. Released under the MIT License, see LICENSE.
