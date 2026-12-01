@@ -1,5 +1,5 @@
 ---
-name: linkedin-authority-architect
+name: spnarkhede-linkedin-architect
 description: 'Runs a guided, evidence-led audit of a LinkedIn profile from a PDF export and screenshot: intake, extraction, six-dimension scoring, a written audit with five priority fixes, evidence checks and a 1080 x 1350 infographic, one step at a time. Use when the user wants a full scored audit against a goal. Not for writing one section (use a section skill such as linkedin-headline).'
 license: Proprietary. All rights reserved. See LICENSE.
 metadata:
@@ -19,14 +19,14 @@ Start by reading `references/MASTER_INSTRUCTIONS.md`. It is the central rulebook
 
 | Command | What it runs |
 | --- | --- |
-| `/linkedin-authority-architect:audit` | The full pipeline, steps 1 to 10 below |
-| `/linkedin-authority-architect:infographic` | The infographic, after a finished audit |
-| `/linkedin-authority-architect:headline` | A headline rewrite based on the audit |
-| `/linkedin-authority-architect:about` | An About rewrite based on the audit |
-| `/linkedin-authority-architect:experience` | Experience bullet rewrites based on the audit |
-| `/linkedin-authority-architect:evidence` | An evidence register for every claim |
+| `/spnarkhede-linkedin-architect:audit` | The full pipeline, steps 1 to 10 below |
+| `/spnarkhede-linkedin-architect:infographic` | The infographic, after a finished audit |
+| `/spnarkhede-linkedin-architect:headline` | A headline rewrite based on the audit |
+| `/spnarkhede-linkedin-architect:about` | An About rewrite based on the audit |
+| `/spnarkhede-linkedin-architect:experience` | Experience bullet rewrites based on the audit |
+| `/spnarkhede-linkedin-architect:evidence` | An evidence register for every claim |
 
-In tools without slash commands, say "Use the linkedin-authority-architect skill" and name the mode.
+In tools without slash commands, say "Use the spnarkhede-linkedin-architect skill" and name the mode.
 
 ## Run the steps one by one
 
