@@ -6,20 +6,73 @@ import json
 import re
 import subprocess
 import sys
+from dataclasses import dataclass
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-PLUGIN_NAME = "spnarkhede-linkedin"
-PLUGIN_DIR = ROOT / "plugins" / PLUGIN_NAME
-SKILLS_DIR = PLUGIN_DIR / "skills"
 
-CLAUDE_PLUGIN = PLUGIN_DIR / ".claude-plugin" / "plugin.json"
-CODEX_PLUGIN = PLUGIN_DIR / ".codex-plugin" / "plugin.json"
+
+@dataclass(frozen=True)
+class Plugin:
+    """One independent plugin under plugins/<name>/.
+
+    mirror: copy its skills into .claude/skills, .github/skills, skills/ and docs/prompts.
+    strict: regex of skill names that must follow the repo skill invariants (Use when, Not for, length,
+            no em dashes). None means imported skills that only need valid frontmatter.
+    """
+
+    name: str
+    mirror: bool = False
+    strict: str | None = r".*"
+
+    @property
+    def dir(self) -> Path:
+        return ROOT / "plugins" / self.name
+
+    @property
+    def skills_dir(self) -> Path:
+        return self.dir / "skills"
+
+    @property
+    def claude_plugin(self) -> Path:
+        return self.dir / ".claude-plugin" / "plugin.json"
+
+    @property
+    def codex_plugin(self) -> Path:
+        return self.dir / ".codex-plugin" / "plugin.json"
+
+    @property
+    def archive(self) -> Path:
+        return ROOT / "docs" / "downloads" / f"{self.name}.plugin"
+
+    def skill_dirs(self) -> list[Path]:
+        return sorted(p for p in self.skills_dir.iterdir() if p.is_dir())
+
+    def is_strict(self, skill_name: str) -> bool:
+        return self.strict is not None and re.fullmatch(self.strict, skill_name) is not None
+
+
+PLUGINS = [
+    Plugin("spnarkhede-linkedin", mirror=True, strict=r".*"),
+    Plugin("spnarkhede-linkedin-architect", mirror=False, strict=r".*"),
+    Plugin("spnarkhede-linkedin-master", mirror=False, strict=None),
+    Plugin("spnarkhede-linkedin-sections", mirror=True, strict=r"section-.*"),
+]
+MAIN = PLUGINS[0]
+ARCHITECT = PLUGINS[1]
+
+# Names used by the scripts that only deal with the main plugin.
+PLUGIN_NAME = MAIN.name
+PLUGIN_DIR = MAIN.dir
+SKILLS_DIR = MAIN.skills_dir
+CLAUDE_PLUGIN = MAIN.claude_plugin
+CODEX_PLUGIN = MAIN.codex_plugin
+
 CLAUDE_MARKETPLACE = ROOT / ".claude-plugin" / "marketplace.json"
 CODEX_MARKETPLACE = ROOT / ".agents" / "plugins" / "marketplace.json"
 GEMINI_EXTENSION = ROOT / "gemini-extension.json"
 
-# Directories that mirror plugins/spnarkhede-linkedin/skills. Never edit by hand.
+# Directories that mirror the skills of every plugin with mirror=True. Never edit by hand.
 MIRRORS = [
     ROOT / ".claude" / "skills",
     ROOT / ".github" / "skills",
@@ -27,18 +80,10 @@ MIRRORS = [
 ]
 PROMPTS_DIR = ROOT / "docs" / "prompts"
 LICENSE_PAGE = ROOT / "docs" / "license.html"
-PLUGIN_ARCHIVE = ROOT / "docs" / "downloads" / f"{PLUGIN_NAME}.plugin"
-
-# Second plugin: the guided audit meta skill with its 32 reference files.
-AUTHORITY_NAME = "linkedin-authority-architect"
-AUTHORITY_DIR = ROOT / "plugins" / AUTHORITY_NAME
-AUTHORITY_SKILLS_DIR = AUTHORITY_DIR / "skills"
-AUTHORITY_CLAUDE_PLUGIN = AUTHORITY_DIR / ".claude-plugin" / "plugin.json"
-AUTHORITY_CODEX_PLUGIN = AUTHORITY_DIR / ".codex-plugin" / "plugin.json"
-AUTHORITY_ARCHIVE = ROOT / "docs" / "downloads" / f"{AUTHORITY_NAME}.plugin"
+CATALOG = ROOT / "docs" / "assets" / "catalog.json"
 
 # Every plugin folder with the archive built from it.
-PLUGIN_BUILDS = [(PLUGIN_DIR, PLUGIN_ARCHIVE), (AUTHORITY_DIR, AUTHORITY_ARCHIVE)]
+PLUGIN_BUILDS = [(p.dir, p.archive) for p in PLUGINS]
 
 FRONTMATTER_RE = re.compile(r"\A---\r?\n(.*?)\r?\n---\r?\n?(.*)\Z", re.DOTALL)
 
@@ -48,7 +93,7 @@ def load_json(path: Path) -> dict:
 
 
 def skill_dirs() -> list[Path]:
-    return sorted(p for p in SKILLS_DIR.iterdir() if p.is_dir())
+    return MAIN.skill_dirs()
 
 
 def split_frontmatter(text: str) -> tuple[str, str]:

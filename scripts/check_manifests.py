@@ -1,4 +1,4 @@
-"""Fail when the platform manifests disagree, or when derived mirrors drift from the skills."""
+"""Fail when a plugin's manifests disagree, or when derived mirrors, catalog and archives drift from the skills."""
 
 from __future__ import annotations
 
@@ -8,28 +8,22 @@ import subprocess
 import sys
 
 from common import (
-    AUTHORITY_CLAUDE_PLUGIN,
-    AUTHORITY_CODEX_PLUGIN,
-    AUTHORITY_DIR,
-    AUTHORITY_NAME,
-    AUTHORITY_SKILLS_DIR,
+    ARCHITECT,
     CLAUDE_MARKETPLACE,
-    CLAUDE_PLUGIN,
     CODEX_MARKETPLACE,
-    CODEX_PLUGIN,
     GEMINI_EXTENSION,
-    PLUGIN_NAME,
+    MAIN,
+    PLUGINS,
     ROOT,
     load_json,
     main_guard,
     report,
-    skill_dirs,
 )
 
 SHARED_FIELDS = ("name", "version", "description", "author", "repository", "homepage", "license")
 
 
-def marketplace_entry(data: dict, label: str, errors: list[str], name: str = PLUGIN_NAME) -> dict:
+def marketplace_entry(data: dict, label: str, errors: list[str], name: str) -> dict:
     entries = [p for p in data.get("plugins", []) if p.get("name") == name]
     if len(entries) != 1:
         errors.append(f"{label}: expected exactly one plugin named {name}, found {len(entries)}")
@@ -45,76 +39,65 @@ def check_shared(sources: dict, errors: list[str]) -> None:
             errors.append(f"field {field!r} differs: {detail}")
 
 
-def check_authority(errors: list[str]) -> None:
-    """The authority plugin has its own version, but its manifests must agree with each other."""
-    claude_plugin = load_json(AUTHORITY_CLAUDE_PLUGIN)
-    codex_plugin = load_json(AUTHORITY_CODEX_PLUGIN)
-    claude_entry = marketplace_entry(load_json(CLAUDE_MARKETPLACE), ".claude-plugin/marketplace.json", errors, AUTHORITY_NAME)
-    marketplace_entry(load_json(CODEX_MARKETPLACE), ".agents/plugins/marketplace.json", errors, AUTHORITY_NAME)
-    check_shared(
-        {
-            f"{AUTHORITY_NAME} claude plugin.json": claude_plugin,
-            f"{AUTHORITY_NAME} codex plugin.json": codex_plugin,
-            f"{AUTHORITY_NAME} claude marketplace entry": claude_entry,
-        },
-        errors,
-    )
-    skill = AUTHORITY_SKILLS_DIR / AUTHORITY_NAME / "SKILL.md"
-    if not skill.is_file():
-        errors.append(f"missing {skill.relative_to(ROOT)}")
-    references = AUTHORITY_SKILLS_DIR / AUTHORITY_NAME / "references"
+def check_plugin(plugin, errors: list[str]) -> None:
+    """Each plugin is independent: its own manifests, icon, license and skills, with no shared version."""
+    claude = load_json(plugin.claude_plugin)
+    codex = load_json(plugin.codex_plugin)
+    claude_entry = marketplace_entry(load_json(CLAUDE_MARKETPLACE), ".claude-plugin/marketplace.json", errors, plugin.name)
+    codex_entry = marketplace_entry(load_json(CODEX_MARKETPLACE), ".agents/plugins/marketplace.json", errors, plugin.name)
+    sources = {
+        f"{plugin.name} claude plugin.json": claude,
+        f"{plugin.name} codex plugin.json": codex,
+        f"{plugin.name} claude marketplace entry": claude_entry,
+        f"{plugin.name} codex marketplace entry": codex_entry,
+    }
+    if plugin is MAIN and GEMINI_EXTENSION.is_file():
+        sources["gemini-extension.json"] = load_json(GEMINI_EXTENSION)
+    check_shared(sources, errors)
+
+    dirs = plugin.skill_dirs()
+    for label, text in (("description", claude.get("description", "")), ("codex longDescription", codex.get("interface", {}).get("longDescription", ""))):
+        found = re.match(r"(\d+)(?: LinkedIn)? skills", text)
+        if found and int(found.group(1)) != len(dirs):
+            errors.append(f"{plugin.name}: {label} says {found.group(1)} skills but {len(dirs)} skill folders exist")
+
+    icon = plugin.codex_plugin.parent.parent / codex["interface"]["composerIcon"]
+    if not icon.is_file():
+        errors.append(f"{plugin.name}: composerIcon missing: {icon.relative_to(ROOT)}")
+    if not (plugin.codex_plugin.parent.parent / codex["skills"]).is_dir():
+        errors.append(f"{plugin.name}: codex skills path missing")
+    for name in ("LICENSE", "NOTICE", "README.md"):
+        if not (plugin.dir / name).is_file():
+            errors.append(f"{plugin.name}: missing {name}")
+
+
+def check_architect(errors: list[str]) -> None:
+    skill_dir = ARCHITECT.skills_dir / ARCHITECT.name
+    if not (skill_dir / "SKILL.md").is_file():
+        errors.append(f"missing {(skill_dir / 'SKILL.md').relative_to(ROOT)}")
+    references = skill_dir / "references"
     count = len([p for p in references.rglob("*") if p.is_file()]) if references.is_dir() else 0
     if count != 32:
         errors.append(f"{references.relative_to(ROOT)} must hold the 32 reference files, found {count}")
-    commands = list((AUTHORITY_DIR / "commands").glob("*.md"))
-    if not commands:
-        errors.append(f"{AUTHORITY_DIR.relative_to(ROOT)}/commands has no slash commands")
-    icon = AUTHORITY_CODEX_PLUGIN.parent.parent / codex_plugin["interface"]["composerIcon"]
-    if not icon.is_file():
-        errors.append(f"{AUTHORITY_NAME} composerIcon missing: {icon.relative_to(ROOT)}")
+    if not list((ARCHITECT.dir / "commands").glob("*.md")):
+        errors.append(f"{ARCHITECT.name}/commands has no slash commands")
 
 
 def run() -> int:
     errors: list[str] = []
-    claude_plugin = load_json(CLAUDE_PLUGIN)
-    codex_plugin = load_json(CODEX_PLUGIN)
-    claude_entry = marketplace_entry(load_json(CLAUDE_MARKETPLACE), ".claude-plugin/marketplace.json", errors)
-    codex_entry = marketplace_entry(load_json(CODEX_MARKETPLACE), ".agents/plugins/marketplace.json", errors)
+    for plugin in PLUGINS:
+        check_plugin(plugin, errors)
+    check_architect(errors)
 
-    sources = {
-        "claude plugin.json": claude_plugin,
-        "codex plugin.json": codex_plugin,
-        "claude marketplace entry": claude_entry,
-        "codex marketplace entry": codex_entry,
-    }
-    if GEMINI_EXTENSION.is_file():
-        sources["gemini-extension.json"] = load_json(GEMINI_EXTENSION)
-
-    check_shared(sources, errors)
-    check_authority(errors)
-
+    main_version = load_json(MAIN.claude_plugin).get("version")
     marketplace_version = load_json(CLAUDE_MARKETPLACE).get("metadata", {}).get("version")
-    if marketplace_version != claude_plugin.get("version"):
-        errors.append(f"marketplace metadata.version {marketplace_version!r} != plugin version {claude_plugin.get('version')!r}")
-
+    if marketplace_version != main_version:
+        errors.append(f"marketplace metadata.version {marketplace_version!r} != {MAIN.name} version {main_version!r}")
     if load_json(CLAUDE_MARKETPLACE).get("name") != load_json(CODEX_MARKETPLACE).get("name"):
         errors.append("marketplace names differ between Claude and Codex")
-
-    count = len(skill_dirs())
-    match = re.match(r"(\d+) skills", claude_plugin.get("description", ""))
-    if not match or int(match.group(1)) != count:
-        errors.append(f"description skill count does not match {count} skill folders")
-    for label, data in (("codex longDescription", codex_plugin.get("interface", {}).get("longDescription", "")),):
-        found = re.match(r"(\d+) skills", data)
-        if found and int(found.group(1)) != count:
-            errors.append(f"{label} skill count does not match {count} skill folders")
-
-    icon = CODEX_PLUGIN.parent.parent / codex_plugin["interface"]["composerIcon"]
-    if not icon.is_file():
-        errors.append(f"codex composerIcon missing: {icon.relative_to(ROOT)}")
-    skills_path = CODEX_PLUGIN.parent.parent / codex_plugin["skills"]
-    if not skills_path.is_dir():
-        errors.append(f"codex skills path missing: {skills_path.relative_to(ROOT)}")
+    listed = {p["name"] for p in load_json(CLAUDE_MARKETPLACE).get("plugins", [])}
+    if listed != {p.name for p in PLUGINS}:
+        errors.append(f"marketplace lists {sorted(listed)} but plugins/ has {sorted(p.name for p in PLUGINS)}")
 
     agents = (ROOT / "AGENTS.md").read_bytes().replace(b"\r\n", b"\n")
     if agents != (ROOT / "CLAUDE.md").read_bytes().replace(b"\r\n", b"\n"):
@@ -125,7 +108,7 @@ def run() -> int:
         if result.returncode != 0:
             errors.extend(line for line in result.stdout.splitlines() if line.startswith("FAIL") or line.startswith("Run:"))
 
-    return report(errors, f"manifests agree on version {claude_plugin.get('version')} and {count} skills; mirrors and archive are current")
+    return report(errors, f"{len(PLUGINS)} independent plugins have matching manifests; mirrors, catalog and archives are current")
 
 
 if __name__ == "__main__":
