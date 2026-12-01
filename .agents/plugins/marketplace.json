@@ -9,8 +9,20 @@
       "category": "Productivity"
     },
     {
-      "name": "linkedin-authority-architect",
-      "source": { "source": "local", "path": "./plugins/linkedin-authority-architect" },
+      "name": "spnarkhede-linkedin-architect",
+      "source": { "source": "local", "path": "./plugins/spnarkhede-linkedin-architect" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    },
+    {
+      "name": "spnarkhede-linkedin-master",
+      "source": { "source": "local", "path": "./plugins/spnarkhede-linkedin-master" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    },
+    {
+      "name": "spnarkhede-linkedin-sections",
+      "source": { "source": "local", "path": "./plugins/spnarkhede-linkedin-sections" },
       "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
       "category": "Productivity"
     }
