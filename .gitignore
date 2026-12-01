@@ -1,2 +1,7 @@
 __pycache__/
 *.pyc
+node_modules/
+# Private prompt overlays for the MCP server. Never commit these.
+private-prompts/
+.env
+.env.*
