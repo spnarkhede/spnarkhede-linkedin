@@ -1,6 +1,6 @@
 {
   "name": "spnarkhede-linkedin",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "description": "6 skills to audit a LinkedIn profile, research recruiter keywords, answer recruiters, run a multi agent review loop, add a second language and build a recruiter visibility workshop.",
   "contextFileName": "GEMINI.md"
 }

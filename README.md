@@ -15,7 +15,7 @@ Call a skill by typing `/` in Claude, as `/<plugin>:<skill>`, or just describe t
 <!-- PLUGINS:START -->
 ### spnarkhede-linkedin
 
-6 skills to audit a LinkedIn profile, research recruiter keywords, answer recruiters, run a multi agent review loop, add a second language and build a recruiter visibility workshop. (6 skills, version 2.0.0)
+6 skills to audit a LinkedIn profile, research recruiter keywords, answer recruiters, run a multi agent review loop, add a second language and build a recruiter visibility workshop. (6 skills, version 2.0.1)
 
 - Claude Code: `/plugin install spnarkhede-linkedin@spnarkhede`
 - Codex CLI: `codex plugin add spnarkhede-linkedin@spnarkhede`
@@ -32,7 +32,7 @@ Call a skill by typing `/` in Claude, as `/<plugin>:<skill>`, or just describe t
 
 ### spnarkhede-linkedin-architect
 
-Evidence-led LinkedIn profile audit in one guided run: intake, six-dimension scoring, a written audit with five priority fixes, evidence validation and a 1080 x 1350 audit infographic. (1 skills, version 1.1.0)
+Evidence-led LinkedIn profile audit in one guided run: intake, six-dimension scoring, a written audit with five priority fixes, evidence validation and a 1080 x 1350 audit infographic. (1 skills, version 1.1.1)
 
 - Claude Code: `/plugin install spnarkhede-linkedin-architect@spnarkhede`
 - Codex CLI: `codex plugin add spnarkhede-linkedin-architect@spnarkhede`
@@ -45,7 +45,7 @@ Evidence-led LinkedIn profile audit in one guided run: intake, six-dimension sco
 
 ### spnarkhede-linkedin-master
 
-32 LinkedIn skills for headlines, About, experience, banners, photos, posts, comments, replies, outreach and branding. Each skill is self-contained and needs no connected tool. (32 skills, version 1.1.0)
+32 LinkedIn skills for headlines, About, experience, banners, photos, posts, comments, replies, outreach and branding. Each skill is self-contained and needs no connected tool. (32 skills, version 1.1.1)
 
 - Claude Code: `/plugin install spnarkhede-linkedin-master@spnarkhede`
 - Codex CLI: `codex plugin add spnarkhede-linkedin-master@spnarkhede`
@@ -88,7 +88,7 @@ Evidence-led LinkedIn profile audit in one guided run: intake, six-dimension sco
 
 ### spnarkhede-linkedin-sections
 
-38 skills for every LinkedIn profile section and the work around it: 10 section writers plus 28 skills for audits, visuals, resumes, content, outreach, ads and SEO. (38 skills, version 1.0.0)
+38 skills for every LinkedIn profile section and the work around it: 10 section writers plus 28 skills for audits, visuals, resumes, content, outreach, ads and SEO. (38 skills, version 1.0.1)
 
 - Claude Code: `/plugin install spnarkhede-linkedin-sections@spnarkhede`
 - Codex CLI: `codex plugin add spnarkhede-linkedin-sections@spnarkhede`

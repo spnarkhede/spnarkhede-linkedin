@@ -6,14 +6,14 @@
   },
   "metadata": {
     "description": "Claude plugins by Shubham Narkhede",
-    "version": "2.0.0"
+    "version": "2.0.1"
   },
   "plugins": [
     {
       "name": "spnarkhede-linkedin",
       "source": "./plugins/spnarkhede-linkedin",
       "description": "6 skills to audit a LinkedIn profile, research recruiter keywords, answer recruiters, run a multi agent review loop, add a second language and build a recruiter visibility workshop.",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "author": {
         "name": "Shubham Narkhede",
         "url": "https://www.shubhamnarkhede.com"
@@ -33,7 +33,7 @@
       "name": "spnarkhede-linkedin-architect",
       "source": "./plugins/spnarkhede-linkedin-architect",
       "description": "Evidence-led LinkedIn profile audit in one guided run: intake, six-dimension scoring, a written audit with five priority fixes, evidence validation and a 1080 x 1350 audit infographic.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "author": {
         "name": "Shubham Narkhede",
         "url": "https://www.shubhamnarkhede.com"
@@ -54,7 +54,7 @@
       "name": "spnarkhede-linkedin-master",
       "source": "./plugins/spnarkhede-linkedin-master",
       "description": "32 LinkedIn skills for headlines, About, experience, banners, photos, posts, comments, replies, outreach and branding. Each skill is self-contained and needs no connected tool.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "author": {
         "name": "Shubham Narkhede",
         "url": "https://www.shubhamnarkhede.com"
@@ -75,7 +75,7 @@
       "name": "spnarkhede-linkedin-sections",
       "source": "./plugins/spnarkhede-linkedin-sections",
       "description": "38 skills for every LinkedIn profile section and the work around it: 10 section writers plus 28 skills for audits, visuals, resumes, content, outreach, ads and SEO.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "author": {
         "name": "Shubham Narkhede",
         "url": "https://www.shubhamnarkhede.com"
