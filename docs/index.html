@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>spnarkhede-LinkedIn · 16 AI skills for your LinkedIn profile</title>
-<meta name="description" content="Free plugin by Shubham Narkhede: 16 skills to audit and rewrite every LinkedIn section, find recruiter keywords and answer recruiters. Works with Claude, Codex, GitHub Copilot, Gemini, Cursor and ChatGPT.">
+<title>spnarkhede-LinkedIn · 4 independent plugins, 77 skills for your LinkedIn profile</title>
+<meta name="description" content="Free plugins by Shubham Narkhede: 77 skills in four independent plugins to audit and rewrite every LinkedIn section, find recruiter keywords, write content and answer recruiters. Works with Claude, Codex, GitHub Copilot, Gemini, Cursor and ChatGPT.">
 <link rel="icon" href="icon.png">
 <link rel="stylesheet" href="assets/site.css">
 </head>
@@ -19,15 +19,16 @@
       <div>
         <div class="eyebrow">Free plugin · any AI tool</div>
         <h1>Get found by recruiters on LinkedIn</h1>
-        <p>16 AI skills that audit your profile, rewrite every section in the words recruiters search for, and help you answer when they write. Use them in Claude, Codex, GitHub Copilot, Gemini, Cursor, ChatGPT and more.</p>
+        <p>Four independent plugins with 77 AI skills that audit your profile, rewrite every section in the words recruiters search for, write your content and help you answer when recruiters write. Use them in Claude, Codex, GitHub Copilot, Gemini, Cursor, ChatGPT and more.</p>
         <div class="cta">
-          <a class="btn primary" href="downloads/spnarkhede-linkedin.plugin" download>Download the plugin</a>
+          <a class="btn primary" href="#skills">See the 4 plugins</a>
           <a class="btn ghost" href="#install">Install in your AI tool</a>
         </div>
-        <div class="meta">Version 1.1.1 · Free for personal use · No GitHub account needed</div>
+        <div class="meta">4 independent plugins · Free for personal use · No GitHub account needed</div>
       </div>
       <div class="panel" aria-label="Plugin facts">
-        <div class="row"><span>Skills</span><b>16</b></div>
+        <div class="row"><span>Plugins</span><b>4, each independent</b></div>
+        <div class="row"><span>Skills</span><b>77</b></div>
         <div class="row"><span>Works in</span><b>Claude, Codex, Copilot, Gemini, Cursor, ChatGPT</b></div>
         <div class="row"><span>Format</span><b>Open SKILL.md files</b></div>
         <div class="row"><span>Author</span><b>Shubham Narkhede</b></div>
@@ -144,7 +145,7 @@ codex plugin add spnarkhede-linkedin@spnarkhede</pre>
             <h3>Any SKILL.md aware agent</h3>
             <pre>npx skills add spnarkhede/spnarkhede-linkedin</pre>
             <button class="copy" data-copy="npx skills add spnarkhede/spnarkhede-linkedin">Copy command</button>
-            <p class="note">Lists the 16 skills and lets you choose the agent to install them for. Add <code>--list</code> to preview first.</p>
+            <p class="note">Lists the skills and lets you choose the agent to install them for. Add <code>--list</code> to preview first.</p>
           </div>
           <div class="card">
             <span class="tag">Native · Hermes Agent</span>
@@ -191,7 +192,7 @@ codex plugin add spnarkhede-linkedin@spnarkhede</pre>
             <span class="tag">Manual · reusable</span>
             <h3>Custom GPT or Gem</h3>
             <ol>
-              <li>Download <a href="https://raw.githubusercontent.com/spnarkhede/spnarkhede-linkedin/main/docs/prompts/all-skills.md">all-skills.md</a>.</li>
+              <li>Download <a href="https://raw.githubusercontent.com/spnarkhede/spnarkhede-linkedin/main/docs/prompts/all-spnarkhede-linkedin.md">all-spnarkhede-linkedin.md</a> or <a href="https://raw.githubusercontent.com/spnarkhede/spnarkhede-linkedin/main/docs/prompts/all-spnarkhede-linkedin-sections.md">all-spnarkhede-linkedin-sections.md</a>.</li>
               <li>Create a Custom GPT or a Gemini Gem.</li>
               <li>Upload the file as knowledge. Instruction fields have a length limit, so use a single skill file there if the bundle does not fit.</li>
             </ol>
@@ -199,22 +200,23 @@ codex plugin add spnarkhede-linkedin@spnarkhede</pre>
           <div class="card">
             <span class="tag">Manual · Claude Projects</span>
             <h3>Project knowledge</h3>
-            <p>Add <code>all-skills.md</code> to a Claude Project's knowledge if you cannot install plugins on your plan.</p>
+            <p>Add a bundle such as <code>all-spnarkhede-linkedin.md</code> to a Claude Project's knowledge if you cannot install plugins on your plan.</p>
           </div>
         </div>
       </div>
     </div>
 
+    <p class="note">The commands above install <code>spnarkhede-linkedin</code>. To install another plugin, replace that name with <code>spnarkhede-linkedin-sections</code>, <code>spnarkhede-linkedin-architect</code> or <code>spnarkhede-linkedin-master</code>, or use the copy buttons in the plugin list below.</p>
     <p class="note">Check it works: send <b>"Audit my LinkedIn profile."</b> in your tool. It should name a <code>linkedin-*</code> skill and ask for your profile text. If it answers generically, say "use linkedin-profile-audit".</p>
   </div>
 </section>
 
 <section id="skills">
   <div class="wrap">
-    <div class="eyebrow" style="color:var(--blueInk)">The 16 skills</div>
-    <h2>One skill per job, use only what you need</h2>
-    <p class="sub">Describe the task and your tool picks the skill, or name it directly. Copy a ready prompt to start.</p>
-    <div class="grid" id="grid"></div>
+    <div class="eyebrow" style="color:var(--blueInk)">The 4 plugins</div>
+    <h2>Four independent plugins, 77 skills</h2>
+    <p class="sub">Each plugin installs on its own and needs no other plugin. Click a skill to copy its slash command, or describe the task in plain words and your tool picks the skill.</p>
+    <div id="plugins"><p class="note">Loading the plugin list...</p></div>
   </div>
 </section>
 
@@ -223,6 +225,8 @@ codex plugin add spnarkhede-linkedin@spnarkhede</pre>
     <div class="eyebrow" style="color:var(--blueInk)">FAQ</div>
     <h2>Questions</h2>
     <details><summary>Which AI tools does it work with?</summary><p>Claude, Codex, GitHub Copilot, Gemini CLI, Cursor, Cline, Windsurf, Aider, Hermes and any agent that reads SKILL.md files. ChatGPT, Gemini web and Copilot Chat work by pasting the skill text. See the install tabs above.</p></details>
+    <details><summary>Are the plugins independent?</summary><p>Yes. Each of the four plugins has its own skills, manifests and license, and installs on its own. None needs another. Install only the ones you want.</p></details>
+    <details><summary>Does any plugin need an extra tool?</summary><p>Only <code>spnarkhede-linkedin-master</code>. Its 32 skills call a connected <code>run_linkedin_workflow</code> tool. If that tool is not connected in your AI tool, they tell you the service is unavailable. The other three plugins need nothing extra.</p></details>
     <details><summary>Do I need a paid plan?</summary><p>That depends on your AI tool, not on this plugin. Uploading the plugin in Claude needs a paid Claude plan. The other tools use whatever access you already have. On a company account, your admin may need to allow plugins.</p></details>
     <details><summary>Do I need a GitHub account?</summary><p>No. Download the file from this page and upload it in Claude, or paste the prompt files into any chat tool. GitHub is only needed for the marketplace, clone and update routes.</p></details>
     <details><summary>Will it invent things on my profile?</summary><p>No. Every skill is told never to invent employers, titles, numbers or quotes. Missing facts show as [X] for you to fill in.</p></details>
@@ -242,35 +246,32 @@ codex plugin add spnarkhede-linkedin@spnarkhede</pre>
 
 <script src="assets/site.js"></script>
 <script>
-  const skills = [
-    ["Audit", "linkedin-profile-audit", "Scores your whole profile on 14 sections and ranks the top 5 fixes.", "Audit my LinkedIn profile"],
-    ["Keywords", "linkedin-keyword-research", "Finds the titles and skills recruiters search for in 3 to 5 job postings.", "Which keywords is my profile missing?"],
-    ["Banner", "linkedin-banner", "Banner text, layout and a ready to upload 1584 x 396 image.", "Design my LinkedIn banner"],
-    ["Headline", "linkedin-headline", "Three headline options under 220 characters, title first.", "Write my headline for DevOps roles"],
-    ["About", "linkedin-about", "About section with a hook in the first 300 characters.", "Rewrite my About section"],
-    ["Experience", "linkedin-experience", "Job entries with a context line and result bullets.", "Improve my Experience entries"],
-    ["Featured", "linkedin-featured", "Picks and titles 3 to 5 Featured items that prove your claims.", "What should I pin in Featured?"],
-    ["Education", "linkedin-education", "Complete, searchable education entries.", "Fix my Education section"],
-    ["Projects", "linkedin-projects", "Project entries: what it does, your role, stack, result.", "Add my side projects"],
-    ["Skills", "linkedin-skills-section", "Top 3 pinned skills plus a grouped list of 30 to 50.", "Which skills should I pin?"],
-    ["Recommendations", "linkedin-recommendations", "Who to ask, request messages and sample drafts.", "Help me ask for recommendations"],
-    ["Extras", "linkedin-additional-sections", "Languages, certifications, Open to Work and settings.", "Complete my profile to All-Star"],
-    ["Second language", "linkedin-second-language-profile", "Picks your primary language and adapts a second profile.", "Create my German profile"],
-    ["Recruiter reply", "linkedin-recruiter-reply", "Replies to recruiter messages without oversharing.", "Help me reply to this recruiter"],
-    ["Review loop", "linkedin-profile-review-loop", "A writer, two critics and a judge improve each section to 85/100.", "Run the review loop on my headline"],
-    ["Workshop", "linkedin-recruiter-workshop", "A 60 minute session on being found by recruiters.", "Build my LinkedIn workshop deck"]
-  ];
-  const grid = document.getElementById("grid");
-  skills.forEach(([title, slug, text, tryIt]) => {
-    const el = document.createElement("div");
-    el.className = "skill";
-    el.innerHTML = `<h3></h3><p></p><span class="try"></span><button class="copy">Copy prompt</button>`;
-    el.querySelector("h3").textContent = title;
-    el.querySelector("p").textContent = text;
-    el.querySelector(".try").textContent = "Try: “" + tryIt + "”";
-    el.querySelector("button").dataset.copy = "Use the " + slug + " skill. " + tryIt + ".";
-    grid.appendChild(el);
-  });
+  const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+  const holder = document.getElementById("plugins");
+  fetch("assets/catalog.json")
+    .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then((catalog) => {
+      holder.innerHTML = catalog.plugins.map((p, i) => {
+        const chips = p.skills.map((s) =>
+          `<button type="button" class="chip" data-copy="/${p.name}:${s.name}"><code>${esc(s.name)}</code><span>${esc(s.summary)}</span></button>`).join("");
+        const commands = p.commands.length
+          ? `<p class="note">Slash commands: ${p.commands.map((c) => `<button type="button" class="chip inline" data-copy="/${p.name}:${c}"><code>/${p.name}:${esc(c)}</code></button>`).join(" ")}</p>` : "";
+        const needs = p.name === "spnarkhede-linkedin-master"
+          ? `<p class="note"><b>Needs a connected tool:</b> every skill in this plugin calls a connected <code>run_linkedin_workflow</code> tool. Without it the skills say the service is unavailable.</p>` : "";
+        return `<div class="pcard">
+          <div class="phead"><span class="pnum">${i + 1}</span><h3>${esc(p.title)}</h3><span class="badge">${p.skills.length} ${p.skills.length === 1 ? "skill" : "skills"} · v${esc(p.version)}</span></div>
+          <p class="sub" style="margin:6px 0 0">${esc(p.description)}</p>
+          <div class="pbtns">
+            <button type="button" class="copy" data-copy="/plugin marketplace add spnarkhede/spnarkhede-linkedin&#10;${esc(p.install.claude)}">Copy Claude Code commands</button>
+            <button type="button" class="copy" data-copy="codex plugin marketplace add spnarkhede/spnarkhede-linkedin&#10;${esc(p.install.codex)}">Copy Codex commands</button>
+            <a class="copy dl" href="${esc(p.download)}" download>Download .plugin</a>
+          </div>
+          ${needs}${commands}
+          <div class="pgrid">${chips}</div>
+        </div>`;
+      }).join("");
+    })
+    .catch(() => { holder.innerHTML = `<p class="note">The plugin list could not be loaded. See the <a href="https://github.com/spnarkhede/spnarkhede-linkedin#plugins-and-skills">plugin and skill list on GitHub</a>.</p>`; });
 
   const tabs = Array.from(document.querySelectorAll(".tab"));
   function selectTab(tab) {

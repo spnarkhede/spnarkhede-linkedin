@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>LinkedIn Profile and Visibility Checklist · spnarkhede-LinkedIn</title>
-<meta name="description" content="A3 landscape checklist: set up your LinkedIn profile once with the 16 skills, then follow a 7 week plan from 1 December 2026 to 15 January 2027. Print it or tick it on screen.">
+<meta name="description" content="A3 landscape checklist: set up your LinkedIn profile once with the spnarkhede skills, then follow a 7 week plan from 1 December 2026 to 15 January 2027. The third page lists the four plugins and all 77 skills. Print it or tick it on screen.">
 <link rel="icon" href="icon.png">
 <link rel="stylesheet" href="assets/site.css">
 </head>
@@ -21,9 +21,9 @@
 <main class="ck-main">
   <div class="wrap full">
     <div class="ck-toolbar noprint">
-      <p>Click the text of any checklist line to rewrite it, use the × to remove a line and "+ Add item" to write your own. Tick boxes on screen, or download the PDF and tick them by hand. Sections print collapsed so the sheet fits exactly. Click any skill command to copy it. Nothing you type here is saved or sent anywhere, so download your PDF before you close the tab.</p>
+      <p>Click the text of any checklist line to rewrite it, use the × to remove a line and "+ Add item" to write your own. Tick boxes on screen, or download the PDF and tick them by hand. Sections print collapsed so the sheet fits exactly. The print has three A3 pages: the checklist, the tips and the plugin list. Click any skill command to copy it. Nothing you type here is saved or sent anywhere, so download your PDF before you close the tab.</p>
       <div class="ck-toolbar-actions">
-        <label class="ck-opt"><input type="checkbox" id="print-all"> Also print all 77 action items (adds a third page)</label>
+        <label class="ck-opt"><input type="checkbox" id="print-all"> Also print all 77 action items (adds a fourth page)</label>
         <button class="btn primary" type="button" id="print">Download PDF</button>
       </div>
       <p class="ck-note">In the print dialog choose <b>Save as PDF</b> as the printer. The page size is already set to A3 landscape.</p>
@@ -50,7 +50,7 @@
           <div class="ck-kicker">Setup</div>
           <h2 class="ck-title">Do once</h2>
           <p class="ck-sub">14 sections · 77 action points · from zero to All-Star</p>
-          <p class="ck-hint">Each skill works in your AI tool. In Claude type the command. In other tools say "Use the linkedin-headline skill". Paste your profile text and fill every [X] with real facts. Open a section to see its action items (top line) and why each matters (italic line).</p>
+          <p class="ck-hint">Each skill works in your AI tool. In Claude type the command. In other tools say "Use the section-headline skill". Paste your profile text and fill every [X] with real facts. Open a section to see its action items (top line) and why each matters (italic line).</p>
           <div class="ck-ctl noprint"><button type="button" id="open-all">Expand all</button><button type="button" id="close-all">Collapse all</button></div>
           <div id="do-once"></div>
           <p class="ck-hint optfoot">Synthesised from 18+ LinkedIn optimization guides. Review and update your profile every quarter alongside your résumé. All-Star requires: photo, headline, industry, location, summary, experience, education, 3+ skills, 50+ connections.</p>
@@ -59,7 +59,7 @@
         <div>
           <div class="ck-kicker">Every day</div>
           <h2 class="ck-title">Weekly plan: 1 December 2026 to 15 January 2027</h2>
-          <p class="ck-hint">Each day has the same six lines. Click a line to rewrite it. Skill commands in the plan start with /spnarkhede-linkedin: (example: /spnarkhede-linkedin:linkedin-about).</p>
+          <p class="ck-hint">Each day has the same six lines. Click a line to rewrite it. Each skill command starts with its plugin name (example: /spnarkhede-linkedin-sections:section-about).</p>
           <div class="plan-wrap">
             <table class="plan" aria-label="Weekly plan">
               <colgroup><col class="wkcol"><col><col><col><col><col><col class="rescol"></colgroup>
@@ -90,12 +90,19 @@
           <table class="track" id="track"></table>
         </div>
         <div class="skillref">
-          <h3>All 16 skills</h3>
-          <p class="ck-hint">Type /spnarkhede-linkedin: followed by the name:</p>
+          <h3>Skills used in this plan</h3>
+          <p class="ck-hint">Each command starts with its plugin name. All 77 skills are on the next page.</p>
           <div id="skillref"></div>
         </div>
       </div>
       <p class="credit">© 2026 Shubham Narkhede · shubhamnarkhede.com · Free for personal use. Not affiliated with LinkedIn, Anthropic, OpenAI, Google, GitHub or Microsoft.</p>
+    </section>
+
+    <!-- PAGE 3: the four plugins and all their skills, read from assets/catalog.json -->
+    <section class="sheet" id="catalog">
+      <h2 class="back-title">The four plugins and all 77 skills</h2>
+      <p class="sub" style="margin:0">Each plugin installs on its own and needs no other plugin. Every command starts with the plugin name. Click a skill to copy its command.</p>
+      <div class="cat4" id="cat4"><p class="ck-hint">Loading the plugin list...</p></div>
     </section>
 
     <!-- PRINT ONLY: all action items, shown only when "Also print all 77 action items" is ticked -->
@@ -130,11 +137,17 @@
 
 <script src="assets/site.js"></script>
 <script>
-  const PFX = "/spnarkhede-linkedin:";
+  const PLUGIN_OF = {
+    "section-banner": "spnarkhede-linkedin-sections", "section-headline": "spnarkhede-linkedin-sections", "section-about": "spnarkhede-linkedin-sections",
+    "section-experience": "spnarkhede-linkedin-sections", "section-featured": "spnarkhede-linkedin-sections", "section-education": "spnarkhede-linkedin-sections",
+    "section-projects": "spnarkhede-linkedin-sections", "section-skills": "spnarkhede-linkedin-sections", "section-recommendations": "spnarkhede-linkedin-sections",
+    "section-extras": "spnarkhede-linkedin-sections"
+  };
+  const full = (name) => "/" + (PLUGIN_OF[name] || "spnarkhede-linkedin") + ":" + name;
   const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
   const box = (html, cls = "") => `<div class="ck ${cls}"><input type="checkbox" aria-label="Done"><span class="et" contenteditable="true" spellcheck="false">${html}</span><button type="button" class="rm noprint" aria-label="Remove item" title="Remove">×</button></div>`;
   const addBtn = `<button type="button" class="add noprint">+ Add item</button>`;
-  const cmd = (name, short) => `<button type="button" class="cmd" data-copy="${PFX}${name}">${short ? "" : PFX}${name}</button>`;
+  const cmd = (name, short) => `<button type="button" class="cmd" data-copy="${full(name)}">${short ? name : full(name)}</button>`;
 
   // Three extra do-once sections that sit below the plan (not part of the 14 above).
   const sections = [
@@ -240,10 +253,10 @@
   ];
   // Skills shown under each section title even when it is collapsed.
   const optSkills = {
-    "01": ["linkedin-profile-audit", "linkedin-keyword-research"], "03": ["linkedin-banner"], "04": ["linkedin-headline"],
-    "05": ["linkedin-additional-sections"], "06": ["linkedin-about"], "07": ["linkedin-featured"], "08": ["linkedin-experience"],
-    "09": ["linkedin-education"], "10": ["linkedin-skills-section"], "11": ["linkedin-recommendations"],
-    "12": ["linkedin-additional-sections", "linkedin-projects"], "14": ["linkedin-profile-audit", "linkedin-profile-review-loop"]
+    "01": ["linkedin-profile-audit", "linkedin-keyword-research"], "03": ["section-banner"], "04": ["section-headline"],
+    "05": ["section-extras"], "06": ["section-about"], "07": ["section-featured"], "08": ["section-experience"],
+    "09": ["section-education"], "10": ["section-skills"], "11": ["section-recommendations"],
+    "12": ["section-extras", "section-projects"], "14": ["linkedin-profile-audit", "linkedin-profile-review-loop"]
   };
   document.getElementById("do-once").innerHTML = optimization.map(([n, title, items]) =>
     `<div class="osec"><button type="button" class="ohead" aria-expanded="false" aria-controls="o-${n}"><span class="onum">${n}</span><span class="otitle">${esc(title)}</span><span class="ocount">${items.length}</span></button>` +
@@ -273,16 +286,16 @@
   const METRICS = ["Profile views", "Search appearances", "New connections", "Followers", "Post impressions", "Recruiter messages"];
   const METRICS_SHORT = ["Views", "Searches", "New connections", "Followers", "Impressions", "Recruiter msgs"];
   const weeks = [
-    { n: 1, range: "1 to 4 Dec", focus: "Audit, photo, banner, headline", skills: ["linkedin-profile-audit", "linkedin-headline"],
-      days: [H("Mon 30 Nov", "Before start"), ["Tue 1 Dec", taskDay("Before you start + audit", "linkedin-profile-audit")], ["Wed 2 Dec", postDay("reach", "who you help and why")], ["Thu 3 Dec", taskDay("Photo, banner, headline", "linkedin-banner")], ["Fri 4 Dec", postDay("teaching", "one lesson from your work")]] },
-    { n: 2, range: "7 to 11 Dec", focus: "About and Experience", skills: ["linkedin-about", "linkedin-experience"],
-      days: [["Mon 7 Dec", postDay("teaching", "a mistake you fixed")], ["Tue 8 Dec", taskDay("Write About section", "linkedin-about")], ["Wed 9 Dec", postDay("teaching", "a how-to in 5 steps")], ["Thu 10 Dec", taskDay("Rewrite Experience", "linkedin-experience")], ["Fri 11 Dec", postDay("reach", "an opinion on your field")]] },
-    { n: 3, range: "14 to 18 Dec", focus: "Skills, Featured, Education, Projects", skills: ["linkedin-skills-section", "linkedin-featured"],
-      days: [["Mon 14 Dec", postDay("teaching", "a tool you use daily")], ["Tue 15 Dec", taskDay("Skills + Featured", "linkedin-skills-section")], ["Wed 16 Dec", postDay("teaching", "before and after example")], ["Thu 17 Dec", taskDay("Education + Projects", "linkedin-projects")], ["Fri 18 Dec", postDay("selling", "what you offer, one call to action")]] },
-    { n: 4, range: "21 to 25 Dec", focus: "Recommendations, short week", skills: ["linkedin-recommendations"],
-      days: [["Mon 21 Dec", postDay("teaching", "3 lessons from 2026")], ["Tue 22 Dec", taskDay("Send recommendation requests", "linkedin-recommendations")], ["Wed 23 Dec", postDay("reach", "thank your network")], H("Thu 24 Dec", "Heiligabend"), H("Fri 25 Dec", "1. Weihnachtstag")] },
-    { n: 5, range: "28 Dec to 1 Jan", focus: "Settings and extras, light week", skills: ["linkedin-additional-sections"],
-      days: [["Mon 28 Dec", taskDay("Extra sections + settings", "linkedin-additional-sections")], ["Tue 29 Dec", taskDay("German profile (optional)", "linkedin-second-language-profile")], ["Wed 30 Dec", postDay("reach", "your year in review")], H("Thu 31 Dec", "Silvester"), H("Fri 1 Jan", "Neujahr")] },
+    { n: 1, range: "1 to 4 Dec", focus: "Audit, photo, banner, headline", skills: ["linkedin-profile-audit", "section-headline"],
+      days: [H("Mon 30 Nov", "Before start"), ["Tue 1 Dec", taskDay("Before you start + audit", "linkedin-profile-audit")], ["Wed 2 Dec", postDay("reach", "who you help and why")], ["Thu 3 Dec", taskDay("Photo, banner, headline", "section-banner")], ["Fri 4 Dec", postDay("teaching", "one lesson from your work")]] },
+    { n: 2, range: "7 to 11 Dec", focus: "About and Experience", skills: ["section-about", "section-experience"],
+      days: [["Mon 7 Dec", postDay("teaching", "a mistake you fixed")], ["Tue 8 Dec", taskDay("Write About section", "section-about")], ["Wed 9 Dec", postDay("teaching", "a how-to in 5 steps")], ["Thu 10 Dec", taskDay("Rewrite Experience", "section-experience")], ["Fri 11 Dec", postDay("reach", "an opinion on your field")]] },
+    { n: 3, range: "14 to 18 Dec", focus: "Skills, Featured, Education, Projects", skills: ["section-skills", "section-featured"],
+      days: [["Mon 14 Dec", postDay("teaching", "a tool you use daily")], ["Tue 15 Dec", taskDay("Skills + Featured", "section-skills")], ["Wed 16 Dec", postDay("teaching", "before and after example")], ["Thu 17 Dec", taskDay("Education + Projects", "section-projects")], ["Fri 18 Dec", postDay("selling", "what you offer, one call to action")]] },
+    { n: 4, range: "21 to 25 Dec", focus: "Recommendations, short week", skills: ["section-recommendations"],
+      days: [["Mon 21 Dec", postDay("teaching", "3 lessons from 2026")], ["Tue 22 Dec", taskDay("Send recommendation requests", "section-recommendations")], ["Wed 23 Dec", postDay("reach", "thank your network")], H("Thu 24 Dec", "Heiligabend"), H("Fri 25 Dec", "1. Weihnachtstag")] },
+    { n: 5, range: "28 Dec to 1 Jan", focus: "Settings and extras, light week", skills: ["section-extras"],
+      days: [["Mon 28 Dec", taskDay("Extra sections + settings", "section-extras")], ["Tue 29 Dec", taskDay("German profile (optional)", "linkedin-second-language-profile")], ["Wed 30 Dec", postDay("reach", "your year in review")], H("Thu 31 Dec", "Silvester"), H("Fri 1 Jan", "Neujahr")] },
     { n: 6, range: "4 to 8 Jan", focus: "Positioning and systems", skills: ["linkedin-keyword-research"],
       days: [["Mon 4 Jan", postDay("reach", "your goals for 2027")], ["Tue 5 Jan", taskDay("Positioning line + pillars", "linkedin-keyword-research")], H("Wed 6 Jan", "Heilige Drei Könige (BW)"), ["Thu 7 Jan", postDay("teaching", "a framework you use")], ["Fri 8 Jan", taskDay("Templates, content board, target list")]] },
     { n: 7, range: "11 to 15 Jan", focus: "Final review and results", skills: ["linkedin-profile-review-loop", "linkedin-recruiter-reply"],
@@ -303,10 +316,10 @@
     ["Comment and connect", "green", ["Write comments of 2 to 3 sentences that add a point, not “Great post!”.", "Comment early on posts from people your target employers follow.", "Add a one line personal note to every connection request.", "Stay at 20 requests a day or fewer, and avoid automation tools that break LinkedIn’s rules.", "Reply to every comment on your posts within the first hour if you can."]],
     ["When a recruiter writes", "blue", ["Answer within 24 hours, even with a polite no.", "Ask for the job description, salary range and work model.", "Ask agency recruiters which company the role is for.", "Do not put your current salary in writing in the first reply.", "Offer 2 concrete time slots for a call."], "linkedin-recruiter-reply"],
     ["Holiday season", "orange", ["Prepare the posts for 21 to 30 December before 18 December.", "Engagement is often lower between Christmas and New Year: use the time for profile work.", "A short “thank you” or “year in review” post fits the season.", "Restart full rhythm in the first week of January.", "Take the grey days off. Consistency beats intensity."]],
-    ["Using the skills", "green", ["Install the free spnarkhede-LinkedIn plugin from shubhamnarkhede.com, or follow the install tabs on the home page for your AI tool.", "In Claude, type / and pick a skill. In other tools, say “Use the linkedin-headline skill”.", "Paste your profile text or LinkedIn PDF export (More, Save to PDF).", "Replace every [X] with a real number. The skills never invent facts.", "Run the review loop last to polish every section."], "linkedin-profile-review-loop"]
+    ["Using the skills", "green", ["Install the free spnarkhede-LinkedIn plugin from shubhamnarkhede.com, or follow the install tabs on the home page for your AI tool.", "In Claude, type / and pick a skill. In other tools, say “Use the section-headline skill”.", "Paste your profile text or LinkedIn PDF export (More, Save to PDF).", "Replace every [X] with a real number. The skills never invent facts.", "Run the review loop last to polish every section."], "linkedin-profile-review-loop"]
   ];
   document.getElementById("tips").innerHTML = tips.map(([title, color, items, sk]) =>
-    `<div class="tip ${color}"><h3>${esc(title)}</h3><ul>${items.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>${sk ? `<div class="use">Use: <code>${PFX}${sk}</code></div>` : ""}</div>`).join("");
+    `<div class="tip ${color}"><h3>${esc(title)}</h3><ul>${items.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>${sk ? `<div class="use">Use: <code>${full(sk)}</code></div>` : ""}</div>`).join("");
 
   const metrics = METRICS;
   document.getElementById("track").innerHTML =
@@ -315,15 +328,37 @@
 
   const allSkills = [
     ["linkedin-profile-audit", "score profile, top 5 fixes"], ["linkedin-keyword-research", "keywords from job postings"],
-    ["linkedin-banner", "banner text and image"], ["linkedin-headline", "3 headline options"],
-    ["linkedin-about", "About with a strong hook"], ["linkedin-experience", "result based job entries"],
-    ["linkedin-featured", "pick Featured items"], ["linkedin-education", "complete education"],
-    ["linkedin-projects", "project entries"], ["linkedin-skills-section", "top 3 and skill list"],
-    ["linkedin-recommendations", "requests and drafts"], ["linkedin-additional-sections", "languages, settings"],
+    ["section-banner", "banner text and image"], ["section-headline", "3 headline options"],
+    ["section-about", "About with a strong hook"], ["section-experience", "result based job entries"],
+    ["section-featured", "pick Featured items"], ["section-education", "complete education"],
+    ["section-projects", "project entries"], ["section-skills", "top 3 and skill list"],
+    ["section-recommendations", "requests and drafts"], ["section-extras", "languages, settings"],
     ["linkedin-second-language-profile", "German profile"], ["linkedin-recruiter-reply", "answer recruiters"],
     ["linkedin-profile-review-loop", "agents polish a section"], ["linkedin-recruiter-workshop", "build a training"]
   ];
   document.getElementById("skillref").innerHTML = allSkills.map(([n, d]) => `<div>${cmd(n, true)} ${esc(d)}</div>`).join("");
+
+  // Page 3: the four plugins in four columns with every skill, read from the generated catalog.
+  fetch("assets/catalog.json")
+    .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then((catalog) => {
+      document.getElementById("cat4").innerHTML = catalog.plugins.map((p, i) => {
+        const items = p.skills.map((s) => `<li><button type="button" class="cmd" data-copy="/${p.name}:${s.name}">${esc(s.name)}</button><span>${esc(s.summary)}</span></li>`).join("");
+        const commands = p.commands.length
+          ? `<div class="catsub">Slash commands</div><ul class="catlist">${p.commands.map((c) => `<li><button type="button" class="cmd" data-copy="/${p.name}:${c}">/${p.name}:${esc(c)}</button></li>`).join("")}</ul>` : "";
+        const needs = p.name === "spnarkhede-linkedin-master" ? `<p class="catnote">Needs a connected run_linkedin_workflow tool.</p>` : "";
+        return `<div class="catcol">
+          <div class="cathead"><span class="pnum">${i + 1}</span><div><h3>${esc(p.name)}</h3><small>${p.skills.length} ${p.skills.length === 1 ? "skill" : "skills"} · v${esc(p.version)}</small></div></div>
+          <p class="catdesc">${esc(p.description)}</p>
+          <code class="catinst">${esc(p.install.claude)}</code>
+          <code class="catinst">${esc(p.install.codex)}</code>
+          ${needs}${commands}
+          <div class="catsub">Skills</div>
+          <ul class="catlist">${items}</ul>
+        </div>`;
+      }).join("");
+    })
+    .catch(() => { document.getElementById("cat4").innerHTML = `<p class="ck-hint">The plugin list could not be loaded. See the list in the repository README.</p>`; });
 
   document.getElementById("print").addEventListener("click", () => window.print());
 

@@ -3,29 +3,57 @@
         |-- marketplace.json
 |-- .claude
     |-- skills
-        |-- linkedin-about
+        |-- interview-preparation-system
             |-- SKILL.md
-        |-- linkedin-additional-sections
+        |-- job-search-strategy
             |-- SKILL.md
-        |-- linkedin-banner
+        |-- linkedin-about-section-builder
             |-- SKILL.md
-        |-- linkedin-education
+        |-- linkedin-ads-optimization-and-management
             |-- SKILL.md
-        |-- linkedin-experience
+        |-- linkedin-ads-reporting-and-audit
             |-- SKILL.md
-        |-- linkedin-featured
+        |-- linkedin-analytics-and-performance
             |-- SKILL.md
-        |-- linkedin-headline
+        |-- linkedin-audit-visual-reports
+            |-- SKILL.md
+        |-- linkedin-banner-design
+            |-- SKILL.md
+        |-- linkedin-career-and-network-intelligence
+            |-- SKILL.md
+        |-- linkedin-carousels-and-post-graphics
+            |-- SKILL.md
+        |-- linkedin-complete-profile-rebuild
+            |-- SKILL.md
+        |-- linkedin-content-strategy-and-ideas
+            |-- SKILL.md
+        |-- linkedin-experience-section-builder
+            |-- SKILL.md
+        |-- linkedin-featured-skills-and-extras
+            |-- SKILL.md
+        |-- linkedin-headline-builder
+            |-- SKILL.md
+        |-- linkedin-headshot-and-profile-photo
+            |-- SKILL.md
+        |-- linkedin-inbox-and-replies
+            |-- SKILL.md
+        |-- linkedin-infographic-production-pipeline
+            |-- SKILL.md
+        |-- linkedin-keyword-and-recruiter-search
             |-- SKILL.md
         |-- linkedin-keyword-research
             |-- SKILL.md
+        |-- linkedin-post-writing
+            |-- SKILL.md
         |-- linkedin-profile-audit
+            |-- SKILL.md
+        |-- linkedin-profile-audit-and-scoring
             |-- SKILL.md
         |-- linkedin-profile-review-loop
             |-- SKILL.md
-        |-- linkedin-projects
+        |-- linkedin-prospecting-and-outreach
             |-- SKILL.md
-        |-- linkedin-recommendations
+        |-- linkedin-publishing-and-scheduling
             |-- SKILL.md
         |-- linkedin-recruiter-reply
             |-- SKILL.md
@@ -33,7 +61,35 @@
             |-- SKILL.md
         |-- linkedin-second-language-profile
             |-- SKILL.md
-        |-- linkedin-skills-section
+        |-- prompt-optimization-and-model-choice
+            |-- SKILL.md
+        |-- resume-audit-and-rewrite
+            |-- SKILL.md
+        |-- resume-tailoring-engine
+            |-- SKILL.md
+        |-- section-about
+            |-- SKILL.md
+        |-- section-banner
+            |-- SKILL.md
+        |-- section-education
+            |-- SKILL.md
+        |-- section-experience
+            |-- SKILL.md
+        |-- section-extras
+            |-- SKILL.md
+        |-- section-featured
+            |-- SKILL.md
+        |-- section-headline
+            |-- SKILL.md
+        |-- section-projects
+            |-- SKILL.md
+        |-- section-recommendations
+            |-- SKILL.md
+        |-- section-skills
+            |-- SKILL.md
+        |-- seo-and-ai-search-visibility
+            |-- SKILL.md
+        |-- tailored-cover-letters
             |-- SKILL.md
 |-- .claude-plugin
     |-- marketplace.json
@@ -43,29 +99,57 @@
 |-- .github
     |-- copilot-instructions.md
     |-- skills
-        |-- linkedin-about
+        |-- interview-preparation-system
             |-- SKILL.md
-        |-- linkedin-additional-sections
+        |-- job-search-strategy
             |-- SKILL.md
-        |-- linkedin-banner
+        |-- linkedin-about-section-builder
             |-- SKILL.md
-        |-- linkedin-education
+        |-- linkedin-ads-optimization-and-management
             |-- SKILL.md
-        |-- linkedin-experience
+        |-- linkedin-ads-reporting-and-audit
             |-- SKILL.md
-        |-- linkedin-featured
+        |-- linkedin-analytics-and-performance
             |-- SKILL.md
-        |-- linkedin-headline
+        |-- linkedin-audit-visual-reports
+            |-- SKILL.md
+        |-- linkedin-banner-design
+            |-- SKILL.md
+        |-- linkedin-career-and-network-intelligence
+            |-- SKILL.md
+        |-- linkedin-carousels-and-post-graphics
+            |-- SKILL.md
+        |-- linkedin-complete-profile-rebuild
+            |-- SKILL.md
+        |-- linkedin-content-strategy-and-ideas
+            |-- SKILL.md
+        |-- linkedin-experience-section-builder
+            |-- SKILL.md
+        |-- linkedin-featured-skills-and-extras
+            |-- SKILL.md
+        |-- linkedin-headline-builder
+            |-- SKILL.md
+        |-- linkedin-headshot-and-profile-photo
+            |-- SKILL.md
+        |-- linkedin-inbox-and-replies
+            |-- SKILL.md
+        |-- linkedin-infographic-production-pipeline
+            |-- SKILL.md
+        |-- linkedin-keyword-and-recruiter-search
             |-- SKILL.md
         |-- linkedin-keyword-research
             |-- SKILL.md
+        |-- linkedin-post-writing
+            |-- SKILL.md
         |-- linkedin-profile-audit
+            |-- SKILL.md
+        |-- linkedin-profile-audit-and-scoring
             |-- SKILL.md
         |-- linkedin-profile-review-loop
             |-- SKILL.md
-        |-- linkedin-projects
+        |-- linkedin-prospecting-and-outreach
             |-- SKILL.md
-        |-- linkedin-recommendations
+        |-- linkedin-publishing-and-scheduling
             |-- SKILL.md
         |-- linkedin-recruiter-reply
             |-- SKILL.md
@@ -73,7 +157,35 @@
             |-- SKILL.md
         |-- linkedin-second-language-profile
             |-- SKILL.md
-        |-- linkedin-skills-section
+        |-- prompt-optimization-and-model-choice
+            |-- SKILL.md
+        |-- resume-audit-and-rewrite
+            |-- SKILL.md
+        |-- resume-tailoring-engine
+            |-- SKILL.md
+        |-- section-about
+            |-- SKILL.md
+        |-- section-banner
+            |-- SKILL.md
+        |-- section-education
+            |-- SKILL.md
+        |-- section-experience
+            |-- SKILL.md
+        |-- section-extras
+            |-- SKILL.md
+        |-- section-featured
+            |-- SKILL.md
+        |-- section-headline
+            |-- SKILL.md
+        |-- section-projects
+            |-- SKILL.md
+        |-- section-recommendations
+            |-- SKILL.md
+        |-- section-skills
+            |-- SKILL.md
+        |-- seo-and-ai-search-visibility
+            |-- SKILL.md
+        |-- tailored-cover-letters
             |-- SKILL.md
     |-- workflows
         |-- verify.yml
@@ -82,6 +194,7 @@
 |-- CLAUDE.md
 |-- docs
     |-- assets
+        |-- catalog.json
         |-- fonts
             |-- inter-latin-wght-normal.woff2
             |-- LICENSE-Inter.txt
@@ -94,7 +207,9 @@
     |-- checklist.html
     |-- CNAME
     |-- downloads
-        |-- linkedin-authority-architect.plugin
+        |-- spnarkhede-linkedin-architect.plugin
+        |-- spnarkhede-linkedin-master.plugin
+        |-- spnarkhede-linkedin-sections.plugin
         |-- spnarkhede-linkedin.plugin
     |-- gdpr.html
     |-- icon.png
@@ -102,29 +217,83 @@
     |-- license.html
     |-- privacy.html
     |-- prompts
-        |-- all-skills.md
-        |-- linkedin-about.md
-        |-- linkedin-additional-sections.md
-        |-- linkedin-banner.md
-        |-- linkedin-education.md
-        |-- linkedin-experience.md
-        |-- linkedin-featured.md
-        |-- linkedin-headline.md
+        |-- all-spnarkhede-linkedin-sections.md
+        |-- all-spnarkhede-linkedin.md
+        |-- interview-preparation-system.md
+        |-- job-search-strategy.md
+        |-- linkedin-about-section-builder.md
+        |-- linkedin-ads-optimization-and-management.md
+        |-- linkedin-ads-reporting-and-audit.md
+        |-- linkedin-analytics-and-performance.md
+        |-- linkedin-audit-visual-reports.md
+        |-- linkedin-banner-design.md
+        |-- linkedin-career-and-network-intelligence.md
+        |-- linkedin-carousels-and-post-graphics.md
+        |-- linkedin-complete-profile-rebuild.md
+        |-- linkedin-content-strategy-and-ideas.md
+        |-- linkedin-experience-section-builder.md
+        |-- linkedin-featured-skills-and-extras.md
+        |-- linkedin-headline-builder.md
+        |-- linkedin-headshot-and-profile-photo.md
+        |-- linkedin-inbox-and-replies.md
+        |-- linkedin-infographic-production-pipeline.md
+        |-- linkedin-keyword-and-recruiter-search.md
         |-- linkedin-keyword-research.md
+        |-- linkedin-post-writing.md
+        |-- linkedin-profile-audit-and-scoring.md
         |-- linkedin-profile-audit.md
         |-- linkedin-profile-review-loop.md
-        |-- linkedin-projects.md
-        |-- linkedin-recommendations.md
+        |-- linkedin-prospecting-and-outreach.md
+        |-- linkedin-publishing-and-scheduling.md
         |-- linkedin-recruiter-reply.md
         |-- linkedin-recruiter-workshop.md
         |-- linkedin-second-language-profile.md
-        |-- linkedin-skills-section.md
+        |-- prompt-optimization-and-model-choice.md
+        |-- resume-audit-and-rewrite.md
+        |-- resume-tailoring-engine.md
+        |-- section-about.md
+        |-- section-banner.md
+        |-- section-education.md
+        |-- section-experience.md
+        |-- section-extras.md
+        |-- section-featured.md
+        |-- section-headline.md
+        |-- section-projects.md
+        |-- section-recommendations.md
+        |-- section-skills.md
+        |-- seo-and-ai-search-visibility.md
+        |-- tailored-cover-letters.md
 |-- gemini-extension.json
 |-- GEMINI.md
 |-- LICENSE
 |-- NOTICE
 |-- plugins
-    |-- linkedin-authority-architect
+    |-- spnarkhede-linkedin
+        |-- .claude-plugin
+            |-- icon.png
+            |-- plugin.json
+        |-- .codex-plugin
+            |-- plugin.json
+        |-- assets
+            |-- icon.png
+            |-- paypal.png
+        |-- LICENSE
+        |-- NOTICE
+        |-- README.md
+        |-- skills
+            |-- linkedin-keyword-research
+                |-- SKILL.md
+            |-- linkedin-profile-audit
+                |-- SKILL.md
+            |-- linkedin-profile-review-loop
+                |-- SKILL.md
+            |-- linkedin-recruiter-reply
+                |-- SKILL.md
+            |-- linkedin-recruiter-workshop
+                |-- SKILL.md
+            |-- linkedin-second-language-profile
+                |-- SKILL.md
+    |-- spnarkhede-linkedin-architect
         |-- .claude-plugin
             |-- icon.png
             |-- plugin.json
@@ -143,7 +312,7 @@
         |-- NOTICE
         |-- README.md
         |-- skills
-            |-- linkedin-authority-architect
+            |-- spnarkhede-linkedin-architect
                 |-- references
                     |-- config
                         |-- audit-settings.yaml
@@ -183,7 +352,7 @@
                         |-- evidence-register.csv
                         |-- infographic-content.md
                 |-- SKILL.md
-    |-- spnarkhede-linkedin
+    |-- spnarkhede-linkedin-master
         |-- .claude-plugin
             |-- icon.png
             |-- plugin.json
@@ -191,43 +360,227 @@
             |-- plugin.json
         |-- assets
             |-- icon.png
-            |-- paypal.png
         |-- LICENSE
         |-- NOTICE
         |-- README.md
         |-- skills
-            |-- linkedin-about
+            |-- attention-grabbing-headline
+                |-- agents
+                    |-- openai.yaml
                 |-- SKILL.md
-            |-- linkedin-additional-sections
+            |-- brutal-reality-check
+                |-- agents
+                    |-- openai.yaml
+                |-- SKILL.md
+            |-- content-marketing
+                |-- agents
+                    |-- openai.yaml
+                |-- SKILL.md
+            |-- corporate-headshot-woman
+                |-- agents
+                    |-- openai.yaml
+                |-- SKILL.md
+            |-- founder-portrait-woman
+                |-- agents
+                    |-- openai.yaml
+                |-- SKILL.md
+            |-- get-started
+                |-- agents
+                    |-- openai.yaml
+                |-- SKILL.md
+            |-- impact-experience-section
+                |-- agents
+                    |-- openai.yaml
+                |-- SKILL.md
+            |-- linkedin-about-four-paragraphs
+                |-- agents
+                    |-- openai.yaml
+                |-- SKILL.md
+            |-- linkedin-authority
+                |-- agents
+                    |-- openai.yaml
                 |-- SKILL.md
             |-- linkedin-banner
+                |-- agents
+                    |-- openai.yaml
                 |-- SKILL.md
-            |-- linkedin-education
+            |-- linkedin-banner-style-2
+                |-- agents
+                    |-- openai.yaml
                 |-- SKILL.md
-            |-- linkedin-experience
+            |-- linkedin-comment-drafter
+                |-- agents
+                    |-- openai.yaml
                 |-- SKILL.md
-            |-- linkedin-featured
+            |-- linkedin-content-planner
+                |-- agents
+                    |-- openai.yaml
                 |-- SKILL.md
-            |-- linkedin-headline
+            |-- linkedin-employee-advocacy
+                |-- agents
+                    |-- openai.yaml
                 |-- SKILL.md
-            |-- linkedin-keyword-research
+            |-- linkedin-engager-analytics
+                |-- agents
+                    |-- openai.yaml
                 |-- SKILL.md
-            |-- linkedin-profile-audit
+            |-- linkedin-hook-extractor
+                |-- agents
+                    |-- openai.yaml
                 |-- SKILL.md
-            |-- linkedin-profile-review-loop
+            |-- linkedin-humanizer
+                |-- agents
+                    |-- openai.yaml
                 |-- SKILL.md
-            |-- linkedin-projects
+            |-- linkedin-interviewer
+                |-- agents
+                    |-- openai.yaml
                 |-- SKILL.md
-            |-- linkedin-recommendations
+            |-- linkedin-photo-woman
+                |-- agents
+                    |-- openai.yaml
                 |-- SKILL.md
-            |-- linkedin-recruiter-reply
+            |-- linkedin-post-writer
+                |-- agents
+                    |-- openai.yaml
                 |-- SKILL.md
-            |-- linkedin-recruiter-workshop
+            |-- linkedin-profile-optimizer
+                |-- agents
+                    |-- openai.yaml
                 |-- SKILL.md
-            |-- linkedin-second-language-profile
+            |-- linkedin-reply-handler
+                |-- agents
+                    |-- openai.yaml
                 |-- SKILL.md
-            |-- linkedin-skills-section
+            |-- linkedin-repurposer
+                |-- agents
+                    |-- openai.yaml
                 |-- SKILL.md
+            |-- linkedin-thread-monitor
+                |-- agents
+                    |-- openai.yaml
+                |-- SKILL.md
+            |-- magnetic-about-section
+                |-- agents
+                    |-- openai.yaml
+                |-- SKILL.md
+            |-- modern-workspace-woman
+                |-- agents
+                    |-- openai.yaml
+                |-- SKILL.md
+            |-- one-page-ats-resume
+                |-- agents
+                    |-- openai.yaml
+                |-- SKILL.md
+            |-- personal-branding
+                |-- agents
+                    |-- openai.yaml
+                |-- SKILL.md
+            |-- professional-profile-photo
+                |-- agents
+                    |-- openai.yaml
+                |-- SKILL.md
+            |-- resume-linkedin-post-generator
+                |-- agents
+                    |-- openai.yaml
+                |-- SKILL.md
+            |-- sales-lead-generation
+                |-- agents
+                    |-- openai.yaml
+                |-- SKILL.md
+            |-- skills-that-get-you-found
+                |-- agents
+                    |-- openai.yaml
+                |-- SKILL.md
+    |-- spnarkhede-linkedin-sections
+        |-- .claude-plugin
+            |-- icon.png
+            |-- plugin.json
+        |-- .codex-plugin
+            |-- plugin.json
+        |-- assets
+            |-- icon.png
+        |-- LICENSE
+        |-- NOTICE
+        |-- README.md
+        |-- skills
+            |-- interview-preparation-system
+                |-- SKILL.md
+            |-- job-search-strategy
+                |-- SKILL.md
+            |-- linkedin-about-section-builder
+                |-- SKILL.md
+            |-- linkedin-ads-optimization-and-management
+                |-- SKILL.md
+            |-- linkedin-ads-reporting-and-audit
+                |-- SKILL.md
+            |-- linkedin-analytics-and-performance
+                |-- SKILL.md
+            |-- linkedin-audit-visual-reports
+                |-- SKILL.md
+            |-- linkedin-banner-design
+                |-- SKILL.md
+            |-- linkedin-career-and-network-intelligence
+                |-- SKILL.md
+            |-- linkedin-carousels-and-post-graphics
+                |-- SKILL.md
+            |-- linkedin-complete-profile-rebuild
+                |-- SKILL.md
+            |-- linkedin-content-strategy-and-ideas
+                |-- SKILL.md
+            |-- linkedin-experience-section-builder
+                |-- SKILL.md
+            |-- linkedin-featured-skills-and-extras
+                |-- SKILL.md
+            |-- linkedin-headline-builder
+                |-- SKILL.md
+            |-- linkedin-headshot-and-profile-photo
+                |-- SKILL.md
+            |-- linkedin-inbox-and-replies
+                |-- SKILL.md
+            |-- linkedin-infographic-production-pipeline
+                |-- SKILL.md
+            |-- linkedin-keyword-and-recruiter-search
+                |-- SKILL.md
+            |-- linkedin-post-writing
+                |-- SKILL.md
+            |-- linkedin-profile-audit-and-scoring
+                |-- SKILL.md
+            |-- linkedin-prospecting-and-outreach
+                |-- SKILL.md
+            |-- linkedin-publishing-and-scheduling
+                |-- SKILL.md
+            |-- prompt-optimization-and-model-choice
+                |-- SKILL.md
+            |-- resume-audit-and-rewrite
+                |-- SKILL.md
+            |-- resume-tailoring-engine
+                |-- SKILL.md
+            |-- section-about
+                |-- SKILL.md
+            |-- section-banner
+                |-- SKILL.md
+            |-- section-education
+                |-- SKILL.md
+            |-- section-experience
+                |-- SKILL.md
+            |-- section-extras
+                |-- SKILL.md
+            |-- section-featured
+                |-- SKILL.md
+            |-- section-headline
+                |-- SKILL.md
+            |-- section-projects
+                |-- SKILL.md
+            |-- section-recommendations
+                |-- SKILL.md
+            |-- section-skills
+                |-- SKILL.md
+            |-- seo-and-ai-search-visibility
+                |-- SKILL.md
+            |-- tailored-cover-letters
+                |-- SKILL.md
+        |-- spnarkhede-linkedin-MEGA.md
 |-- README.md
 |-- references
     |-- principles.md
@@ -242,29 +595,57 @@
     |-- sync_mirrors.py
     |-- update_filestructure.py
 |-- skills
-    |-- linkedin-about
+    |-- interview-preparation-system
         |-- SKILL.md
-    |-- linkedin-additional-sections
+    |-- job-search-strategy
         |-- SKILL.md
-    |-- linkedin-banner
+    |-- linkedin-about-section-builder
         |-- SKILL.md
-    |-- linkedin-education
+    |-- linkedin-ads-optimization-and-management
         |-- SKILL.md
-    |-- linkedin-experience
+    |-- linkedin-ads-reporting-and-audit
         |-- SKILL.md
-    |-- linkedin-featured
+    |-- linkedin-analytics-and-performance
         |-- SKILL.md
-    |-- linkedin-headline
+    |-- linkedin-audit-visual-reports
+        |-- SKILL.md
+    |-- linkedin-banner-design
+        |-- SKILL.md
+    |-- linkedin-career-and-network-intelligence
+        |-- SKILL.md
+    |-- linkedin-carousels-and-post-graphics
+        |-- SKILL.md
+    |-- linkedin-complete-profile-rebuild
+        |-- SKILL.md
+    |-- linkedin-content-strategy-and-ideas
+        |-- SKILL.md
+    |-- linkedin-experience-section-builder
+        |-- SKILL.md
+    |-- linkedin-featured-skills-and-extras
+        |-- SKILL.md
+    |-- linkedin-headline-builder
+        |-- SKILL.md
+    |-- linkedin-headshot-and-profile-photo
+        |-- SKILL.md
+    |-- linkedin-inbox-and-replies
+        |-- SKILL.md
+    |-- linkedin-infographic-production-pipeline
+        |-- SKILL.md
+    |-- linkedin-keyword-and-recruiter-search
         |-- SKILL.md
     |-- linkedin-keyword-research
         |-- SKILL.md
+    |-- linkedin-post-writing
+        |-- SKILL.md
     |-- linkedin-profile-audit
+        |-- SKILL.md
+    |-- linkedin-profile-audit-and-scoring
         |-- SKILL.md
     |-- linkedin-profile-review-loop
         |-- SKILL.md
-    |-- linkedin-projects
+    |-- linkedin-prospecting-and-outreach
         |-- SKILL.md
-    |-- linkedin-recommendations
+    |-- linkedin-publishing-and-scheduling
         |-- SKILL.md
     |-- linkedin-recruiter-reply
         |-- SKILL.md
@@ -272,134 +653,33 @@
         |-- SKILL.md
     |-- linkedin-second-language-profile
         |-- SKILL.md
-    |-- linkedin-skills-section
+    |-- prompt-optimization-and-model-choice
         |-- SKILL.md
-|-- skillset
-    |-- attention-grabbing-headline
-        |-- agents
-            |-- openai.yaml
+    |-- resume-audit-and-rewrite
         |-- SKILL.md
-    |-- brutal-reality-check
-        |-- agents
-            |-- openai.yaml
+    |-- resume-tailoring-engine
         |-- SKILL.md
-    |-- content-marketing
-        |-- agents
-            |-- openai.yaml
+    |-- section-about
         |-- SKILL.md
-    |-- corporate-headshot-woman
-        |-- agents
-            |-- openai.yaml
+    |-- section-banner
         |-- SKILL.md
-    |-- founder-portrait-woman
-        |-- agents
-            |-- openai.yaml
+    |-- section-education
         |-- SKILL.md
-    |-- get-started
-        |-- agents
-            |-- openai.yaml
+    |-- section-experience
         |-- SKILL.md
-    |-- impact-experience-section
-        |-- agents
-            |-- openai.yaml
+    |-- section-extras
         |-- SKILL.md
-    |-- linkedin-about-four-paragraphs
-        |-- agents
-            |-- openai.yaml
+    |-- section-featured
         |-- SKILL.md
-    |-- linkedin-authority
-        |-- agents
-            |-- openai.yaml
+    |-- section-headline
         |-- SKILL.md
-    |-- linkedin-banner
-        |-- agents
-            |-- openai.yaml
+    |-- section-projects
         |-- SKILL.md
-    |-- linkedin-banner-style-2
-        |-- agents
-            |-- openai.yaml
+    |-- section-recommendations
         |-- SKILL.md
-    |-- linkedin-comment-drafter
-        |-- agents
-            |-- openai.yaml
+    |-- section-skills
         |-- SKILL.md
-    |-- linkedin-content-planner
-        |-- agents
-            |-- openai.yaml
+    |-- seo-and-ai-search-visibility
         |-- SKILL.md
-    |-- linkedin-employee-advocacy
-        |-- agents
-            |-- openai.yaml
-        |-- SKILL.md
-    |-- linkedin-engager-analytics
-        |-- agents
-            |-- openai.yaml
-        |-- SKILL.md
-    |-- linkedin-hook-extractor
-        |-- agents
-            |-- openai.yaml
-        |-- SKILL.md
-    |-- linkedin-humanizer
-        |-- agents
-            |-- openai.yaml
-        |-- SKILL.md
-    |-- linkedin-interviewer
-        |-- agents
-            |-- openai.yaml
-        |-- SKILL.md
-    |-- linkedin-photo-woman
-        |-- agents
-            |-- openai.yaml
-        |-- SKILL.md
-    |-- linkedin-post-writer
-        |-- agents
-            |-- openai.yaml
-        |-- SKILL.md
-    |-- linkedin-profile-optimizer
-        |-- agents
-            |-- openai.yaml
-        |-- SKILL.md
-    |-- linkedin-reply-handler
-        |-- agents
-            |-- openai.yaml
-        |-- SKILL.md
-    |-- linkedin-repurposer
-        |-- agents
-            |-- openai.yaml
-        |-- SKILL.md
-    |-- linkedin-thread-monitor
-        |-- agents
-            |-- openai.yaml
-        |-- SKILL.md
-    |-- magnetic-about-section
-        |-- agents
-            |-- openai.yaml
-        |-- SKILL.md
-    |-- modern-workspace-woman
-        |-- agents
-            |-- openai.yaml
-        |-- SKILL.md
-    |-- one-page-ats-resume
-        |-- agents
-            |-- openai.yaml
-        |-- SKILL.md
-    |-- personal-branding
-        |-- agents
-            |-- openai.yaml
-        |-- SKILL.md
-    |-- professional-profile-photo
-        |-- agents
-            |-- openai.yaml
-        |-- SKILL.md
-    |-- resume-linkedin-post-generator
-        |-- agents
-            |-- openai.yaml
-        |-- SKILL.md
-    |-- sales-lead-generation
-        |-- agents
-            |-- openai.yaml
-        |-- SKILL.md
-    |-- skills-that-get-you-found
-        |-- agents
-            |-- openai.yaml
+    |-- tailored-cover-letters
         |-- SKILL.md

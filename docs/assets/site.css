@@ -184,6 +184,39 @@ td.res { background:#F5F8FC; }
 .coffee h2 { margin:0 0 6px; font-size:28px; }
 .coffee p { margin:0; max-width:520px; color:var(--body); }
 .coffee-print { display:none; }
+
+/* Page 3: four plugin columns */
+.cat4 { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; margin-top:16px; align-items:start; }
+.catcol { border:1px solid var(--line); border-radius:12px; padding:14px; background:#fff; min-width:0; }
+.cathead { display:flex; align-items:center; gap:10px; }
+.cathead h3 { margin:0; font-family:'Space Grotesk', Arial, sans-serif; font-size:16px; color:var(--navy); overflow-wrap:anywhere; }
+.cathead small { color:#6B7789; font-size:12px; }
+.catdesc { font-size:12.5px; color:var(--body); margin:8px 0; }
+.catinst { display:block; background:var(--navy); color:#E6EEF8; border-radius:6px; padding:4px 8px; margin-top:4px; font-size:11px; overflow-wrap:anywhere; }
+.catnote { font-size:12px; font-weight:700; color:#9A5410; margin:8px 0 0; }
+.catsub { margin-top:10px; font-size:11px; font-weight:700; letter-spacing:1px; text-transform:uppercase; color:var(--blueInk); }
+.catlist { list-style:none; margin:4px 0 0; padding:0; }
+.catlist li { padding:3px 0; border-bottom:1px solid #EEF1F5; }
+.catlist li .cmd { display:block; margin:0; }
+.catlist li .cmd::before { content:""; }
+.catlist li span { display:block; font-size:11.5px; color:#6B7789; line-height:1.3; }
+@media screen and (max-width:1100px) { .cat4 { grid-template-columns:1fr; } }
+
+/* Plugin list */
+.pcard { background:#fff; border:1px solid var(--line); border-radius:14px; padding:24px; margin-top:24px; }
+.phead { display:flex; flex-wrap:wrap; align-items:center; gap:10px 12px; }
+.phead h3 { margin:0; font-family:'Space Grotesk', Arial, sans-serif; font-size:24px; }
+.pnum { width:32px; height:32px; border-radius:50%; background:var(--navy); color:#fff; display:inline-flex; align-items:center; justify-content:center; font-family:'Space Grotesk', Arial, sans-serif; font-weight:700; }
+.pbtns { display:flex; flex-wrap:wrap; gap:8px; margin-top:14px; }
+.copy.dl { text-decoration:none; display:inline-block; }
+.pgrid { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; margin-top:16px; }
+.chip { display:flex; flex-direction:column; gap:2px; text-align:left; padding:10px 12px; border:1px solid var(--line); border-radius:10px; background:var(--paper); cursor:pointer; font:inherit; color:var(--ink); min-width:0; }
+.chip:hover { border-color:var(--blueInk); }
+.chip code { color:var(--blueInk); font-size:12.5px; overflow-wrap:anywhere; }
+.chip span { font-size:13px; color:var(--body); }
+.chip.inline { display:inline-flex; padding:3px 8px; margin:2px 4px 2px 0; }
+@media (max-width:900px) { .pgrid { grid-template-columns:repeat(2,1fr); } }
+@media (max-width:560px) { .pgrid { grid-template-columns:1fr; } }
 td.wk { background:#E6EFFA; }
 td.wk b { font-size:17px; color:var(--navy); display:block; }
 td.wk small { color:#6B7789; display:block; margin-bottom:6px; }
@@ -235,8 +268,9 @@ table.track input { width:100%; height:100%; border:0; background:transparent; p
   .ck-main { padding:0; }
   .sheet { border:0; border-radius:0; padding:0; margin:0; break-inside:avoid; }
   #front { break-after:page; }
-  #back { break-after:auto; }
-  body.print-all #back { break-after:page; }
+  #back { break-after:page; }
+  #catalog { break-after:auto; }
+  body.print-all #catalog { break-after:page; }
   body.print-all .appendix { display:block; }
   /* Sections always print collapsed so the layout is the same on every print. */
   .obody { display:none !important; }
@@ -299,7 +333,24 @@ table.track input { width:100%; height:100%; border:0; background:transparent; p
   #front .below .cmd { font-size:8px; margin:2px 0 0 14px; }
   #front .legend { font-size:8.5px; margin-top:6px; gap:10px; }
 
-  /* Optional third page: every action item in four columns */
+  /* Page 3: plugin columns. Summaries are clipped to one line so every skill fits on the page. */
+  #catalog { font-size:9px; }
+  #catalog .back-title { font-size:24px; }
+  #catalog .sub { font-size:11px; }
+  #catalog .cat4 { gap:12px; margin-top:10px; }
+  #catalog .catcol { padding:8px 10px; }
+  #catalog .cathead h3 { font-size:12px; }
+  #catalog .cathead small { font-size:9px; }
+  #catalog .pnum { width:22px; height:22px; font-size:11px; }
+  #catalog .catdesc { font-size:8.5px; margin:4px 0; line-height:1.3; }
+  #catalog .catinst { font-size:8px; padding:2px 6px; margin-top:2px; }
+  #catalog .catnote { font-size:8.5px; margin-top:4px; }
+  #catalog .catsub { font-size:8px; margin-top:6px; }
+  #catalog .catlist li { padding:0.5px 0; border-bottom:0; break-inside:avoid; }
+  #catalog .catlist li .cmd { font-size:8px; line-height:1.15; }
+  #catalog .catlist li span { font-size:7px; line-height:1.15; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+
+  /* Optional appendix page: every action item in four columns */
   #appendix { font-size:10px; zoom:1.25; }
   #appendix .back-title { font-size:24px; }
   #appendix .appx { columns:4; column-gap:22px; margin-top:12px; }
