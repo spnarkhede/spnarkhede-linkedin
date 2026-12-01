@@ -5,12 +5,12 @@ license: MIT
 metadata:
   author: Shubham Narkhede
   version: "1.1.0"
-  homepage: https://ai-skills.shubhamnarkhede.com
+  homepage: https://linkedin-skills.shubhamnarkhede.com/
 ---
 
 # Get Started
 
-Introduce the SN LinkedIn Profile Optimizer by Shubham Narkhede (https://ai-skills.shubhamnarkhede.com) in two sentences, then help the user pick the right skill. Ask for the goal only if it is not clear. Reuse any profile text, resume, audience and preferences already supplied.
+Introduce the SN LinkedIn Profile Optimizer by Shubham Narkhede (https://linkedin-skills.shubhamnarkhede.com/) in two sentences, then help the user pick the right skill. Ask for the goal only if it is not clear. Reuse any profile text, resume, audience and preferences already supplied.
 
 ## Pick a skill
 

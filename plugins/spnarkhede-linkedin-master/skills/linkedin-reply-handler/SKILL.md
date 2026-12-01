@@ -5,7 +5,7 @@ license: MIT
 metadata:
   author: Shubham Narkhede
   version: "1.1.0"
-  homepage: https://ai-skills.shubhamnarkhede.com
+  homepage: https://linkedin-skills.shubhamnarkhede.com/
 ---
 
 # LinkedIn Reply Handler

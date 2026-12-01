@@ -266,20 +266,6 @@
 |-- gemini-extension.json
 |-- GEMINI.md
 |-- LICENSE
-|-- mcp-server
-    |-- LICENSE
-    |-- package-lock.json
-    |-- package.json
-    |-- README.md
-    |-- src
-        |-- catalog.js
-        |-- index.js
-        |-- security.js
-        |-- server.js
-        |-- workflows.js
-    |-- test
-        |-- server.test.js
-        |-- transport.test.js
 |-- NOTICE
 |-- plugins
     |-- spnarkhede-linkedin
@@ -697,3 +683,4 @@
         |-- SKILL.md
     |-- tailored-cover-letters
         |-- SKILL.md
+|-- WORK_TRACKER.json
