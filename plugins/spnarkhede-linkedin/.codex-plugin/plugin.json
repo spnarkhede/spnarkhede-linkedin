@@ -1,7 +1,7 @@
 {
   "name": "spnarkhede-linkedin",
-  "description": "16 skills to audit, write and optimize every LinkedIn profile section, research recruiter keywords, answer recruiters, run a multi agent review loop and build a recruiter visibility workshop.",
-  "version": "1.1.1",
+  "description": "6 skills to audit a LinkedIn profile, research recruiter keywords, answer recruiters, run a multi agent review loop, add a second language and build a recruiter visibility workshop.",
+  "version": "2.0.0",
   "author": { "name": "Shubham Narkhede", "url": "https://www.shubhamnarkhede.com" },
   "license": "SEE LICENSE IN LICENSE",
   "homepage": "https://www.shubhamnarkhede.com",
@@ -11,16 +11,16 @@
   "interface": {
     "displayName": "spnarkhede-LinkedIn",
     "composerIcon": "./assets/icon.png",
-    "shortDescription": "Audit and optimize your LinkedIn profile for recruiters.",
-    "longDescription": "16 skills that audit, write and optimize every section of a LinkedIn profile, find recruiter keywords, answer recruiter messages and run a multi agent review loop.",
+    "shortDescription": "Audit your LinkedIn profile and answer recruiters.",
+    "longDescription": "6 skills that audit a LinkedIn profile, find recruiter keywords, answer recruiter messages, add a second language version, run a multi agent review loop and build a recruiter visibility workshop.",
     "developerName": "Shubham Narkhede",
     "category": "Productivity",
     "capabilities": ["Interactive", "Read", "Write"],
     "websiteURL": "https://www.shubhamnarkhede.com",
     "defaultPrompt": [
       "Audit my LinkedIn profile.",
-      "Write my LinkedIn headline for a Senior Full Stack Engineer role.",
-      "Which keywords is my profile missing for these job postings?"
+      "Which keywords is my profile missing for these job postings?",
+      "A recruiter sent me this message. Help me reply."
     ],
     "brandColor": "#0A66C2"
   }
