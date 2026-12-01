@@ -1,0 +1,6 @@
+interface:
+  display_name: "Get Started"
+  short_description: "Choose your LinkedIn optimization workflow"
+  default_prompt: "Use $get-started to help me choose a LinkedIn profile or branding workflow."
+policy:
+  allow_implicit_invocation: true

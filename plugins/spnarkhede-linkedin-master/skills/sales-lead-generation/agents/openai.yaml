@@ -1,0 +1,6 @@
+interface:
+  display_name: "Sales Lead Generation"
+  short_description: "Create offers, lead magnets and outreach"
+  default_prompt: "Use $sales-lead-generation to help with my LinkedIn goals."
+policy:
+  allow_implicit_invocation: true

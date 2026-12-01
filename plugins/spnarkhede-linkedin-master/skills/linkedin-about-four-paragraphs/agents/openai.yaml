@@ -1,0 +1,6 @@
+interface:
+  display_name: "LinkedIn About ? Four Paragraphs"
+  short_description: "Write a concise About section for any industry"
+  default_prompt: "Use $linkedin-about-four-paragraphs to write my LinkedIn About in four short paragraphs."
+policy:
+  allow_implicit_invocation: true

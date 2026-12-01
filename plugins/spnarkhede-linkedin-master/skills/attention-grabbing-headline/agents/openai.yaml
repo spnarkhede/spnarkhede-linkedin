@@ -1,0 +1,6 @@
+interface:
+  display_name: "Attention Grabbing Headline"
+  short_description: "Write five headlines for your target role"
+  default_prompt: "Use $attention-grabbing-headline to improve my LinkedIn profile."
+policy:
+  allow_implicit_invocation: true

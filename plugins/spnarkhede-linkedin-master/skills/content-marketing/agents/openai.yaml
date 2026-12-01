@@ -1,0 +1,6 @@
+interface:
+  display_name: "Content Marketing"
+  short_description: "Draft LinkedIn posts and content calendars"
+  default_prompt: "Use $content-marketing to help with my LinkedIn goals."
+policy:
+  allow_implicit_invocation: true

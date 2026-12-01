@@ -1,0 +1,6 @@
+interface:
+  display_name: "LinkedIn Banner"
+  short_description: "Design a banner with your photo and branding"
+  default_prompt: "Use $linkedin-banner to create my customized LinkedIn profile banner."
+policy:
+  allow_implicit_invocation: true

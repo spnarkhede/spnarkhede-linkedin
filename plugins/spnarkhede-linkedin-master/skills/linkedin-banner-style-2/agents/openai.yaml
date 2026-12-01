@@ -1,0 +1,6 @@
+interface:
+  display_name: "LinkedIn Banner Style 2"
+  short_description: "Create a banner automatically from your profile"
+  default_prompt: "Use $linkedin-banner-style-2 to create a banner from my profile, resume and photo without asking questions."
+policy:
+  allow_implicit_invocation: true

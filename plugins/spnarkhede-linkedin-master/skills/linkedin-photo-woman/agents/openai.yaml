@@ -1,0 +1,6 @@
+interface:
+  display_name: "LinkedIn Profile Photo ? Woman"
+  short_description: "Create a natural LinkedIn profile portrait"
+  default_prompt: "Use $linkedin-photo-woman to create this professional portrait style."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Magnetic About Section"
+  short_description: "Create a compelling LinkedIn About section"
+  default_prompt: "Use $magnetic-about-section to improve my LinkedIn profile."
+policy:
+  allow_implicit_invocation: true

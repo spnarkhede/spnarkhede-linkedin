@@ -1,0 +1,6 @@
+interface:
+  display_name: "Skills That Get You Found"
+  short_description: "Find relevant skills and recruiter keywords"
+  default_prompt: "Use $skills-that-get-you-found to improve my LinkedIn profile."
+policy:
+  allow_implicit_invocation: true

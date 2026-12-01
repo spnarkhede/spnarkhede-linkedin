@@ -1,0 +1,27 @@
+{
+  "name": "spnarkhede-linkedin-master",
+  "description": "32 LinkedIn skills for headlines, About, experience, banners, photos, posts, comments, replies, outreach and branding. They call a connected run_linkedin_workflow tool.",
+  "version": "1.0.0",
+  "author": { "name": "Shubham Narkhede", "url": "https://www.shubhamnarkhede.com" },
+  "license": "SEE LICENSE IN LICENSE",
+  "homepage": "https://www.shubhamnarkhede.com",
+  "repository": "https://github.com/spnarkhede/spnarkhede-linkedin",
+  "keywords": ["linkedin", "profile-optimizer", "personal-branding", "content", "outreach", "resume"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "spnarkhede-LinkedIn Master",
+    "composerIcon": "./assets/icon.png",
+    "shortDescription": "32 LinkedIn skills for profile, content, photos and outreach.",
+    "longDescription": "32 independent skills for headlines, About, experience, banners, photos, posts, comments, replies, outreach and personal branding. Each skill calls a connected run_linkedin_workflow tool, which must be available in your AI tool.",
+    "developerName": "Shubham Narkhede",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Read", "Write"],
+    "websiteURL": "https://www.shubhamnarkhede.com",
+    "defaultPrompt": [
+      "Write five LinkedIn headlines from my resume.",
+      "Plan a month of LinkedIn content.",
+      "Brutal reality check on my profile screenshot."
+    ],
+    "brandColor": "#0A66C2"
+  }
+}

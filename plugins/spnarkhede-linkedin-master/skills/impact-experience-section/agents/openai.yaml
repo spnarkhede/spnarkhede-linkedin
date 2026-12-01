@@ -1,0 +1,6 @@
+interface:
+  display_name: "Impact-Focused Experience"
+  short_description: "Turn experience into concise impact bullets"
+  default_prompt: "Use $impact-experience-section to improve my LinkedIn profile."
+policy:
+  allow_implicit_invocation: true

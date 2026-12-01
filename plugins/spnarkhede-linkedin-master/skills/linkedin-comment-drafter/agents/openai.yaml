@@ -1,0 +1,6 @@
+interface:
+  display_name: "LinkedIn Comment Drafter"
+  short_description: "Use the Comment Drafter workflow"
+  default_prompt: "Use $linkedin-comment-drafter with my supplied LinkedIn content."
+policy:
+  allow_implicit_invocation: true

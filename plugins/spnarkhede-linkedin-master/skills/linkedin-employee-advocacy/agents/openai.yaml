@@ -1,0 +1,6 @@
+interface:
+  display_name: "LinkedIn Employee Advocacy"
+  short_description: "Use the Employee Advocacy workflow"
+  default_prompt: "Use $linkedin-employee-advocacy with my supplied LinkedIn content."
+policy:
+  allow_implicit_invocation: true

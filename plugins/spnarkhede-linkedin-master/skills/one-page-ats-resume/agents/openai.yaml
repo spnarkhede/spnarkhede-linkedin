@@ -1,0 +1,6 @@
+interface:
+  display_name: "One-Page ATS Resume"
+  short_description: "Turn a resume or profile PDF into clean LaTeX"
+  default_prompt: "Use $one-page-ats-resume to turn my attached resume or LinkedIn PDF into a one-page LaTeX resume."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,6 @@
+interface:
+  display_name: "LinkedIn Content Planner"
+  short_description: "Use the Content Planner workflow"
+  default_prompt: "Use $linkedin-content-planner with my supplied LinkedIn content."
+policy:
+  allow_implicit_invocation: true

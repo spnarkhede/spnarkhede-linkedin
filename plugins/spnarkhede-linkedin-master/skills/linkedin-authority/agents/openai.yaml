@@ -1,0 +1,6 @@
+interface:
+  display_name: "LinkedIn Authority"
+  short_description: "Audit and improve your LinkedIn profile"
+  default_prompt: "Use $linkedin-authority to help with my LinkedIn goals."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,6 @@
+interface:
+  display_name: "LinkedIn Profile Optimizer"
+  short_description: "Use the Profile Optimizer workflow"
+  default_prompt: "Use $linkedin-profile-optimizer with my supplied LinkedIn content."
+policy:
+  allow_implicit_invocation: true

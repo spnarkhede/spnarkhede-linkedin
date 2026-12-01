@@ -1,0 +1,6 @@
+interface:
+  display_name: "Brutal Reality Check"
+  short_description: "Roast and annotate your LinkedIn screenshot"
+  default_prompt: "Use $brutal-reality-check to audit and mark up my LinkedIn profile screenshot."
+policy:
+  allow_implicit_invocation: true
