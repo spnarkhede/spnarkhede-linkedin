@@ -238,7 +238,7 @@ These tools cannot install a plugin from a repo, so you give them the skill text
 
 ### MCP server (hosted, private)
 
-All four plugins and every skill are also available through a private MCP server that runs on Cloudflare. It is locked: you need an access token. The server and its connection guides for Claude Code, Claude Desktop, Codex, VS Code and Copilot, Gemini CLI, Cursor and Windsurf live in the separate private repository `spnarkhede/spnarkhede-linkedin-mcp`. It provides the `run_linkedin_workflow` tool for the 27 master workflows and builds the skill text from this repository.
+All four plugins and every skill are also available through a private MCP server that runs on Cloudflare. Connect Claude, ChatGPT, Claude Code, Codex, VS Code and Copilot, Gemini CLI or Cursor by adding `https://mcp.shubhamnarkhede.com/mcp` and signing in once with GitHub. No token is needed. The server and its connection guides live in the separate private repository `spnarkhede/spnarkhede-linkedin-mcp`. It provides the `run_linkedin_workflow` tool for the 27 master workflows and builds the skill text from this repository.
 
 The skills in this repository do not need it. Every skill is self-contained.
 

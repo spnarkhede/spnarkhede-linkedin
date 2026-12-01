@@ -180,59 +180,58 @@ codex plugin add spnarkhede-linkedin@spnarkhede</pre>
 
       <div class="tabpanel" role="tabpanel" id="panel-mcp" aria-labelledby="tab-mcp" hidden>
         <div class="card">
-          <span class="tag">MCP · hosted, token required</span>
+          <span class="tag">MCP · hosted, sign in with GitHub</span>
           <h3>Private MCP server</h3>
-          <p>One locked server gives your AI tool all four plugins and the <code>run_linkedin_workflow</code> tool, which maps the 27 master workflows. You need an access token from Shubham Narkhede. Replace <code>YOUR_TOKEN</code> below with it. Server address: <code>https://mcp.shubhamnarkhede.com/mcp</code></p>
+          <p>One server gives your AI tool all four plugins and the <code>run_linkedin_workflow</code> tool, which maps the 27 master workflows. Add the address below, then sign in once with your GitHub account. There is no token to paste. Server address: <code>https://mcp.shubhamnarkhede.com/mcp</code></p>
           <details>
-            <summary>Claude Code</summary>
-            <pre>claude mcp add --transport http spnarkhede-linkedin https://mcp.shubhamnarkhede.com/mcp --header "Authorization: Bearer YOUR_TOKEN"</pre>
-            <button class="copy" data-copy="claude mcp add --transport http spnarkhede-linkedin https://mcp.shubhamnarkhede.com/mcp --header &quot;Authorization: Bearer YOUR_TOKEN&quot;">Copy command</button>
+            <summary>Claude (web, desktop and mobile)</summary>
+            <ol>
+              <li>Open Settings, then Connectors, then Add custom connector.</li>
+              <li>Enter the address above and add it.</li>
+              <li>Click Connect and sign in with GitHub.</li>
+            </ol>
           </details>
           <details>
-            <summary>Claude Desktop</summary>
-            <p class="note">Uses the mcp-remote bridge. Add to <code>claude_desktop_config.json</code> and restart. Needs Node.js.</p>
-            <pre>{ "mcpServers": { "spnarkhede-linkedin": {
-  "command": "npx",
-  "args": ["-y", "mcp-remote", "https://mcp.shubhamnarkhede.com/mcp", "--header", "Authorization:${AUTH_HEADER}"],
-  "env": { "AUTH_HEADER": "Bearer YOUR_TOKEN" } } } }</pre>
+            <summary>ChatGPT</summary>
+            <ol>
+              <li>Open Settings, then Connectors, then Advanced, and turn on Developer mode. This needs a plan with custom connectors.</li>
+              <li>Create a connector, paste the address as the MCP server URL and choose OAuth.</li>
+              <li>Sign in with GitHub when asked.</li>
+            </ol>
+          </details>
+          <details>
+            <summary>Claude Code</summary>
+            <pre>claude mcp add --transport http spnarkhede-linkedin https://mcp.shubhamnarkhede.com/mcp</pre>
+            <button class="copy" data-copy="claude mcp add --transport http spnarkhede-linkedin https://mcp.shubhamnarkhede.com/mcp">Copy command</button>
+            <p class="note">Then run <code>/mcp</code> in Claude Code, pick the server and choose Authenticate.</p>
           </details>
           <details>
             <summary>Codex</summary>
-            <p class="note">Add to <code>~/.codex/config.toml</code>, and export <code>SPNARKHEDE_MCP_TOKEN</code>.</p>
+            <p class="note">Add to <code>~/.codex/config.toml</code>, then run <code>codex mcp login spnarkhede-linkedin</code>.</p>
             <pre>[mcp_servers.spnarkhede-linkedin]
-url = "https://mcp.shubhamnarkhede.com/mcp"
-bearer_token_env_var = "SPNARKHEDE_MCP_TOKEN"</pre>
+url = "https://mcp.shubhamnarkhede.com/mcp"</pre>
           </details>
           <details>
             <summary>VS Code and GitHub Copilot</summary>
-            <p class="note">Save as <code>.vscode/mcp.json</code>. VS Code asks for the token once.</p>
-            <pre>{ "inputs": [{ "type": "promptString", "id": "spnarkhede-token", "description": "spnarkhede MCP token", "password": true }],
-  "servers": { "spnarkhede-linkedin": {
-    "type": "http", "url": "https://mcp.shubhamnarkhede.com/mcp",
-    "headers": { "Authorization": "Bearer ${input:spnarkhede-token}" } } } }</pre>
+            <p class="note">Save as <code>.vscode/mcp.json</code>. VS Code opens the GitHub sign-in the first time the server starts.</p>
+            <pre>{ "servers": { "spnarkhede-linkedin": { "type": "http", "url": "https://mcp.shubhamnarkhede.com/mcp" } } }</pre>
           </details>
           <details>
             <summary>Gemini CLI</summary>
-            <p class="note">Add to <code>~/.gemini/settings.json</code>.</p>
-            <pre>{ "mcpServers": { "spnarkhede-linkedin": {
-  "httpUrl": "https://mcp.shubhamnarkhede.com/mcp",
-  "headers": { "Authorization": "Bearer YOUR_TOKEN" } } } }</pre>
+            <p class="note">Add to <code>~/.gemini/settings.json</code>, then run <code>/mcp auth spnarkhede-linkedin</code>.</p>
+            <pre>{ "mcpServers": { "spnarkhede-linkedin": { "httpUrl": "https://mcp.shubhamnarkhede.com/mcp" } } }</pre>
           </details>
           <details>
             <summary>Cursor</summary>
-            <p class="note">Add to <code>.cursor/mcp.json</code>, and export <code>SPNARKHEDE_MCP_TOKEN</code>.</p>
-            <pre>{ "mcpServers": { "spnarkhede-linkedin": {
-  "url": "https://mcp.shubhamnarkhede.com/mcp",
-  "headers": { "Authorization": "Bearer ${env:SPNARKHEDE_MCP_TOKEN}" } } } }</pre>
+            <p class="note">Add to <code>.cursor/mcp.json</code>. Cursor opens the sign-in when you enable the server.</p>
+            <pre>{ "mcpServers": { "spnarkhede-linkedin": { "url": "https://mcp.shubhamnarkhede.com/mcp" } } }</pre>
           </details>
           <details>
-            <summary>Windsurf</summary>
-            <p class="note">Add to <code>~/.codeium/windsurf/mcp_config.json</code>.</p>
-            <pre>{ "mcpServers": { "spnarkhede-linkedin": {
-  "serverUrl": "https://mcp.shubhamnarkhede.com/mcp",
-  "headers": { "Authorization": "Bearer YOUR_TOKEN" } } } }</pre>
+            <summary>Use an access token instead</summary>
+            <p class="note">For scripts and tools without sign-in support. Ask Shubham Narkhede for a token, then replace <code>YOUR_TOKEN</code>.</p>
+            <pre>claude mcp add --transport http spnarkhede-linkedin https://mcp.shubhamnarkhede.com/mcp --header "Authorization: Bearer YOUR_TOKEN"</pre>
           </details>
-          <p class="note">ChatGPT and the Claude.ai web connectors accept only OAuth or open servers, so they cannot use this server. Signed-in users also get these snippets with the address filled in on the server's own website.</p>
+          <p class="note">Any other client that supports MCP over Streamable HTTP with OAuth works. It finds the sign-in from the address. The signed-in website of the server shows these steps for more tools.</p>
         </div>
       </div>
 
@@ -285,7 +284,7 @@ bearer_token_env_var = "SPNARKHEDE_MCP_TOKEN"</pre>
     <h2>Questions</h2>
     <details><summary>Which AI tools does it work with?</summary><p>Claude, Codex, GitHub Copilot, Gemini CLI, Cursor, Cline, Windsurf, Aider, Hermes and any agent that reads SKILL.md files. ChatGPT, Gemini web and Copilot Chat work by pasting the skill text. See the install tabs above.</p></details>
     <details><summary>Are the plugins independent?</summary><p>Yes. Each of the four plugins has its own skills, manifests and license, and installs on its own. None needs another. Install only the ones you want.</p></details>
-    <details><summary>Does any plugin need an extra tool?</summary><p>No. Every skill in all four plugins is self-contained and works in any AI tool that reads skills. If you want one server that exposes every skill over the Model Context Protocol, use the private hosted MCP server (see the MCP server tab above). It needs an access token.</p></details>
+    <details><summary>Does any plugin need an extra tool?</summary><p>No. Every skill in all four plugins is self-contained and works in any AI tool that reads skills. If you want one server that exposes every skill over the Model Context Protocol, use the private hosted MCP server (see the MCP server tab above). You sign in once with GitHub.</p></details>
     <details><summary>Do I need a paid plan?</summary><p>That depends on your AI tool, not on this plugin. Uploading the plugin in Claude needs a paid Claude plan. The other tools use whatever access you already have. On a company account, your admin may need to allow plugins.</p></details>
     <details><summary>Do I need a GitHub account?</summary><p>No. Download the file from this page and upload it in Claude, or paste the prompt files into any chat tool. GitHub is only needed for the marketplace, clone and update routes.</p></details>
     <details><summary>Will it invent things on my profile?</summary><p>No. Every skill is told never to invent employers, titles, numbers or quotes. Missing facts show as [X] for you to fill in.</p></details>
