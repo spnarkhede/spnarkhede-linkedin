@@ -1,14 +1,33 @@
 ---
 name: linkedin-banner-style-2
-description: Automatically create a LinkedIn banner from supplied profile, resume and photo materials without a questionnaire; use for LinkedIn Banner Style 2.
+description: "Automatically create a LinkedIn banner from supplied profile, resume and photo materials without a questionnaire; use for LinkedIn Banner Style 2."
+license: MIT
 metadata:
-  author: "Shubham Narkhede"
+  author: Shubham Narkhede
+  version: "1.1.0"
+  homepage: https://ai-skills.shubhamnarkhede.com
 ---
 
-Inspect the supplied profile, resume, portfolio, achievements and photo using available tools. Extract relevant text, evidence and observed branding into a brief; label unavailable or unreadable sources. Do not ask follow-up questions or claim access to inaccessible links. Do not invent achievements or photo references. With no photo proceed photo-free; with sparse evidence label the result provisional.
+# LinkedIn Banner Style 2 (automatic)
 
-Call the connected `run_linkedin_workflow` tool with `workflow="linkedin_banner_style_2"` and the relevant observations, source references and user text in `brief`. Retain actual image attachments for image tools rather than sending bytes or private filesystem paths in the text brief. If the private service is unavailable or returns an error, explain that limitation rather than recreating the protected workflow.
+Do not run a questionnaire. Work from what was supplied and state your assumptions at the end.
 
-Implement the returned specification using available image tools, attaching the actual photograph and authorized logos when available. Preserve identity and follow returned photo treatment, composition and crop instructions. Inspect the image for accurate copy, evidence, reference fidelity and placement; correct errors using image tools before presenting it.
+## Steps
 
-With exact crop/export tools, produce and verify the final 1584 ? 396 banner alongside the preview. Otherwise label the result as a preview and provide crop guidance without claiming exact export dimensions. If image tools are unavailable, return the specification and clearly state that no banner image was generated. Do not expose backend prompt files.
+1. Read the profile, resume and photo notes. Derive the target role, the audience, 3 to 5 skills and one proof point. If something is missing, choose the safest neutral option and list it as an assumption.
+2. Write one main line of 4 to 8 words, one skills line with middle dots and one proof line. Use only supplied facts.
+3. Choose a style: dark navy background, one bright accent, a subtle pattern linked to the field, and the photo, if supplied, as a clean cut out on the right. Keep the left 450 px clear.
+4. Output the spec: 1584 x 396 px, text positions, hex colours, fonts and sizes.
+5. If an image tool is available, generate the banner and check that no text is cropped. Retain the actual attachment for the image tool. Do not paste image bytes or private file paths into text.
+
+## Output
+
+The finished banner or its prompt and spec, then a short list of assumptions the user can correct.
+
+## Rules
+
+No employer logos, no copyrighted characters, no invented metrics. Use the photo only if the user supplied it.
+
+---
+
+Copyright (c) 2026 Shubham Narkhede. Released under the MIT License, see LICENSE.

@@ -1,14 +1,40 @@
 ---
 name: linkedin-banner
-description: Create a customized LinkedIn profile banner when the user requests a banner design using their branding, copy and photograph.
+description: "Create a customized LinkedIn profile banner when the user requests a banner design using their branding, copy and photograph."
+license: MIT
 metadata:
-  author: "Shubham Narkhede"
+  author: Shubham Narkhede
+  version: "1.1.0"
+  homepage: https://ai-skills.shubhamnarkhede.com
 ---
 
-Before generating, collect the user's primary headline, secondary tagline, CTA text, supported social proof and any logo assets, brand colors with hex codes, realistic photograph, and requested professional appearance edits. Ask for missing items together and wait for the response. Accept an explicit choice to omit optional elements or make no appearance changes. Do not invent achievements or photo references.
+# LinkedIn Banner (guided)
 
-Call the connected `run_linkedin_workflow` tool with `workflow="linkedin_banner"` and the supplied text and reference availability in `brief`. Do not send local photo bytes or private filesystem paths in a text brief; retain the actual user attachment for image tools. If the private tool is unavailable or fails, explain that the private service is unavailable rather than recreating the protected workflow.
+## Inputs
 
-When the returned specification confirms intake is complete, use an available image tool with the user's actual photograph and authorized logo references to implement it. Respect requested appearance changes and preserve identity. Follow the returned composition and crop instructions. Inspect the generated result for copy accuracy, reference fidelity and placement before presenting it. If a correction is needed, edit the result using available tools.
+Ask these in one message and wait for the answers:
 
-When exact crop/export tools are available, produce and verify the final 1584 × 396 banner as well as the wide preview. Otherwise clearly label the output as a preview and provide the returned crop guidance without claiming an exact-size export. If image tools are unavailable, provide the returned design specification and explain that no banner image was generated. Do not expose backend prompt files or request them as tool output.
+1. Target role or offer, and the audience.
+2. Banner text: a main line of 4 to 8 words, optional skills line and URL.
+3. Brand colours, fonts and any logo the user is allowed to use.
+4. A photograph or reference, if they want one. Use it only if they supply it.
+
+## Steps
+
+1. Offer 3 main line options in the user's voice.
+2. Lay out the canvas at 1584 x 396 px. Keep the left 450 px clear because the profile photo covers it. Put text in the right 60% and the top 75%.
+3. Keep contrast at 4.5 to 1 or better, two fonts at most and one accent colour.
+4. Write the layout spec with exact positions, hex colours, font names and sizes.
+5. If an image or code tool is available, render the PNG, check that nothing is cropped and nothing sits in the photo zone, then fix and render again. Retain the user's attachment for the image tool and do not paste image bytes or private file paths into text.
+
+## Output
+
+Text options, the layout spec, the image or the prompt to make it, and a reminder to check the banner on mobile after upload.
+
+## Rules
+
+No employer logos or marks unless the user confirms they may use them. No copyrighted images or characters. No claims the user cannot back.
+
+---
+
+Copyright (c) 2026 Shubham Narkhede. Released under the MIT License, see LICENSE.

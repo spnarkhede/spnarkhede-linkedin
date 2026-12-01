@@ -4,11 +4,13 @@
 
 Author: Shubham Narkhede  
 Website: https://www.shubhamnarkhede.com  
-License: Proprietary, all rights reserved. See LICENSE.
+License: MIT. See LICENSE.
 
-## Requirement: the run_linkedin_workflow tool
+## No connected tool needed
 
-Every skill in this plugin calls a connected tool named `run_linkedin_workflow` and passes it a workflow name and a brief. That tool is a separate service that is not part of this repository. If it is not connected in your AI tool, the skills say that the private service is unavailable and do not recreate its output. Check that the tool is connected before you rely on this plugin. The other spnarkhede plugins need no connected tool.
+Every skill is self-contained. The instructions are in each `SKILL.md`, so the plugin works in any AI tool that reads skills, with no connector and no account. The five grouped skills (`linkedin-authority`, `content-marketing`, `personal-branding`, `sales-lead-generation`, `get-started`) hold several modes. Each mode is a `## Mode:` section inside the skill.
+
+If you want one tool that serves these skills over the Model Context Protocol, including the `run_linkedin_workflow` tool, use the MCP server in the repository folder `mcp-server/`.
 
 ## Install
 
